@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:269833@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20261227T190000Z
 DTEND:20261229T230000Z
 SUMMARY:2026 Eagle Trek Winter Camp – Eagle Trek Winter Camp
@@ -24,8 +24,28 @@ DESCRIPTION:West Tennessee Area Council\nhttps://global.scoutingevent.com/
 URL:https://global.scoutingevent.com/559-2026EagleTrek
 END:VEVENT
 BEGIN:VEVENT
+UID:270808@scout-event-finder
+DTSTAMP:20261129T190936Z
+DTSTART:20270220T140000Z
+DTEND:20270220T213000Z
+SUMMARY:UT Martin Merit Badge Workshop
+LOCATION:UT Martin Campus\, Martin\, Tennessee
+DESCRIPTION:West Tennessee Area Council\nhttps://global.scoutingevent.com/
+ 559-2027UTMMeritBadge\n\nAnimal Science\, Chemistry\, Emergency Preparedn
+ ess\, Engineering\, First Aid\, Fish and Wildlife Management\, Geology\, 
+ Landscape Architecture\, Mammal Study\, Radio\, Textile\, Weather\n\nUT M
+ artin Merit Badge Workshop\nHosted by UT Martin School of Engineering and
+  West TN Area Council\nSaturday\, February 20\, 2027\nUT Martin Campus - 
+ Martin\, TN\nCost: $15\nRegistration opens December 1st.\nRegistration cl
+ oses February 14th at midnight.\nPlease register as a troop if possible. 
+ It helps with the paperwork.\nThis event is open to all Scouting America 
+ councils.\nRegistration must be completed online\, no walk-on registratio
+ ns will be allowed.\nInstructions for obtaining a parking pass will be s
+URL:https://global.scoutingevent.com/559-2027UTMMeritBadge
+END:VEVENT
+BEGIN:VEVENT
 UID:264373@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270530T170000Z
 DTEND:20270605T140000Z
 SUMMARY:Summer Camp 2027 – Staff Week
@@ -45,7 +65,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:270651@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270606T170000Z
 DTEND:20270612T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 1
@@ -63,7 +83,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:264374@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270606T170000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Week 1
@@ -83,7 +103,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:270652@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270613T170000Z
 DTEND:20270619T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 2
@@ -101,7 +121,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:272321@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270613T170000Z
 DTEND:20270619T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 1 (June 13- 19)
@@ -119,7 +139,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264375@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270613T170000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Week 2
@@ -139,7 +159,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:270653@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 3
@@ -157,7 +177,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:272322@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270620T170000Z
 DTEND:20270626T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 2 (June 20-26)
@@ -175,7 +195,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264376@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:Summer Camp 2027 – Week 3
@@ -195,7 +215,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272323@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270627T170000Z
 DTEND:20270703T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 3 (June 27-July 3)
@@ -213,7 +233,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264377@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:Summer Camp 2027 – Week 4
@@ -233,7 +253,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272324@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270704T170000Z
 DTEND:20270710T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 4 (July 4-10)
@@ -251,7 +271,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279295@scout-event-finder
-DTSTAMP:20261128T183911Z
+DTSTAMP:20261129T190936Z
 DTSTART:20270704T170000Z
 DTEND:20270710T140000Z
 SUMMARY:Summer Camp 2027 – Week 5 - Please call 865-566-0645 if you are 
