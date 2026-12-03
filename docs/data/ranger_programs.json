@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -115,7 +115,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -126,62 +125,15 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 1318,
+   "count": 1317,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Golden Canyon Hike",
-   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
-   "time": "08:30 AM - 09:30 AM",
-   "nextDates": [
-    "2026-12-02"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.420758,
-   "lng": -116.846719,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Indoor Evening Ranger Talk",
-   "where": "Furnace Creek Visitor Center Auditorium",
-   "time": "07:00 PM - 07:45 PM",
-   "nextDates": [
-    "2026-12-02"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.461796,
-   "lng": -116.866673,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Bring the whole family to enjoy a “Ranger’s Choice” presentation from the comfort of indoor auditorium seating. Ask at the visitor center for the topic."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Sand Dunes Walk",
-   "where": "Meets at Mesquite Dunes Parking",
-   "time": "03:00 PM - 04:00 PM",
-   "nextDates": [
-    "2026-12-02"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.605999,
-   "lng": -117.115538,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
   },
   {
    "park": "Death Valley National Park",
@@ -394,60 +346,6 @@
   {
    "park": "Joshua Tree National Park",
    "parkCode": "jotr",
-   "title": "Ranger Stroll",
-   "where": "Cap Rock Parking Lot",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "count": 24,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Ranger Stroll",
-   "where": "Cap Rock Parking Lot",
-   "time": "03:00 PM - 03:45 PM",
-   "nextDates": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "count": 24,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
    "title": "Keys Ranch Tour",
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "09:30 AM - 11:30 AM",
@@ -471,6 +369,60 @@
    "lng": -116.162181,
    "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
    "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Ranger Stroll",
+   "where": "Cap Rock Parking Lot",
+   "time": "10:00 AM - 10:45 AM",
+   "nextDates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "count": 23,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Ranger Stroll",
+   "where": "Cap Rock Parking Lot",
+   "time": "03:00 PM - 03:45 PM",
+   "nextDates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "count": 23,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
   },
   {
    "park": "Joshua Tree National Park",
