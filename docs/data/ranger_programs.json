@@ -1,43 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "programs": [
-  {
-   "park": "Cabrillo National Monument",
-   "parkCode": "cabr",
-   "title": "Guided Walking Tour of Cabrillo",
-   "where": "",
-   "time": "11:00 AM - 12:00 PM",
-   "nextDates": [
-    "2026-12-05",
-    "2026-12-12",
-    "2026-12-19"
-   ],
-   "count": 3,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/cabr/planyourvisit/calendar.htm",
-   "about": "Join a park volunteer for a one-hour walking tour of Cabrillo National Monument including the Cabrillo Statue and the Old Point Loma Lighthouse at 11 a.m. and 1 p.m. This program is suitable for all ages. No reservations required. Meet in front of the Visitor Center and keep in mind that the walk includes a hill up to the lighthouse."
-  },
-  {
-   "park": "Cabrillo National Monument",
-   "parkCode": "cabr",
-   "title": "Open Military Bunker",
-   "where": "",
-   "time": "10:00 AM - 02:30 PM",
-   "nextDates": [
-    "2026-12-05",
-    "2026-12-12",
-    "2026-12-19",
-    "2026-12-26"
-   ],
-   "count": 4,
-   "free": true,
-   "lat": 32.67331,
-   "lng": -117.24207,
-   "url": "https://www.nps.gov/cabr/planyourvisit/calendar.htm",
-   "about": "If conditions permit, volunteers will bring the coastal defenses of Point Loma to life. These are your only chances to tour the bunkers on Point Loma. Don't miss this amazing opportunity to learn more about the soldiers stationed at Fort Rosecrans during WWII and see the weapons and instruments that protected our coast during the tumultuous war years. The bunker can't be opened if there is incleme"
-  },
   {
    "park": "Cabrillo National Monument",
    "parkCode": "cabr",
@@ -64,6 +27,41 @@
    "lng": null,
    "url": "https://www.nps.gov/cabr/planyourvisit/calendar.htm",
    "about": "Behind every landmark at Cabrillo National Monument is a story. Join a ranger for a 30-minute guided walk introducing the people, places, and events that shaped Cabrillo National Monument. From Juan Rodríguez Cabrillo's 1542 expedition and the history of the Old Point Loma Lighthouse to the creation and growth of the monument itself, discover how this remarkable landscape became the park visitors "
+  },
+  {
+   "park": "Cabrillo National Monument",
+   "parkCode": "cabr",
+   "title": "Guided Walking Tour of Cabrillo",
+   "where": "",
+   "time": "11:00 AM - 12:00 PM",
+   "nextDates": [
+    "2026-12-12",
+    "2026-12-19"
+   ],
+   "count": 2,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/cabr/planyourvisit/calendar.htm",
+   "about": "Join a park volunteer for a one-hour walking tour of Cabrillo National Monument including the Cabrillo Statue and the Old Point Loma Lighthouse at 11 a.m. and 1 p.m. This program is suitable for all ages. No reservations required. Meet in front of the Visitor Center and keep in mind that the walk includes a hill up to the lighthouse."
+  },
+  {
+   "park": "Cabrillo National Monument",
+   "parkCode": "cabr",
+   "title": "Open Military Bunker",
+   "where": "",
+   "time": "10:00 AM - 02:30 PM",
+   "nextDates": [
+    "2026-12-12",
+    "2026-12-19",
+    "2026-12-26"
+   ],
+   "count": 3,
+   "free": true,
+   "lat": 32.67331,
+   "lng": -117.24207,
+   "url": "https://www.nps.gov/cabr/planyourvisit/calendar.htm",
+   "about": "If conditions permit, volunteers will bring the coastal defenses of Point Loma to life. These are your only chances to tour the bunkers on Point Loma. Don't miss this amazing opportunity to learn more about the soldiers stationed at Fort Rosecrans during WWII and see the weapons and instruments that protected our coast during the tumultuous war years. The bunker can't be opened if there is incleme"
   },
   {
    "park": "Cabrillo National Monument",
@@ -114,7 +112,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -125,94 +122,15 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 1315,
+   "count": 1314,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Badwater Basin Ranger Talk",
-   "where": "Badwater Basin",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-05"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.229805,
-   "lng": -116.767413,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Golden Canyon Hike",
-   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
-   "time": "08:30 AM - 09:30 AM",
-   "nextDates": [
-    "2026-12-05"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.420758,
-   "lng": -116.846719,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Harmony Borax Works Ranger Program",
-   "where": "Meet at Harmony Borax Works Parking Area",
-   "time": "01:00 PM - 01:45 PM",
-   "nextDates": [
-    "2026-12-05"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.480004,
-   "lng": -116.873346,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Night Sky Ranger Talk",
-   "where": "Furnace Creek Visitor Center back parking lot - park in the main lot in front of the visitor center and follow the red lights to the viewing location",
-   "time": "07:00 PM - 07:45 PM",
-   "nextDates": [
-    "2026-12-05"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.462711,
-   "lng": -116.866851,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Death Valley National Park has some of the darkest night skies in the country. Join a ranger to explore the night sky and learn about the cosmos. You may want to bring a flashlight with a red light to protect your night vision, a chair and/or binoculars. Plan to arrive early as the program is a short walk from the parking area."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Salt Creek Discovery Walk",
-   "where": "Meets at Salt Creek Boardwalk Trailhead",
-   "time": "02:30 PM - 03:15 PM",
-   "nextDates": [
-    "2026-12-05"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.590588,
-   "lng": -116.990731,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Find out what makes Salt Creek so special on this family-focused ranger walk."
   },
   {
    "park": "Death Valley National Park",
@@ -269,7 +187,6 @@
    "where": "The program is set up in between the intersection Rock parking area and Hidden Valley Campground.",
    "time": "08:00 AM - 10:00 AM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-12",
     "2026-12-13",
@@ -280,9 +197,10 @@
     "2027-01-02",
     "2027-01-03",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-16"
    ],
-   "count": 34,
+   "count": 33,
    "free": true,
    "lat": 34.016073,
    "lng": -116.162846,
@@ -296,34 +214,7 @@
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "09:30 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "count": 21,
-   "free": false,
-   "lat": 34.029989,
-   "lng": -116.162181,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Keys Ranch Tour",
-   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
-   "time": "01:00 PM - 03:00 PM",
-   "nextDates": [
-    "2026-12-05",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
@@ -338,8 +229,8 @@
    ],
    "count": 20,
    "free": false,
-   "lat": 34.03028,
-   "lng": -116.161983,
+   "lat": 34.029989,
+   "lng": -116.162181,
    "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
    "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
   },
@@ -350,7 +241,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -361,9 +251,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 21,
+   "count": 20,
    "free": true,
    "lat": null,
    "lng": null,
@@ -377,7 +268,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "03:00 PM - 03:45 PM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -388,14 +278,42 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 21,
+   "count": 20,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
    "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Keys Ranch Tour",
+   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
+   "time": "01:00 PM - 03:00 PM",
+   "nextDates": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "count": 19,
+   "free": false,
+   "lat": 34.03028,
+   "lng": -116.161983,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
   },
   {
    "park": "Joshua Tree National Park",
@@ -431,7 +349,6 @@
    "where": "Join us at the West Visitor Contact Station near the Prewett Point Trailhead on the west side of the park.",
    "time": "10:30 AM - 12:00 PM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-12",
     "2026-12-13",
@@ -440,7 +357,7 @@
     "2026-12-26",
     "2026-12-27"
    ],
-   "count": 8,
+   "count": 7,
    "free": true,
    "lat": 36.477513,
    "lng": -121.225882,
@@ -454,7 +371,6 @@
    "where": "Join us at the Bear Gulch Nature Center on the east side of the park.",
    "time": "01:00 PM - 01:30 PM",
    "nextDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-12",
     "2026-12-13",
@@ -463,7 +379,7 @@
     "2026-12-26",
     "2026-12-27"
    ],
-   "count": 8,
+   "count": 7,
    "free": true,
    "lat": 36.481363,
    "lng": -121.180805,

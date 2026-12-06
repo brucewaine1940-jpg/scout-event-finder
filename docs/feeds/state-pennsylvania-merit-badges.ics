@@ -6,48 +6,8 @@ X-WR-CALNAME:Scout Events – Pennsylvania Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:248943@scout-event-finder
-DTSTAMP:20261205T191355Z
-DTSTART:20261205T131500Z
-DTEND:20261205T220000Z
-SUMMARY:First Aid thru First Class Event – Register Here
-LOCATION:First United Methodist Church of Germantown \, Philadelphia\, Pen
- nsylvania
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nCradle of Liberty Council\nhtt
- ps://global.scoutingevent.com/525-108377\n\nFirst Aid\n\nNorthern Distric
- t\nFirst Class Saturday\, December 5\, 2026 8:15 AM - 5:00 PM First Unite
- d Methodist Church of Germantown\, 6001 Germantown Ave\, Philadelphia\, P
- A $15 per Scout\, includes lunch (tuna/ltalian/turkey hoagie + chips and 
- water) only $10 if you bring your own food Tenderfoot 4a\, b\, c\, & d Se
- cond Class 6a\, b\, c\, d\, & e First Class 7a\, b\, c\, d\, e\, & f\nIf 
- you have any questions please contact  abperrone.1719@gmail.com Or North
- erndistrictchair@gmail.com.\nThis is not First Aid Merit Badge.\nYour
-URL:https://global.scoutingevent.com/525-108377
-END:VEVENT
-BEGIN:VEVENT
-UID:271972@scout-event-finder
-DTSTAMP:20261205T191355Z
-DTSTART:20261205T140000Z
-DTEND:20261205T210000Z
-SUMMARY:DaVinci Science Center Merit Badge Days – Oceanography Merit Bad
- ge
-LOCATION:DaVinci Science Center at PPL Pavlion\, Allentown\, Pennsylvania
-DESCRIPTION:Minsi Trails Council\nhttps://global.scoutingevent.com/502-DaV
- inciMBdays\n\nComposite Materials\, Digital Technology\, Geology\, Oceano
- graphy\, Merit Badge Counselor\n\nRegistration information coming soon.\n
- Merit Badge Days\nIn partnership with Minsi Trails Council Da Vinci Cente
- r is presenting the following exciting merit badge opportunities!\nOctobe
- r 17\, 2026: Digital Technology Merit Badge\nLearn about digital technolo
- gy—past\, present and future! We’ll look at intellectual property\, t
- he 1’s and 0’s of how digital technology works\, and use coding to cr
- eate programs that are useful...and fun!\nScouts will complete Requiremen
- ts 3\, 4 \, 5\, 6(a) (c) and (f)\, 7\, 8 (a) 
-URL:https://global.scoutingevent.com/502-DaVinciMBdays
-END:VEVENT
-BEGIN:VEVENT
 UID:280524@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Disabilities Awareness – Disabilities Awarenes
@@ -66,7 +26,7 @@ URL:https://global.scoutingevent.com/539-124357
 END:VEVENT
 BEGIN:VEVENT
 UID:280460@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Electricity – Electricity Merit Badge
@@ -84,7 +44,7 @@ URL:https://global.scoutingevent.com/539-124315
 END:VEVENT
 BEGIN:VEVENT
 UID:277415@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20261229T140000Z
 DTEND:20261229T210000Z
 SUMMARY:Merit Badge Day - Movie Making – Movie Making Merit Badge
@@ -102,7 +62,7 @@ URL:https://global.scoutingevent.com/539-122682
 END:VEVENT
 BEGIN:VEVENT
 UID:278695@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270213T130000Z
 DTEND:20270213T213000Z
 SUMMARY:2027 Merit Badge College
@@ -124,7 +84,7 @@ URL:https://global.scoutingevent.com/533-2027_MeritBadgeCollege
 END:VEVENT
 BEGIN:VEVENT
 UID:276833@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270215T140000Z
 DTEND:20270215T210000Z
 SUMMARY:Merit Badge Day - Engineering – Engineering Merit Badge
@@ -142,7 +102,7 @@ URL:https://global.scoutingevent.com/539-122362
 END:VEVENT
 BEGIN:VEVENT
 UID:271973@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270220T140000Z
 DTEND:20270220T210000Z
 SUMMARY:DaVinci Science Center Merit Badge Days – Composite Materials Me
@@ -162,7 +122,7 @@ URL:https://global.scoutingevent.com/502-DaVinciMBdays
 END:VEVENT
 BEGIN:VEVENT
 UID:276589@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270402T220000Z
 DTEND:20270404T210000Z
 SUMMARY:Orienteering Merit Badge Weekend
@@ -180,7 +140,7 @@ URL:https://global.scoutingevent.com/528-122215
 END:VEVENT
 BEGIN:VEVENT
 UID:270867@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270712T130000Z
 DTEND:20270716T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 1: 
@@ -199,7 +159,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:276727@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270718T160000Z
 DTEND:20270722T160000Z
 SUMMARY:Specialty Merit Badge Camp 2027 – Specialty Merit Badge Camp
@@ -219,7 +179,7 @@ URL:https://global.scoutingevent.com/497-122316
 END:VEVENT
 BEGIN:VEVENT
 UID:270868@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270719T130000Z
 DTEND:20270723T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 2: 
@@ -238,7 +198,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:275687@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270726T123000Z
 DTEND:20270730T193000Z
 SUMMARY:2027 Musser Adventure Day Camp – STEM Adventure Day Camp: July
@@ -256,7 +216,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:270995@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270802T120000Z
 DTEND:20270806T210000Z
 SUMMARY:2027 Merit Badge Day Camp
@@ -278,7 +238,7 @@ URL:https://global.scoutingevent.com/525-119342
 END:VEVENT
 BEGIN:VEVENT
 UID:271286@scout-event-finder
-DTSTAMP:20261205T191355Z
+DTSTAMP:20261206T190748Z
 DTSTART:20270911T130000Z
 DTEND:20270911T190000Z
 SUMMARY:Anawanna Trails Merit Badge Day – Automotive Maintence
