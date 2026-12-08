@@ -6,45 +6,27 @@ X-WR-CALNAME:Scout Events – Indiana Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:233254@scout-event-finder
-DTSTAMP:20261206T190748Z
-DTSTART:20261204T230000Z
-DTEND:20261206T170000Z
-SUMMARY:2026 - University of Scouting @ Purdue University – Saturday
-LOCATION:Purdue University Armory\, West Lafayette\, Indiana
-DESCRIPTION:Sagamore Council\nhttps://global.scoutingevent.com/162-100441\
- n\nEngineering\, Commissioner / University of Scouting\, Position-Specifi
- c Leader Training\n\nWelcome to the Nation's Largest University of Scouti
- ng presented by IU Health and hosted by the Elmore Family School of Elect
- rical and Computer Engineering.\nDecember 4th - 6th\, 2026 at Purdue Univ
- esity!\nTentative Event Timeline:\nMarch 23-June 1- Securing instructors 
- for Merit Badge Classes\, Cub Scout Adventures\, and Adult Leader Classes
- \, Event Volunteers\, Sponsors\, and Midway Vendors. Interested in any of
-  these\,\nclick here to register: https://scouting.co1.qualtrics.com/jfe
- /form/SV_8GqoMZ9sFVPcy
-URL:https://global.scoutingevent.com/162-100441
-END:VEVENT
-BEGIN:VEVENT
 UID:255726@scout-event-finder
-DTSTAMP:20261206T190748Z
+DTSTAMP:20261208T001704Z
 DTSTART:20270205T220000Z
 DTEND:20270206T230000Z
 SUMMARY:Lincolnway Klondike Derby 27
 LOCATION:Morsches Park\, Columbia City\, Indiana
-DESCRIPTION:Anthony Wayne Area Council\nhttps://global.scoutingevent.com/1
- 57-111464\n\nFirst Aid\n\nThe Klondike Derby is a day-long competition fo
- r Scouts BSA Patrols and Webelos Dens held in mid-Winter as a challenge 
- to preparation and teamwork.  This year we'll be running one loop\, but 
- with specific activities for Scouts and Webelos.\nKlondike involves chal
- lenge stations designed to test the Scouts’ knowledge of skills ranging
-  from first aid to problem solving\, and everything in between. But the g
- reater challenge is to dress and prepare for whatever the weather offers.
-   We’ve held successful
+DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
+  be closed. Confirm with the organizer.\n\nAnthony Wayne Area Council\nht
+ tps://global.scoutingevent.com/157-111464\n\nFirst Aid\n\nThe Klondike De
+ rby is a day-long competition for Scouts BSA Patrols and Webelos Dens he
+ ld in mid-Winter as a challenge to preparation and teamwork.  This year 
+ we'll be running one loop\, but with specific activities for Scouts and W
+ ebelos.\nKlondike involves challenge stations designed to test the Scout
+ s’ knowledge of skills ranging from first aid to problem solving\, and 
+ everything in between. But the greater challenge is to dress and prepare 
+ for whatever the weather offers.  We’ve held successful
 URL:https://global.scoutingevent.com/157-111464
 END:VEVENT
 BEGIN:VEVENT
 UID:257463@scout-event-finder
-DTSTAMP:20261206T190748Z
+DTSTAMP:20261208T001704Z
 DTSTART:20270206T130000Z
 DTEND:20270206T203000Z
 SUMMARY:Pioneer Trails Webelos & Arrow of Light Lock-In
@@ -59,5 +41,24 @@ DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-112050\n
  vancement and fun with Webelos and Arrow of Light Adventures at the Ivy T
  ech campus in Go
 URL:https://global.scoutingevent.com/165-112050
+END:VEVENT
+BEGIN:VEVENT
+UID:255737@scout-event-finder
+DTSTAMP:20261208T001704Z
+DTSTART:20270423T210000Z
+DTEND:20270425T150000Z
+SUMMARY:Spring BALOO/IOLS 2027 – Basic Adult Leader Outdoor Orientation
+LOCATION:Camp Foellinger \, Pleasant Lake\, Indiana
+DESCRIPTION:Anthony Wayne Area Council\nhttps://global.scoutingevent.com/1
+ 57-111475\n\nFire Safety\, First Aid\, BALOO\, IOLS\, Safeguarding Youth 
+ / YPT\n\nBaloo Training\nCome have fun & learn outdoor skills\nYou will l
+ earn: camping\, fire safety\, basic first aid\, & many outdoor skills. Co
+ me for the classes and stay for the fun.\nBaloo training is required for 
+ any Cub Scout den or pack outdoor event including pack camping overnights
+  and Webelos den overnights. Training is recommended for any Cub Scout le
+ ader or parent who wants to help plan and carry out an outdoor experience
+  for the pack.\nThe link below is a prerequisite training for BALOO Tra
+ ining:\n
+URL:https://global.scoutingevent.com/157-111475
 END:VEVENT
 END:VCALENDAR
