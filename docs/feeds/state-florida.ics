@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:255552@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261211T210000Z
 DTEND:20261213T160000Z
 SUMMARY:Cub Holiday 2026 - "Lights\, Movies\, & Holiday ACTION!" – Cub H
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/083-CubHoliday
 END:VEVENT
 BEGIN:VEVENT
 UID:255553@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261212T123000Z
 DTEND:20261213T040000Z
 SUMMARY:Cub Holiday 2026 - "Lights\, Movies\, & Holiday ACTION!" – Cub H
@@ -45,7 +45,7 @@ URL:https://global.scoutingevent.com/083-CubHoliday
 END:VEVENT
 BEGIN:VEVENT
 UID:269507@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261218T220000Z
 DTEND:20261220T160000Z
 SUMMARY:National Youth Leadership Training (NYLT) Staff Training
@@ -60,7 +60,7 @@ URL:https://global.scoutingevent.com/085-NYLTSTW
 END:VEVENT
 BEGIN:VEVENT
 UID:278888@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:Cub Day at Patti Johnson's Farm
@@ -78,7 +78,7 @@ URL:https://global.scoutingevent.com/089-123496
 END:VEVENT
 BEGIN:VEVENT
 UID:253023@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261226T140000Z
 DTEND:20261231T190000Z
 SUMMARY:National Youth Leadership Training (NYLT) Winter 2026 Course – N
@@ -97,7 +97,7 @@ URL:https://global.scoutingevent.com/083-NYLTwinter
 END:VEVENT
 BEGIN:VEVENT
 UID:255889@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261226T180000Z
 DTEND:20261231T200000Z
 SUMMARY:NYLT - Winter 2026
@@ -115,7 +115,7 @@ URL:https://global.scoutingevent.com/089-NYLT23
 END:VEVENT
 BEGIN:VEVENT
 UID:269566@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261227T140000Z
 DTEND:20270101T140000Z
 SUMMARY:National Youth Leadership Training (NYLT) - CST16-85-26
@@ -133,7 +133,7 @@ URL:https://global.scoutingevent.com/085-NYLT168526
 END:VEVENT
 BEGIN:VEVENT
 UID:255890@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261227T154500Z
 DTEND:20261230T220000Z
 SUMMARY:2026 Winter Camp – Winter Camp
@@ -151,7 +151,7 @@ URL:https://global.scoutingevent.com/089-111522
 END:VEVENT
 BEGIN:VEVENT
 UID:261299@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261227T171500Z
 DTEND:20261230T230000Z
 SUMMARY:Winter Camp
@@ -169,7 +169,7 @@ URL:https://global.scoutingevent.com/664-WinterCamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:271176@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261227T190000Z
 DTEND:20261231T160000Z
 SUMMARY:2026 Scouts BSA Winter Camp
@@ -187,7 +187,7 @@ URL:https://global.scoutingevent.com/773-wintercamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:270064@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270108T220000Z
 DTEND:20270111T040000Z
 SUMMARY:Fun\, Fire & Fellowship
@@ -205,7 +205,7 @@ URL:https://global.scoutingevent.com/085-FFF2027
 END:VEVENT
 BEGIN:VEVENT
 UID:260659@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270109T190000Z
 DTEND:20270110T010000Z
 SUMMARY:Astronomy Merit Badge
@@ -222,8 +222,23 @@ DESCRIPTION:Greater Tampa Bay Area Council\nhttps://global.scoutingevent.c
 URL:https://global.scoutingevent.com/089-113694
 END:VEVENT
 BEGIN:VEVENT
+UID:270376@scout-event-finder
+DTSTAMP:20261208T222315Z
+DTSTART:20270109T220000Z
+DTEND:20270110T020000Z
+SUMMARY:Order of the Arrow Lodge Banquet
+LOCATION:Camp Tanah Keeta\, Jupiter\, Florida
+DESCRIPTION:Gulf Stream Council\nhttps://global.scoutingevent.com/085-OALB
+ \n\n\n\nNo Registration Needed\nTo register for this event through the Or
+ der of the Arrow (OA) website\, click\nhere\nWhen & Where\nCamp Tanah Kee
+ ta\nSaturday 01-09-2027\n5:00 PM ET to 9:00 PM ET\nMore Information\nMap 
+ of Event\nCoords: 26.9872971\, -80.1387607\n8501 Southeast Boy Scout Rd\n
+ Jupiter\, Florida 33469\nPhone: 561-694-8585\nContact
+URL:https://global.scoutingevent.com/085-OALB
+END:VEVENT
+BEGIN:VEVENT
 UID:277738@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270115T230000Z
 DTEND:20270117T210000Z
 SUMMARY:Level 2 COPE Training
@@ -241,7 +256,7 @@ URL:https://global.scoutingevent.com/083-122870
 END:VEVENT
 BEGIN:VEVENT
 UID:260368@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270115T230000Z
 DTEND:20270117T160000Z
 SUMMARY:Philmont Contingent Skills Weekend
@@ -259,7 +274,7 @@ URL:https://global.scoutingevent.com/089-philmontskills
 END:VEVENT
 BEGIN:VEVENT
 UID:270381@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270116T130000Z
 DTEND:20270116T220000Z
 SUMMARY:Scouting in the Wild at Lion Country Safari
@@ -277,7 +292,7 @@ URL:https://global.scoutingevent.com/085-EGSITW
 END:VEVENT
 BEGIN:VEVENT
 UID:173473@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270116T140000Z
 DTEND:20270118T220000Z
 SUMMARY:National Youth Leadership Training (NYLT) – Session 1
@@ -295,7 +310,7 @@ URL:https://global.scoutingevent.com/664-NYLT27
 END:VEVENT
 BEGIN:VEVENT
 UID:274988@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270116T150000Z
 DTEND:20270116T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -314,7 +329,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:274989@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270117T150000Z
 DTEND:20270117T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -333,7 +348,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:260373@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270118T130000Z
 DTEND:20270118T200000Z
 SUMMARY:Merit Badge Day- CEMEX
@@ -351,7 +366,7 @@ URL:https://global.scoutingevent.com/089-113504
 END:VEVENT
 BEGIN:VEVENT
 UID:276329@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270122T220000Z
 DTEND:20270124T170000Z
 SUMMARY:COPE/Climbing Skills Weekend - hosted Heartland District – COPE 
@@ -370,7 +385,7 @@ URL:https://global.scoutingevent.com/089-COPE
 END:VEVENT
 BEGIN:VEVENT
 UID:260374@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270122T220000Z
 DTEND:20270124T220000Z
 SUMMARY:Wilderness First Aid Training
@@ -388,7 +403,7 @@ URL:https://global.scoutingevent.com/089-113505
 END:VEVENT
 BEGIN:VEVENT
 UID:279178@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270122T230000Z
 DTEND:20270124T170000Z
 SUMMARY:Leave No Trace - Level 1 Instructor Course
@@ -406,7 +421,7 @@ URL:https://global.scoutingevent.com/089-123679
 END:VEVENT
 BEGIN:VEVENT
 UID:279633@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270123T000000Z
 DTEND:20270124T170000Z
 SUMMARY:Rifle Merit Badge Weekend
@@ -423,26 +438,8 @@ DESCRIPTION:Greater Tampa Bay Area Council\nhttps://global.scoutingevent.c
 URL:https://global.scoutingevent.com/089-123876
 END:VEVENT
 BEGIN:VEVENT
-UID:279874@scout-event-finder
-DTSTAMP:20261208T001704Z
-DTSTART:20270130T133000Z
-DTEND:20270130T193000Z
-SUMMARY:Polar Challenge
-LOCATION:Sand Hill Scout Reservation\, Brooksville\, Florida
-DESCRIPTION:Greater Tampa Bay Area Council\nhttps://global.scoutingevent.c
- om/089-Polarchallenge27\n\nEngineering\, Geocaching\, Orienteering\n\nPol
- ar Challenge – A Winter Scouting Adventure!\nBundle up\, brave the chil
- l\, and get ready for an unforgettable adventure!\nJoin the Greater Tampa
-  Bay Area Council for the Polar Challenge\, an action-packed day of winte
- r-inspired fun\, outdoor exploration\, and exciting challenges for Cub Sc
- outs and Scouts BSA!\nAre you brave enough to take the Polar Bear Plunge?
-  Put your skills to the test as you explore the outdoors\, discover the s
- cience behind winter\, and tackle exciting adventures with your fellow 
-URL:https://global.scoutingevent.com/089-Polarchallenge27
-END:VEVENT
-BEGIN:VEVENT
 UID:251617@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270205T050000Z
 DTEND:20270208T045900Z
 SUMMARY:2027 TNAW – TNAW - Overnight Camping
@@ -460,7 +457,7 @@ URL:https://global.scoutingevent.com/083-TNAW
 END:VEVENT
 BEGIN:VEVENT
 UID:251618@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270206T120000Z
 DTEND:20270207T030000Z
 SUMMARY:2027 TNAW – TNAW - Day Visitor
@@ -477,8 +474,26 @@ DESCRIPTION:Central Florida Council\nhttps://global.scoutingevent.com/083-
 URL:https://global.scoutingevent.com/083-TNAW
 END:VEVENT
 BEGIN:VEVENT
+UID:279874@scout-event-finder
+DTSTAMP:20261208T222315Z
+DTSTART:20270206T150000Z
+DTEND:20270206T190000Z
+SUMMARY:Polar Challenge
+LOCATION:Sand Hill Scout Reservation\, Brooksville\, Florida
+DESCRIPTION:Greater Tampa Bay Area Council\nhttps://global.scoutingevent.c
+ om/089-Polarchallenge27\n\nEngineering\, Geocaching\, Orienteering\n\nPol
+ ar Challenge – A Winter Scouting Adventure!\nBundle up\, brave the chil
+ l\, and get ready for an unforgettable adventure!\nJoin the Greater Tampa
+  Bay Area Council for the Polar Challenge\, an action-packed day of winte
+ r-inspired fun\, outdoor exploration\, and exciting challenges for Cub Sc
+ outs and Scouts BSA!\nAre you brave enough to take the Polar Bear Plunge?
+  Put your skills to the test as you explore the outdoors\, discover the s
+ cience behind winter\, and tackle exciting adventures with your fellow 
+URL:https://global.scoutingevent.com/089-Polarchallenge27
+END:VEVENT
+BEGIN:VEVENT
 UID:260709@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270213T140000Z
 DTEND:20270215T220000Z
 SUMMARY:National Youth Leadership Training (NYLT) – Session 2
@@ -496,7 +511,7 @@ URL:https://global.scoutingevent.com/664-NYLT27
 END:VEVENT
 BEGIN:VEVENT
 UID:270512@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270219T220000Z
 DTEND:20270221T160000Z
 SUMMARY:Rescueree
@@ -515,7 +530,7 @@ URL:https://global.scoutingevent.com/089-119039
 END:VEVENT
 BEGIN:VEVENT
 UID:272858@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270220T143000Z
 DTEND:20270220T183000Z
 SUMMARY:Stamp Collecting Merit Badge- Clearwater Stamp Club
@@ -533,7 +548,7 @@ URL:https://global.scoutingevent.com/089-120401
 END:VEVENT
 BEGIN:VEVENT
 UID:276359@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270226T220000Z
 DTEND:20270228T160000Z
 SUMMARY:Lighthouse District Mosquitoree
@@ -551,7 +566,7 @@ URL:https://global.scoutingevent.com/085-LHMosquitoree
 END:VEVENT
 BEGIN:VEVENT
 UID:279969@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270313T130000Z
 DTEND:20270313T220000Z
 SUMMARY:Summer Camp Staff Training Weekend – Session 1
@@ -569,7 +584,7 @@ URL:https://global.scoutingevent.com/085-SCSTW
 END:VEVENT
 BEGIN:VEVENT
 UID:269092@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270319T210000Z
 DTEND:20270321T140000Z
 SUMMARY:Timuqua District Twilight The Camp O Ree
@@ -588,7 +603,7 @@ URL:https://global.scoutingevent.com/083-TimuquaDistrictTwilightTheCampORe
 END:VEVENT
 BEGIN:VEVENT
 UID:276578@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270403T130000Z
 DTEND:20270403T200000Z
 SUMMARY:Youth Law Day
@@ -606,7 +621,7 @@ URL:https://global.scoutingevent.com/085-YouthLawDay
 END:VEVENT
 BEGIN:VEVENT
 UID:280507@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270409T220000Z
 DTEND:20270411T170000Z
 SUMMARY:Eagle Empire Spring BALOO/IOLS
@@ -624,7 +639,7 @@ URL:https://global.scoutingevent.com/083-124346
 END:VEVENT
 BEGIN:VEVENT
 UID:272533@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270423T210000Z
 DTEND:20270425T150000Z
 SUMMARY:Summer Camp Staff Training Weekend – Session 2
@@ -642,7 +657,7 @@ URL:https://global.scoutingevent.com/085-SCSTW
 END:VEVENT
 BEGIN:VEVENT
 UID:279968@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270521T210000Z
 DTEND:20270523T150000Z
 SUMMARY:Summer Camp Staff Training Weekend – Session 3
@@ -660,7 +675,7 @@ URL:https://global.scoutingevent.com/085-SCSTW
 END:VEVENT
 BEGIN:VEVENT
 UID:257836@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270606T180000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 1
@@ -678,7 +693,7 @@ URL:https://global.scoutingevent.com/773-SC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261315@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270607T130000Z
 DTEND:20270611T200000Z
 SUMMARY:Cub Scout Day Camp
@@ -696,7 +711,7 @@ URL:https://global.scoutingevent.com/664-CSDC27
 END:VEVENT
 BEGIN:VEVENT
 UID:257837@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 2
@@ -714,7 +729,7 @@ URL:https://global.scoutingevent.com/773-SC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277457@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270620T120000Z
 DTEND:20270626T210000Z
 SUMMARY:Scouts BSA Summer Camp – Week 1
@@ -732,7 +747,7 @@ URL:https://global.scoutingevent.com/085-Scoutbsasummercamp
 END:VEVENT
 BEGIN:VEVENT
 UID:257839@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270620T180000Z
 DTEND:20270623T140000Z
 SUMMARY:Cub Scout Resident Camp 2027 – Cub Scout Resident Camp
@@ -749,7 +764,7 @@ URL:https://global.scoutingevent.com/773-RC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277458@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270627T120000Z
 DTEND:20270703T210000Z
 SUMMARY:Scouts BSA Summer Camp – Week 2
@@ -767,7 +782,7 @@ URL:https://global.scoutingevent.com/085-Scoutbsasummercamp
 END:VEVENT
 BEGIN:VEVENT
 UID:279883@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270711T160000Z
 DTEND:20270717T210000Z
 SUMMARY:Sea Scout Summer Port
@@ -784,7 +799,7 @@ URL:https://global.scoutingevent.com/085-SeaScoutSummerPort
 END:VEVENT
 BEGIN:VEVENT
 UID:268721@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270713T090000Z
 DTEND:20270719T035900Z
 SUMMARY:2027 Council Sea Base Contingent
@@ -804,7 +819,7 @@ URL:https://global.scoutingevent.com/272-2027SeaBase
 END:VEVENT
 BEGIN:VEVENT
 UID:272636@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270731T040000Z
 DTEND:20270806T035900Z
 SUMMARY:Florida Sea Base 2027 Council Crew
@@ -822,7 +837,7 @@ URL:https://global.scoutingevent.com/421-SeaBase27
 END:VEVENT
 BEGIN:VEVENT
 UID:275490@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270917T210000Z
 DTEND:20270919T150000Z
 SUMMARY:Venturing and Sea Scout Super Weekend
@@ -839,7 +854,7 @@ URL:https://global.scoutingevent.com/773-CrewShip2027
 END:VEVENT
 BEGIN:VEVENT
 UID:260745@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271105T213000Z
 DTEND:20271107T170000Z
 SUMMARY:Aiming for the Arrow
@@ -857,7 +872,7 @@ URL:https://global.scoutingevent.com/089-113766
 END:VEVENT
 BEGIN:VEVENT
 UID:260734@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271106T140000Z
 DTEND:20271106T190000Z
 SUMMARY:Cub Adventure Series- Sand Hill
@@ -875,7 +890,7 @@ URL:https://global.scoutingevent.com/089-113761
 END:VEVENT
 BEGIN:VEVENT
 UID:260748@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271119T230000Z
 DTEND:20271121T170000Z
 SUMMARY:Leave No Trace - Level 1 Course
@@ -893,7 +908,7 @@ URL:https://global.scoutingevent.com/089-113770
 END:VEVENT
 BEGIN:VEVENT
 UID:257857@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271227T180000Z
 DTEND:20271231T153000Z
 SUMMARY:2027 Scouts BSA Winter Camp

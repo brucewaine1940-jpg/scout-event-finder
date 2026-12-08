@@ -6,8 +6,27 @@ X-WR-CALNAME:Scout Events – Georgia Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:280996@scout-event-finder
+DTSTAMP:20261208T222315Z
+DTSTART:20261220T180000Z
+DTEND:20261220T223000Z
+SUMMARY:Artificial Intelligence Merit Badge – Artificial Intelligence MB
+  Dec 2026
+LOCATION:Georgia-Carolina Nature & Adventure Center\, Evans\, Georgia
+DESCRIPTION:Georgia-Carolina Council\nhttps://global.scoutingevent.com/093
+ -AI\n\nNature\n\nThe Artificial Intelligence (AI) Merit Badge introduces 
+ Scouts to the fundamentals of AI and automation through hands-on activiti
+ es and real-world examples. Scouts learn key terms\, explore how AI and a
+ utomation are used in daily life\, school\, and work\, and examine ethica
+ l concerns like bias and privacy. They also investigate deepfakes\, pract
+ ice communicating effectively with AI\, and apply their knowledge through
+  a project or teaching activity. Finally\, Scouts explore career paths in
+  AI by resear
+URL:https://global.scoutingevent.com/093-AI
+END:VEVENT
+BEGIN:VEVENT
 UID:280019@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261221T140000Z
 DTEND:20261221T180000Z
 SUMMARY:Military Service and Veterans Merit Badge – Military Service MB 
@@ -26,7 +45,7 @@ URL:https://global.scoutingevent.com/093-mil
 END:VEVENT
 BEGIN:VEVENT
 UID:269353@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20261227T180000Z
 DTEND:20261231T140000Z
 SUMMARY:Bert Adams Winter Camp 2026 – Winter Camp 2026
@@ -45,7 +64,7 @@ URL:https://global.scoutingevent.com/092-Winter26
 END:VEVENT
 BEGIN:VEVENT
 UID:274861@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270206T133000Z
 DTEND:20270206T220000Z
 SUMMARY:Shooting Sports Merit Badge Day – Rifle Merit Badge
@@ -63,7 +82,7 @@ URL:https://global.scoutingevent.com/093-121383
 END:VEVENT
 BEGIN:VEVENT
 UID:277507@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270212T150000Z
 DTEND:20270212T183000Z
 SUMMARY:Art Merit Badge – Jan 2027 Art
@@ -81,7 +100,7 @@ URL:https://global.scoutingevent.com/093-artmb
 END:VEVENT
 BEGIN:VEVENT
 UID:269914@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -100,7 +119,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:271603@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270227T130000Z
 DTEND:20270227T190000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -119,7 +138,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:277731@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270417T130000Z
 DTEND:20270418T035900Z
 SUMMARY:CTC Merit Badge University
@@ -141,7 +160,7 @@ URL:https://global.scoutingevent.com/091-CTCMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:275750@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270508T114500Z
 DTEND:20270508T193000Z
 SUMMARY:Spring Merit Badge Day 2027 – Merit Badge Classes
@@ -163,7 +182,7 @@ URL:https://global.scoutingevent.com/095-121802
 END:VEVENT
 BEGIN:VEVENT
 UID:259293@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270613T040000Z
 DTEND:20270620T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 1
@@ -181,7 +200,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:259294@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 2
@@ -199,7 +218,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:279308@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270828T120000Z
 DTEND:20270828T200000Z
 SUMMARY:Personal Management Merit Badge Day
@@ -218,7 +237,7 @@ URL:https://global.scoutingevent.com/092-123736
 END:VEVENT
 BEGIN:VEVENT
 UID:279310@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20270924T220000Z
 DTEND:20270926T160000Z
 SUMMARY:Scout Skills
@@ -242,7 +261,7 @@ URL:https://global.scoutingevent.com/092-123738
 END:VEVENT
 BEGIN:VEVENT
 UID:275747@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271106T114500Z
 DTEND:20271106T193000Z
 SUMMARY:Fall Merit Badge Day 2027 – Merit Badge Classes
@@ -264,7 +283,7 @@ URL:https://global.scoutingevent.com/095-121800
 END:VEVENT
 BEGIN:VEVENT
 UID:279306@scout-event-finder
-DTSTAMP:20261208T001704Z
+DTSTAMP:20261208T222315Z
 DTSTART:20271112T220000Z
 DTEND:20271114T170000Z
 SUMMARY:Conservation Weekend 2027
