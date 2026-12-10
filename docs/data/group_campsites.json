@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "home": "91401",
  "radiusMiles": 200,
  "campgrounds": [
@@ -60,7 +60,7 @@
   {
    "id": "231968",
    "name": "Deer Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.332676,
    "lng": -117.839269,
@@ -168,7 +168,7 @@
   {
    "id": "233993",
    "name": "Fishermans Group",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.2467083,
    "lng": -117.1108222,
@@ -186,7 +186,7 @@
   {
    "id": "234000",
    "name": "Tent Peg Group",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.262011,
    "lng": -117.100292,
@@ -204,7 +204,7 @@
   {
    "id": "233952",
    "name": "Shady Cove Group Campground",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.207894,
    "lng": -117.043617,
@@ -240,7 +240,7 @@
   {
    "id": "231964",
    "name": "Big Pine Equestrian Group Campground",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.319623,
    "lng": -117.013057,
@@ -258,7 +258,7 @@
   {
    "id": "231971",
    "name": "Ironwood Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.304141,
    "lng": -117.013193,
@@ -276,7 +276,7 @@
   {
    "id": "231965",
    "name": "Bluff Mesa Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.223418,
    "lng": -116.971633,
@@ -294,7 +294,7 @@
   {
    "id": "231970",
    "name": "Grays Peak Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.273467,
    "lng": -116.970668,
@@ -312,7 +312,7 @@
   {
    "id": "231966",
    "name": "Boulder Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.22365685,
    "lng": -116.9445452,
@@ -330,7 +330,7 @@
   {
    "id": "231967",
    "name": "Buttercup Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.235479,
    "lng": -116.880603,
@@ -348,7 +348,7 @@
   {
    "id": "232031",
    "name": "Council",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.171543,
    "lng": -116.882146,
@@ -366,7 +366,7 @@
   {
    "id": "231976",
    "name": "San Gorgonio",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.173161,
    "lng": -116.868362,
@@ -384,7 +384,7 @@
   {
    "id": "232068",
    "name": "Lobo Group",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.176131,
    "lng": -116.861995,
@@ -402,7 +402,7 @@
   {
    "id": "233681",
    "name": "Oso Group",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.175705,
    "lng": -116.862455,
@@ -420,7 +420,7 @@
   {
    "id": "231974",
    "name": "Tanglewood Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.29285,
    "lng": -116.864235,
@@ -438,7 +438,7 @@
   {
    "id": "232351",
    "name": "Green Spot Equestrian Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.225776,
    "lng": -116.810463,
@@ -456,7 +456,7 @@
   {
    "id": "232057",
    "name": "Heart Bar Equestrian",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.159537,
    "lng": -116.785641,
@@ -474,7 +474,7 @@
   {
    "id": "232100",
    "name": "Skyline",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.15393,
    "lng": -116.782637,
@@ -492,7 +492,7 @@
   {
    "id": "232030",
    "name": "Coon Creek Group Campground",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.150014,
    "lng": -116.771205,
@@ -510,7 +510,7 @@
   {
    "id": "231972",
    "name": "Juniper Springs Group Camp",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 34.219802,
    "lng": -116.716847,
@@ -528,7 +528,7 @@
   {
    "id": "232020",
    "name": "Black Mountain (San Bernardino)",
-   "area": "San Bernardino National Forest",
+   "area": "John Wayne National Forest",
    "agency": "USDA Forest Service",
    "lat": 33.8341667,
    "lng": -116.7388889,

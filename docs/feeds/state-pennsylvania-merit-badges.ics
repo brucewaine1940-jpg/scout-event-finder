@@ -6,8 +6,44 @@ X-WR-CALNAME:Scout Events – Pennsylvania Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:281071@scout-event-finder
+DTSTAMP:20261210T011954Z
+DTSTART:20261218T233000Z
+DTEND:20261219T020000Z
+SUMMARY:Hawk Mountain Council Merit Badge Series – American Labor
+LOCATION:Beaver Family Service Center\, Reading\, Pennsylvania
+DESCRIPTION:Hawk Mountain Council\nhttps://global.scoutingevent.com/528-12
+ 4617\n\nAmerican Labor\, Reading\, Merit Badge Counselor\n\nHawk Mountain
+  Council Merit Badge Series\nExplore new interests. Develop new skills. D
+ iscover new opportunities.\nHawk Mountain Council's Merit Badge Series pr
+ ovides Scouts BSA youth with opportunities throughout the year to explore
+  new interests\, develop practical skills\, and work toward merit badge r
+ equirements under the guidance of knowledgeable merit badge counselors.\n
+ From hands-on workshops and skilled trades to science\, technology\, outd
+ oor skills\, and citizenship\, there's always something ne
+URL:https://global.scoutingevent.com/528-124617
+END:VEVENT
+BEGIN:VEVENT
+UID:281239@scout-event-finder
+DTSTAMP:20261210T011954Z
+DTSTART:20261219T153000Z
+DTEND:20261219T163000Z
+SUMMARY:Personal Fitness Day – Cub Scouts
+LOCATION:Easy Fix Fitness\, Irwin\, Pennsylvania
+DESCRIPTION:Westmoreland-Fayette Council\nhttps://global.scoutingevent.com
+ /512-PersonalFitness\n\nPersonal Fitness\n\nContact\nWhen & Where\nCub Sc
+ outs\nCub Scouts\nEasy Fix Fitness\nSaturday 12-19-2026\n10:30 AM ET to 1
+ 1:30 AM ET\nMore Information\nMap of Session\n$\nView Pricing\n1069 Sun V
+ alley Rd\nIrwin\, Pennsylvania 15642\nRegistration Closes:\n&nbsp12-18-20
+ 26 11:59 PM\nScouts BSA Merit Badge\nScouts BSA Merit Badge\nEasy Fix Fit
+ ness\nSaturday 12-19-2026\n12:00 PM ET to 1:00 PM ET\nMore Information\nM
+ ap of Session\n$\nView Pricing\n1069 Sun Valley Rd\nIrwin\, Pennsylvania 
+ 15642\nRegistration Closes:\n&nbsp12-18-2026 11:59 PM
+URL:https://global.scoutingevent.com/512-PersonalFitness
+END:VEVENT
+BEGIN:VEVENT
 UID:280524@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Disabilities Awareness – Disabilities Awarenes
@@ -26,7 +62,7 @@ URL:https://global.scoutingevent.com/539-124357
 END:VEVENT
 BEGIN:VEVENT
 UID:280460@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Electricity – Electricity Merit Badge
@@ -44,7 +80,7 @@ URL:https://global.scoutingevent.com/539-124315
 END:VEVENT
 BEGIN:VEVENT
 UID:277415@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20261229T140000Z
 DTEND:20261229T210000Z
 SUMMARY:Merit Badge Day - Movie Making – Movie Making Merit Badge
@@ -61,8 +97,26 @@ DESCRIPTION:Chester County Council\nhttps://global.scoutingevent.com/539-1
 URL:https://global.scoutingevent.com/539-122682
 END:VEVENT
 BEGIN:VEVENT
+UID:281243@scout-event-finder
+DTSTAMP:20261210T011954Z
+DTSTART:20270107T233000Z
+DTEND:20270108T020000Z
+SUMMARY:Hawk Mountain Council Merit Badge Series – American Labor
+LOCATION:Beaver Family Service Center\, Reading\, Pennsylvania
+DESCRIPTION:Hawk Mountain Council\nhttps://global.scoutingevent.com/528-12
+ 4617\n\nAmerican Labor\, Reading\, Merit Badge Counselor\n\nHawk Mountain
+  Council Merit Badge Series\nExplore new interests. Develop new skills. D
+ iscover new opportunities.\nHawk Mountain Council's Merit Badge Series pr
+ ovides Scouts BSA youth with opportunities throughout the year to explore
+  new interests\, develop practical skills\, and work toward merit badge r
+ equirements under the guidance of knowledgeable merit badge counselors.\n
+ From hands-on workshops and skilled trades to science\, technology\, outd
+ oor skills\, and citizenship\, there's always something ne
+URL:https://global.scoutingevent.com/528-124617
+END:VEVENT
+BEGIN:VEVENT
 UID:278695@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270213T130000Z
 DTEND:20270213T213000Z
 SUMMARY:2027 Merit Badge College
@@ -84,7 +138,7 @@ URL:https://global.scoutingevent.com/533-2027_MeritBadgeCollege
 END:VEVENT
 BEGIN:VEVENT
 UID:276833@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270215T140000Z
 DTEND:20270215T210000Z
 SUMMARY:Merit Badge Day - Engineering – Engineering Merit Badge
@@ -102,7 +156,7 @@ URL:https://global.scoutingevent.com/539-122362
 END:VEVENT
 BEGIN:VEVENT
 UID:271973@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270220T140000Z
 DTEND:20270220T210000Z
 SUMMARY:DaVinci Science Center Merit Badge Days – Composite Materials Me
@@ -122,7 +176,7 @@ URL:https://global.scoutingevent.com/502-DaVinciMBdays
 END:VEVENT
 BEGIN:VEVENT
 UID:276589@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270402T220000Z
 DTEND:20270404T210000Z
 SUMMARY:Orienteering Merit Badge Weekend
@@ -140,7 +194,7 @@ URL:https://global.scoutingevent.com/528-122215
 END:VEVENT
 BEGIN:VEVENT
 UID:270867@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270712T130000Z
 DTEND:20270716T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 1: 
@@ -159,7 +213,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:276727@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270718T160000Z
 DTEND:20270722T160000Z
 SUMMARY:Specialty Merit Badge Camp 2027 – Specialty Merit Badge Camp
@@ -179,7 +233,7 @@ URL:https://global.scoutingevent.com/497-122316
 END:VEVENT
 BEGIN:VEVENT
 UID:270868@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270719T130000Z
 DTEND:20270723T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 2: 
@@ -198,7 +252,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:275687@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270726T123000Z
 DTEND:20270730T193000Z
 SUMMARY:2027 Musser Adventure Day Camp – STEM Adventure Day Camp: July
@@ -216,7 +270,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:270995@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270802T120000Z
 DTEND:20270806T210000Z
 SUMMARY:2027 Merit Badge Day Camp
@@ -238,7 +292,7 @@ URL:https://global.scoutingevent.com/525-119342
 END:VEVENT
 BEGIN:VEVENT
 UID:271286@scout-event-finder
-DTSTAMP:20261208T222315Z
+DTSTAMP:20261210T011954Z
 DTSTART:20270911T130000Z
 DTEND:20270911T190000Z
 SUMMARY:Anawanna Trails Merit Badge Day – Automotive Maintence
