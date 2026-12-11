@@ -7,183 +7,189 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:270084@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270206T130000Z
 DTEND:20270206T190000Z
 SUMMARY:2027 Cub Scout Winter Fun Day
 LOCATION:Camp Roosevelt\, Clifton\, Maine
-DESCRIPTION:Katahdin Area Council\nhttps://global.scoutingevent.com/216-Cu
- bWinter2027\n\n\n\nWe can’t wait to see you for a day full of snow\, sm
- iles\, and Scouting fun!  Grab your winter gear\, bring the whole family
- \, and get ready for games\, good food\, and great memories at Camp Roose
- velt!  Don’t forget to bring a can of chicken noodle soup to add to ou
- r hearty camp lunch — it’s part of the fun and fellowship that makes
-  Winter Fun Day special!\nWhen & Where\nClick here to register\nCamp Roos
- evelt\nSaturday 02-06-2027\n8:00 AM ET to 2:00 PM ET\nMore Information\nM
- ap of Event\n$\nView Pricing\nCoord
+DESCRIPTION:REGISTER BY Wed Feb 3\, 2027 12:00 PM\n\nKatahdin Area Council
+ \nhttps://global.scoutingevent.com/216-CubWinter2027\n\n\n\nWe can’t wa
+ it to see you for a day full of snow\, smiles\, and Scouting fun!  Grab 
+ your winter gear\, bring the whole family\, and get ready for games\, goo
+ d food\, and great memories at Camp Roosevelt!  Don’t forget to bring 
+ a can of chicken noodle soup to add to our hearty camp lunch — it’s 
+ part of the fun and fellowship that makes Winter Fun Day special!\nWhen &
+  Where\nClick here to register\nCamp Roosevelt\nSaturday 02-06-2027\n8:00
+  AM ET to 2:00 PM ET\nMore Information\nMap of Event\n$\nView Pricing\nCo
+ ord
 URL:https://global.scoutingevent.com/216-CubWinter2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271377@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270227T120000Z
 DTEND:20270227T210000Z
 SUMMARY:2027 Kennebec Valley Merit Badge College – KV Merit Badge Colleg
  e February
 LOCATION:TBD\, TBD\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_K
- V_MBC\n\n\n\nMerit Badge College\nFeb. 8\, Mar. 8\, and April 26*\n(*for 
- 90-day badge requirements and pre-arranged classes)\nAugusta First Church
-  of the Nazarene\n30 Nazarene Dr\, Augusta\, ME 04330\nScouts must attend
-  the same classes on dates provided and do homework and/or prerequisites 
- to achieve badge(s) chosen.  Please select only one class from each sess
- ion.\nScouts\,\ncontact the counselor of your choice for that badge. You 
- are not registered in a badge until\nyou\nhave connected and confirmed yo
- ur spot with the 
+DESCRIPTION:REGISTER BY Sat Feb 20\, 2027 12:00 AM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-2027_KV_MBC\n\n\n\nMerit Badge Colleg
+ e\nFeb. 8\, Mar. 8\, and April 26*\n(*for 90-day badge requirements and p
+ re-arranged classes)\nAugusta First Church of the Nazarene\n30 Nazarene D
+ r\, Augusta\, ME 04330\nScouts must attend the same classes on dates prov
+ ided and do homework and/or prerequisites to achieve badge(s) chosen.  P
+ lease select only one class from each session.\nScouts\,\ncontact the cou
+ nselor of your choice for that badge. You are not registered in a badge u
+ ntil\nyou\nhave connected and confirmed your spot with the 
 URL:https://global.scoutingevent.com/218-2027_KV_MBC
 END:VEVENT
 BEGIN:VEVENT
 UID:271378@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270320T110000Z
 DTEND:20270327T200000Z
 SUMMARY:2027 Kennebec Valley Merit Badge College – KV Merit Badge Colleg
  e March
 LOCATION:TBD\, TBD\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_K
- V_MBC\n\n\n\nMerit Badge College\nFeb. 8\, Mar. 8\, and April 26*\n(*for 
- 90-day badge requirements and pre-arranged classes)\nAugusta First Church
-  of the Nazarene\n30 Nazarene Dr\, Augusta\, ME 04330\nScouts must attend
-  the same classes on dates provided and do homework and/or prerequisites 
- to achieve badge(s) chosen.  Please select only one class from each sess
- ion.\nScouts\,\ncontact the counselor of your choice for that badge. You 
- are not registered in a badge until\nyou\nhave connected and confirmed yo
- ur spot with the 
+DESCRIPTION:REGISTER BY Sat Feb 20\, 2027 12:00 AM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-2027_KV_MBC\n\n\n\nMerit Badge Colleg
+ e\nFeb. 8\, Mar. 8\, and April 26*\n(*for 90-day badge requirements and p
+ re-arranged classes)\nAugusta First Church of the Nazarene\n30 Nazarene D
+ r\, Augusta\, ME 04330\nScouts must attend the same classes on dates prov
+ ided and do homework and/or prerequisites to achieve badge(s) chosen.  P
+ lease select only one class from each session.\nScouts\,\ncontact the cou
+ nselor of your choice for that badge. You are not registered in a badge u
+ ntil\nyou\nhave connected and confirmed your spot with the 
 URL:https://global.scoutingevent.com/218-2027_KV_MBC
 END:VEVENT
 BEGIN:VEVENT
 UID:270085@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270507T200000Z
 DTEND:20270509T140000Z
 SUMMARY:2027 Cub Scout Spring Fling
 LOCATION:Camp Roosevelt\, Clifton\, Maine
-DESCRIPTION:Katahdin Area Council\nhttps://global.scoutingevent.com/216-Sp
- ringFling27\n\n\n\nCalling all Cub Scout friends and families! Blast off 
- for an unforgettable\, fun-filled weekend at Camp Roosevelt as we embark 
- on an exciting Outer Space Explorers adventure! Join us for a family camp
- ing experience packed with space-themed games\, hands-on activities\, out
- door adventures\, creative crafts\, and campfire fun. Whether you're a se
- asoned camper or preparing for your very first mission\, Spring Fling is 
- the perfect opportunity to unplug\, explore\, and make lasting memories t
- ogether. Pack yo
+DESCRIPTION:REGISTER BY Wed May 5\, 2027 11:59 PM\n\nKatahdin Area Council
+ \nhttps://global.scoutingevent.com/216-SpringFling27\n\n\n\nCalling all C
+ ub Scout friends and families! Blast off for an unforgettable\, fun-fille
+ d weekend at Camp Roosevelt as we embark on an exciting Outer Space Explo
+ rers adventure! Join us for a family camping experience packed with space
+ -themed games\, hands-on activities\, outdoor adventures\, creative craft
+ s\, and campfire fun. Whether you're a seasoned camper or preparing for y
+ our very first mission\, Spring Fling is the perfect opportunity to unplu
+ g\, explore\, and make lasting memories together. Pack yo
 URL:https://global.scoutingevent.com/216-SpringFling27
 END:VEVENT
 BEGIN:VEVENT
 UID:272062@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270521T220000Z
 DTEND:20270522T220000Z
 SUMMARY:2027 Kennebec Valley SPRING BALOO & IOLS Training – 2026 BALOO/I
  OLS Training
 LOCATION:Camp Bomazeen\, Belgrade\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_K
- V_BALOO\n\nBALOO\, IOLS\, Position-Specific Leader Training\n\nBALOO\n&\n
- IOLS\nTraining\nMay 21st 6pm - May 23rd 6pm\nCamp Bomazeen\nCost: $20 to 
- cover cost of food and supplies- which can be paid at the door but regist
- ration must be done online.\nPick either training for your required posit
- ion.\nBasic Adult Leader Outdoor Orientation Training (BALOO)\nBALOO\nis
-  the Cub Scout leader training required for any Cub Scout den or pack cam
- pout\, including pack camping overnighters and Webelos den overnighters. 
- Packs are required to have at least 1\nBALOO\ntrained leader in at
+DESCRIPTION:REGISTER BY Wed May 19\, 2027 11:59 PM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-2027_KV_BALOO\n\nBALOO\, IOLS\, Posit
+ ion-Specific Leader Training\n\nBALOO\n&\nIOLS\nTraining\nMay 21st 6pm - 
+ May 23rd 6pm\nCamp Bomazeen\nCost: $20 to cover cost of food and supplies
+ - which can be paid at the door but registration must be done online.\nPi
+ ck either training for your required position.\nBasic Adult Leader Outdoo
+ r Orientation Training (BALOO)\nBALOO\nis the Cub Scout leader training 
+ required for any Cub Scout den or pack campout\, including pack camping o
+ vernighters and Webelos den overnighters. Packs are required to have at l
+ east 1\nBALOO\ntrained leader in at
 URL:https://global.scoutingevent.com/218-2027_KV_BALOO
 END:VEVENT
 BEGIN:VEVENT
 UID:279807@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T180000Z
 DTEND:20270717T010000Z
 SUMMARY:2027 Camp William Hinds Summer Camp – Week 1
 LOCATION:Camp William Hinds\, Raymond\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_H
- indsResident\n\n\n\nCamp Hinds - Resident BSA Summer 2027\nOffering TWO W
- EEKS of Amazing Program!\nWeek 1 – July 11 - July 16\nWeek 2 – July 1
- 8 - July 23\nRegister for\nSUMMER 2026\nat the SAME Early Bird Rate of 20
- 25\,\n$510\nonly until\nOCTOBER 31\, 2025!\nRegister and pay\nbefore ___\
- nto lock in the\nEarly Bird price of $625\nAfter May 1\,\nprice increase 
- to\n$675\nAll registrations must be complete and paid in full for\nDiscou
- nt Rates to Apply\nCamperships\, sibling discounts\, and multiple week di
- scounts are available!\nLeader Fees\n2-
+DESCRIPTION:REGISTER BY Sat Jul 3\, 2027 11:59 PM\n\nPine Tree Council\nht
+ tps://global.scoutingevent.com/218-2027_HindsResident\n\n\n\nCamp Hinds -
+  Resident BSA Summer 2027\nOffering TWO WEEKS of Amazing Program!\nWeek 1
+  – July 11 - July 16\nWeek 2 – July 18 - July 23\nRegister for\nSUMME
+ R 2026\nat the SAME Early Bird Rate of 2025\,\n$510\nonly until\nOCTOBER 
+ 31\, 2025!\nRegister and pay\nbefore ___\nto lock in the\nEarly Bird pric
+ e of $625\nAfter May 1\,\nprice increase to\n$675\nAll registrations must
+  be complete and paid in full for\nDiscount Rates to Apply\nCamperships\,
+  sibling discounts\, and multiple week discounts are available!\nLeader F
+ ees\n2-
 URL:https://global.scoutingevent.com/218-2027_HindsResident
 END:VEVENT
 BEGIN:VEVENT
 UID:279806@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T180000Z
 DTEND:20270724T010000Z
 SUMMARY:2027 Camp William Hinds Summer Camp – Week 2
 LOCATION:Camp William Hinds\, Raymond\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_H
- indsResident\n\n\n\nCamp Hinds - Resident BSA Summer 2027\nOffering TWO W
- EEKS of Amazing Program!\nWeek 1 – July 11 - July 16\nWeek 2 – July 1
- 8 - July 23\nRegister for\nSUMMER 2026\nat the SAME Early Bird Rate of 20
- 25\,\n$510\nonly until\nOCTOBER 31\, 2025!\nRegister and pay\nbefore ___\
- nto lock in the\nEarly Bird price of $625\nAfter May 1\,\nprice increase 
- to\n$675\nAll registrations must be complete and paid in full for\nDiscou
- nt Rates to Apply\nCamperships\, sibling discounts\, and multiple week di
- scounts are available!\nLeader Fees\n2-
+DESCRIPTION:REGISTER BY Sun Jul 11\, 2027 11:59 PM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-2027_HindsResident\n\n\n\nCamp Hinds 
+ - Resident BSA Summer 2027\nOffering TWO WEEKS of Amazing Program!\nWeek 
+ 1 – July 11 - July 16\nWeek 2 – July 18 - July 23\nRegister for\nSUMM
+ ER 2026\nat the SAME Early Bird Rate of 2025\,\n$510\nonly until\nOCTOBER
+  31\, 2025!\nRegister and pay\nbefore ___\nto lock in the\nEarly Bird pri
+ ce of $625\nAfter May 1\,\nprice increase to\n$675\nAll registrations mus
+ t be complete and paid in full for\nDiscount Rates to Apply\nCamperships\
+ , sibling discounts\, and multiple week discounts are available!\nLeader 
+ Fees\n2-
 URL:https://global.scoutingevent.com/218-2027_HindsResident
 END:VEVENT
 BEGIN:VEVENT
 UID:258482@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270801T170000Z
 DTEND:20270806T140000Z
 SUMMARY:2027 Cub Scout Resident Camp
 LOCATION:Camp Roosevelt\, Clifton\, Maine
-DESCRIPTION:Katahdin Area Council\nhttps://global.scoutingevent.com/216-20
- 27CSResidentCamp\n\n\n\nDive into an unforgettable week of fun and discov
- ery at Cub Scout Resident Camp at Camp Roosevelt! Cub Scouts will enjoy h
- ands-on activities\, outdoor adventures\, and classic camp experiences de
- signed just for them. From trying new skills and exploring the outdoors t
- o making new friends and building confidence\, every day is filled with e
- xcitement and growth.\nScouts will participate in age-appropriate program
- s that encourage teamwork\, imagination\, and a love for the outdoors—a
- ll in a safe\, support
+DESCRIPTION:REGISTER BY Fri Jul 23\, 2027 11:59 PM\n\nKatahdin Area Counci
+ l\nhttps://global.scoutingevent.com/216-2027CSResidentCamp\n\n\n\nDive in
+ to an unforgettable week of fun and discovery at Cub Scout Resident Camp 
+ at Camp Roosevelt! Cub Scouts will enjoy hands-on activities\, outdoor ad
+ ventures\, and classic camp experiences designed just for them. From tryi
+ ng new skills and exploring the outdoors to making new friends and buildi
+ ng confidence\, every day is filled with excitement and growth.\nScouts w
+ ill participate in age-appropriate programs that encourage teamwork\, ima
+ gination\, and a love for the outdoors—all in a safe\, support
 URL:https://global.scoutingevent.com/216-2027CSResidentCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:272090@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271015T210000Z
 DTEND:20271016T210000Z
 SUMMARY:2027 Casco Bay Fall BALOO/IOLS Training – 2027 BALOO/IOLS Traini
  ng
 LOCATION:Camp William Hinds\, Raymond\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-119968
- \n\nBALOO\, IOLS\, Position-Specific Leader Training\n\nBALOO\n&\nIOLS\nT
- raining\nSeptember 14-15\, 2024\nCAMP HINDS- RAYMOND\, MAINE\nCost: $20 t
- o cover cost of food and supplies\nBasic Adult Leader Outdoor Orientation
-  Training (BALOO)\nBALOO is the Cub Scout leader training required for a
- ny Cub Scout den or pack campout\, including pack camping overnighters an
- d Webelos den overnighters. Packs are required to have at least 1 BALOO t
- rained leader in attendance at every campout.\nBALOO training is comprise
- d of\ntwo\ncomponents—\nan online component\nand a practical\, 
+DESCRIPTION:REGISTER BY Wed Oct 13\, 2027 11:59 PM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-119968\n\nBALOO\, IOLS\, Position-Spe
+ cific Leader Training\n\nBALOO\n&\nIOLS\nTraining\nSeptember 14-15\, 2024
+ \nCAMP HINDS- RAYMOND\, MAINE\nCost: $20 to cover cost of food and suppli
+ es\nBasic Adult Leader Outdoor Orientation Training (BALOO)\nBALOO is th
+ e Cub Scout leader training required for any Cub Scout den or pack campou
+ t\, including pack camping overnighters and Webelos den overnighters. Pac
+ ks are required to have at least 1 BALOO trained leader in attendance at 
+ every campout.\nBALOO training is comprised of\ntwo\ncomponents—\nan on
+ line component\nand a practical\, 
 URL:https://global.scoutingevent.com/218-119968
 END:VEVENT
 BEGIN:VEVENT
 UID:272088@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271015T220000Z
 DTEND:20271017T160000Z
 SUMMARY:2027 KV Fall Camporee – 2026 Fall Camporee
 LOCATION:TBD\, TBD\, Maine
-DESCRIPTION:Pine Tree Council\nhttps://global.scoutingevent.com/218-2027_K
- V_Fall_Camporee\n\n\n\nKV Fall Camporee\nWhen & Where\nSave the Date\n202
- 6 Fall Camporee\nTBD\nFriday 10-15-2027 6:00 PM ET to\nSunday 10-17-2027 
- 12:00 PM ET\nMore Information\nMap of Event\nCoords: 30.4794441\, -97.817
- 2151\nTBD\nTBD\, Maine\nRegistration Closes:\n&nbsp10-15-2027 11:59 PM\nC
- ontact\nAttachments\nMed Forms-A&B only-2019 Version
+DESCRIPTION:REGISTER BY Fri Oct 15\, 2027 11:59 PM\n\nPine Tree Council\nh
+ ttps://global.scoutingevent.com/218-2027_KV_Fall_Camporee\n\n\n\nKV Fall 
+ Camporee\nWhen & Where\nSave the Date\n2026 Fall Camporee\nTBD\nFriday 10
+ -15-2027 6:00 PM ET to\nSunday 10-17-2027 12:00 PM ET\nMore Information\n
+ Map of Event\nCoords: 30.4794441\, -97.8172151\nTBD\nTBD\, Maine\nRegistr
+ ation Closes:\n&nbsp10-15-2027 11:59 PM\nContact\nAttachments\nMed Forms-
+ A&B only-2019 Version
 URL:https://global.scoutingevent.com/218-2027_KV_Fall_Camporee
 END:VEVENT
 END:VCALENDAR

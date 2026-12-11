@@ -7,21 +7,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:274279@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:Seas the Week
 LOCATION:Griswold Scout Reservation\, Gilmanton Iron Works\, New Hampshire
-DESCRIPTION:Scouting America New Hampshire\nhttps://global.scoutingevent.c
- om/330-121113\n\nCanoeing\, Kayaking\, Lifesaving\, Motorboating\n\n“Se
- as the Week”\nEnjoy a week with your ship or join as a “provisional
- ” camper.\nAre you a troop member looking for a different GSR experienc
- e?\nSea Scouts are ages 14-20. If you are 14+ or age 13 and have complete
- d the 8th grade\, you can join the program.\nScouts can complete Apprenti
- ce & Ordinary Sea Scout rank advancement requirements and build nautical 
- skills. Advanced Ship members can earn Able & Quartermaster requirements 
- by teaching during the week.\nGSR is a vast 3\,500-acre Scouting property
-  
+DESCRIPTION:REGISTER BY Mon Jun 21\, 2027 11:59 PM\n\nScouting America New
+  Hampshire\nhttps://global.scoutingevent.com/330-121113\n\nCanoeing\, Kay
+ aking\, Lifesaving\, Motorboating\n\n“Seas the Week”\nEnjoy a week wi
+ th your ship or join as a “provisional” camper.\nAre you a troop memb
+ er looking for a different GSR experience?\nSea Scouts are ages 14-20. If
+  you are 14+ or age 13 and have completed the 8th grade\, you can join th
+ e program.\nScouts can complete Apprentice & Ordinary Sea Scout rank adva
+ ncement requirements and build nautical skills. Advanced Ship members can
+  earn Able & Quartermaster requirements by teaching during the week.\nGSR
+  is a vast 3\,500-acre Scouting property 
 URL:https://global.scoutingevent.com/330-121113
 END:VEVENT
 END:VCALENDAR

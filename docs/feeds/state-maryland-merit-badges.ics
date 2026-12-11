@@ -7,119 +7,125 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:278376@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270109T130000Z
 DTEND:20270109T210000Z
 SUMMARY:Adult Trainings at the Elkton Merit Badge College – Session 1 - 
  January 9
 LOCATION:Elkton High School\, Elkton\, Maryland
-DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-ELKTr
- aining\n\nCommunication\, First Aid\, CPR / AED / First Aid\, Leave No Tr
- ace\, Merit Badge Counselor\n\nAdult Trainings at the Elkton Merit Badge 
- College\nWhile the Scouts are taking merit badge classes\, adult voluntee
- rs and parents are invited to participate in a variety of training opport
- unities.\nWho:\nAny registered adult who would like to attend (some open 
- to parents\, as well)\nWhen:\nSaturday\, January 9\, and Saturday\, March
-  13\, 2027\nCheck in begins:\n8:00 AM\nCost:\nFree of Charge unless other
- wise noted with a ($)\nNote:\nMost classes may have a capacity limit\, so
-  registration is highly recommended. I
+DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 7:00 AM\n\nDel-Mar-Va Council\nht
+ tps://global.scoutingevent.com/081-ELKTraining\n\nCommunication\, First A
+ id\, CPR / AED / First Aid\, Leave No Trace\, Merit Badge Counselor\n\nAd
+ ult Trainings at the Elkton Merit Badge College\nWhile the Scouts are tak
+ ing merit badge classes\, adult volunteers and parents are invited to par
+ ticipate in a variety of training opportunities.\nWho:\nAny registered ad
+ ult who would like to attend (some open to parents\, as well)\nWhen:\nSat
+ urday\, January 9\, and Saturday\, March 13\, 2027\nCheck in begins:\n8:0
+ 0 AM\nCost:\nFree of Charge unless otherwise noted with a ($)\nNote:\nMos
+ t classes may have a capacity limit\, so registration is highly recommend
+ ed. I
 URL:https://global.scoutingevent.com/081-ELKTraining
 END:VEVENT
 BEGIN:VEVENT
 UID:273764@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270109T180000Z
 DTEND:20270109T220000Z
 SUMMARY:Scouting America National Capital Area Council Chess Workshop – 
  Play Better
 LOCATION:Marriott Scout Service Center\, Bethesda\, Maryland
-DESCRIPTION:National Capital Area Council\nhttps://global.scoutingevent.co
- m/082-120846\n\nChess\n\nLearn to Play Chess\nOpen to Scouts of all ages!
-   Do you want to learn how to play chess?  We’ll teach you the rules 
- of chess and the basic ideas behind the game.  It’s not as difficult t
- o learn how to play as you might think.  “Every chess master was once 
- a beginner\,” said chess master and author Irving Chernev\; and once yo
- u know how to play\, there is a lifetime of discovery and fun ahead of yo
- u as you learn to play better.\nIn this session we’ll cover:\nHow to Pl
- ay Chess – the Rules of the Game\nB
+DESCRIPTION:REGISTER BY Wed Jan 6\, 2027 11:59 PM\n\nNational Capital Area
+  Council\nhttps://global.scoutingevent.com/082-120846\n\nChess\n\nLearn t
+ o Play Chess\nOpen to Scouts of all ages!  Do you want to learn how to p
+ lay chess?  We’ll teach you the rules of chess and the basic ideas beh
+ ind the game.  It’s not as difficult to learn how to play as you might
+  think.  “Every chess master was once a beginner\,” said chess maste
+ r and author Irving Chernev\; and once you know how to play\, there is a 
+ lifetime of discovery and fun ahead of you as you learn to play better.\n
+ In this session we’ll cover:\nHow to Play Chess – the Rules of the Ga
+ me\nB
 URL:https://global.scoutingevent.com/082-120846
 END:VEVENT
 BEGIN:VEVENT
 UID:278407@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270206T130000Z
 DTEND:20270206T210000Z
 SUMMARY:Adult Trainings at the UMES Merit Badge College – Session 1 - Fe
  bruary 6
 LOCATION:University of Maryland Eastern Shore\, Princess Anne\, Maryland
-DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-UMEST
- rain\n\nCommunication\, First Aid\, CPR / AED / First Aid\, Leave No Trac
- e\, Merit Badge Counselor\n\nAdult Trainings at the UMES Merit Badge Coll
- ege\nWhile the Scouts are taking merit badge classes\, adult volunteers a
- nd parents are invited to participate in a variety of training opportunit
- ies.\nWho:\nAny registered adult who would like to attend (some open to p
- arents\, as well)\nWhen:\nSaturday\, February 6\, and Saturday\, March 20
- \, 2027\nCheck in begins:\n8:00 AM\nCost:\nFree of Charge unless otherwis
- e noted with a ($)\nNote:\nMost classes may have a capacity limit\, so re
- gistration is highly recommended. If
+DESCRIPTION:REGISTER BY Fri Feb 5\, 2027 7:00 AM\n\nDel-Mar-Va Council\nht
+ tps://global.scoutingevent.com/081-UMESTrain\n\nCommunication\, First Aid
+ \, CPR / AED / First Aid\, Leave No Trace\, Merit Badge Counselor\n\nAdul
+ t Trainings at the UMES Merit Badge College\nWhile the Scouts are taking 
+ merit badge classes\, adult volunteers and parents are invited to partici
+ pate in a variety of training opportunities.\nWho:\nAny registered adult 
+ who would like to attend (some open to parents\, as well)\nWhen:\nSaturda
+ y\, February 6\, and Saturday\, March 20\, 2027\nCheck in begins:\n8:00 A
+ M\nCost:\nFree of Charge unless otherwise noted with a ($)\nNote:\nMost c
+ lasses may have a capacity limit\, so registration is highly recommended.
+  If
 URL:https://global.scoutingevent.com/081-UMESTrain
 END:VEVENT
 BEGIN:VEVENT
 UID:278377@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270313T130000Z
 DTEND:20270313T210000Z
 SUMMARY:Adult Trainings at the Elkton Merit Badge College – Session 2 - 
  March 13
 LOCATION:Elkton High School\, Elkton\, Maryland
-DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-ELKTr
- aining\n\nCommunication\, First Aid\, CPR / AED / First Aid\, Leave No Tr
- ace\, Merit Badge Counselor\n\nAdult Trainings at the Elkton Merit Badge 
- College\nWhile the Scouts are taking merit badge classes\, adult voluntee
- rs and parents are invited to participate in a variety of training opport
- unities.\nWho:\nAny registered adult who would like to attend (some open 
- to parents\, as well)\nWhen:\nSaturday\, January 9\, and Saturday\, March
-  13\, 2027\nCheck in begins:\n8:00 AM\nCost:\nFree of Charge unless other
- wise noted with a ($)\nNote:\nMost classes may have a capacity limit\, so
-  registration is highly recommended. I
+DESCRIPTION:REGISTER BY Fri Mar 12\, 2027 7:00 AM\n\nDel-Mar-Va Council\nh
+ ttps://global.scoutingevent.com/081-ELKTraining\n\nCommunication\, First 
+ Aid\, CPR / AED / First Aid\, Leave No Trace\, Merit Badge Counselor\n\nA
+ dult Trainings at the Elkton Merit Badge College\nWhile the Scouts are ta
+ king merit badge classes\, adult volunteers and parents are invited to pa
+ rticipate in a variety of training opportunities.\nWho:\nAny registered a
+ dult who would like to attend (some open to parents\, as well)\nWhen:\nSa
+ turday\, January 9\, and Saturday\, March 13\, 2027\nCheck in begins:\n8:
+ 00 AM\nCost:\nFree of Charge unless otherwise noted with a ($)\nNote:\nMo
+ st classes may have a capacity limit\, so registration is highly recommen
+ ded. I
 URL:https://global.scoutingevent.com/081-ELKTraining
 END:VEVENT
 BEGIN:VEVENT
 UID:278408@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270320T120000Z
 DTEND:20270320T200000Z
 SUMMARY:Adult Trainings at the UMES Merit Badge College – Session 2 - Ma
  rch 20
 LOCATION:University of Maryland Eastern Shore\, Princess Anne\, Maryland
-DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-UMEST
- rain\n\nCommunication\, First Aid\, CPR / AED / First Aid\, Leave No Trac
- e\, Merit Badge Counselor\n\nAdult Trainings at the UMES Merit Badge Coll
- ege\nWhile the Scouts are taking merit badge classes\, adult volunteers a
- nd parents are invited to participate in a variety of training opportunit
- ies.\nWho:\nAny registered adult who would like to attend (some open to p
- arents\, as well)\nWhen:\nSaturday\, February 6\, and Saturday\, March 20
- \, 2027\nCheck in begins:\n8:00 AM\nCost:\nFree of Charge unless otherwis
- e noted with a ($)\nNote:\nMost classes may have a capacity limit\, so re
- gistration is highly recommended. If
+DESCRIPTION:REGISTER BY Sat Mar 20\, 2027 7:00 AM\n\nDel-Mar-Va Council\nh
+ ttps://global.scoutingevent.com/081-UMESTrain\n\nCommunication\, First Ai
+ d\, CPR / AED / First Aid\, Leave No Trace\, Merit Badge Counselor\n\nAdu
+ lt Trainings at the UMES Merit Badge College\nWhile the Scouts are taking
+  merit badge classes\, adult volunteers and parents are invited to partic
+ ipate in a variety of training opportunities.\nWho:\nAny registered adult
+  who would like to attend (some open to parents\, as well)\nWhen:\nSaturd
+ ay\, February 6\, and Saturday\, March 20\, 2027\nCheck in begins:\n8:00 
+ AM\nCost:\nFree of Charge unless otherwise noted with a ($)\nNote:\nMost 
+ classes may have a capacity limit\, so registration is highly recommended
+ . If
 URL:https://global.scoutingevent.com/081-UMESTrain
 END:VEVENT
 BEGIN:VEVENT
 UID:261400@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270729T170000Z
 DTEND:20270801T161500Z
 SUMMARY:Henson Summer Merit Badge College Camp – Weekend # 1
 LOCATION:Henson Scout Reservation\, Rhodesdale\, Maryland
-DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-11414
- 6\n\nPlumbing\, Welding\, Merit Badge Counselor\n\nHSR Summer Merit Badge
-  College\n***We are still recruiting MB Counselors to offer additional b
- adges or increase capacity. If you are willing to serve as a MB Counselor
-  for this event\, please email Donna Bruzzese at DBruzzese@dmvc.org. Coun
- selors will receive a camping discount for the weekend.***\nThe Henson Su
- mmer Merit Badge College is an extended merit badge college set in a Scou
- t Camp setting with camping. Don’t worry about having to pitch a tent. 
- We will have tents set for you with cots and t
+DESCRIPTION:REGISTER BY Thu Jul 22\, 2027 11:59 PM\n\nDel-Mar-Va Council\n
+ https://global.scoutingevent.com/081-114146\n\nPlumbing\, Welding\, Merit
+  Badge Counselor\n\nHSR Summer Merit Badge College\n***We are still recru
+ iting MB Counselors to offer additional badges or increase capacity. If 
+ you are willing to serve as a MB Counselor for this event\, please email 
+ Donna Bruzzese at DBruzzese@dmvc.org. Counselors will receive a camping d
+ iscount for the weekend.***\nThe Henson Summer Merit Badge College is an 
+ extended merit badge college set in a Scout Camp setting with camping. Do
+ n’t worry about having to pitch a tent. We will have tents set for you 
+ with cots and t
 URL:https://global.scoutingevent.com/081-114146
 END:VEVENT
 END:VCALENDAR

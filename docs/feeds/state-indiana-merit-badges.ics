@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:255726@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270205T220000Z
 DTEND:20270206T230000Z
 SUMMARY:Lincolnway Klondike Derby 27
@@ -26,39 +26,39 @@ URL:https://global.scoutingevent.com/157-111464
 END:VEVENT
 BEGIN:VEVENT
 UID:257463@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270206T130000Z
 DTEND:20270206T203000Z
 SUMMARY:Pioneer Trails Webelos & Arrow of Light Lock-In
 LOCATION:LaSalle Service Center\, South Bend\, Indiana
-DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-112050\n
- \nArt\, First Aid\n\nThe Papakitchie Chapter of the Sakima Lodge\, Order 
- of the Arrow\, announces its annual Webelos & Arrow of Light Lock-In: Inv
- iting all Webelos and Arrow of Light Scouts\, each accompanied by a respo
- nsible adult (age 21+)\, for an event featuring fun activities and Cub Sc
- out adventures! Members of the Order of the Arrow\, along with help from 
- leaders throughout the Pioneer Trails District\, will present a day of ad
- vancement and fun with Webelos and Arrow of Light Adventures at the Ivy T
- ech campus in Go
+DESCRIPTION:REGISTER BY Thu Feb 4\, 2027 11:59 PM\n\nLaSalle Council\nhttp
+ s://global.scoutingevent.com/165-112050\n\nArt\, First Aid\n\nThe Papakit
+ chie Chapter of the Sakima Lodge\, Order of the Arrow\, announces its ann
+ ual Webelos & Arrow of Light Lock-In: Inviting all Webelos and Arrow of L
+ ight Scouts\, each accompanied by a responsible adult (age 21+)\, for an 
+ event featuring fun activities and Cub Scout adventures! Members of the O
+ rder of the Arrow\, along with help from leaders throughout the Pioneer T
+ rails District\, will present a day of advancement and fun with Webelos a
+ nd Arrow of Light Adventures at the Ivy Tech campus in Go
 URL:https://global.scoutingevent.com/165-112050
 END:VEVENT
 BEGIN:VEVENT
 UID:255737@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270423T210000Z
 DTEND:20270425T150000Z
 SUMMARY:Spring BALOO/IOLS 2027 – Basic Adult Leader Outdoor Orientation
 LOCATION:Camp Foellinger \, Pleasant Lake\, Indiana
-DESCRIPTION:Anthony Wayne Area Council\nhttps://global.scoutingevent.com/1
- 57-111475\n\nFire Safety\, First Aid\, BALOO\, IOLS\, Safeguarding Youth 
- / YPT\n\nBaloo Training\nCome have fun & learn outdoor skills\nYou will l
- earn: camping\, fire safety\, basic first aid\, & many outdoor skills. Co
- me for the classes and stay for the fun.\nBaloo training is required for 
- any Cub Scout den or pack outdoor event including pack camping overnights
-  and Webelos den overnights. Training is recommended for any Cub Scout le
- ader or parent who wants to help plan and carry out an outdoor experience
-  for the pack.\nThe link below is a prerequisite training for BALOO Tra
- ining:\n
+DESCRIPTION:REGISTER BY Wed Apr 21\, 2027 11:59 PM\n\nAnthony Wayne Area C
+ ouncil\nhttps://global.scoutingevent.com/157-111475\n\nFire Safety\, Firs
+ t Aid\, BALOO\, IOLS\, Safeguarding Youth / YPT\n\nBaloo Training\nCome h
+ ave fun & learn outdoor skills\nYou will learn: camping\, fire safety\, b
+ asic first aid\, & many outdoor skills. Come for the classes and stay for
+  the fun.\nBaloo training is required for any Cub Scout den or pack outdo
+ or event including pack camping overnights and Webelos den overnights. Tr
+ aining is recommended for any Cub Scout leader or parent who wants to hel
+ p plan and carry out an outdoor experience for the pack.\nThe link below 
+ is a prerequisite training for BALOO Training:\n
 URL:https://global.scoutingevent.com/157-111475
 END:VEVENT
 END:VCALENDAR

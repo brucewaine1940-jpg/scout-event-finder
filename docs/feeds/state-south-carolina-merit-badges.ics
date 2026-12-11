@@ -7,26 +7,27 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:279149@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Online Merit Badge College – Scouting Heritage - Dec 13th - 1:00
   pm - 3:00 pm
 LOCATION:ONLINE\, Spartanburg\, South Carolina
-DESCRIPTION:Palmetto Council\nhttps://global.scoutingevent.com/549-onlinem
- bc\n\nMammal Study\, Scouting Heritage\n\nOnline Merit Badge College\nPal
- metto Council will be offering several merit badge classes online this ye
- ar. This is a great opportunity for your scout to earn additional merit b
- adges. The cost for each class is $10/scout and is\nnon-refundable\n. Eac
- h class will be held on Zoom and a link along with additional details and
-  instructions will be sent to participants prior to the class beginning. 
- All sessions will be recorded so that scouts can go back and watch any se
- ssion they may have missed or wish
+DESCRIPTION:REGISTER BY Fri Nov 13\, 2026 11:59 PM\n\nPalmetto Council\nht
+ tps://global.scoutingevent.com/549-onlinembc\n\nMammal Study\, Scouting H
+ eritage\n\nOnline Merit Badge College\nPalmetto Council will be offering 
+ several merit badge classes online this year. This is a great opportunity
+  for your scout to earn additional merit badges. The cost for each class 
+ is $10/scout and is\nnon-refundable\n. Each class will be held on Zoom an
+ d a link along with additional details and instructions will be sent to p
+ articipants prior to the class beginning. All sessions will be recorded s
+ o that scouts can go back and watch any session they may have missed or w
+ ish
 URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:273861@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261218T220000Z
 DTEND:20261221T220000Z
 SUMMARY:Winter Camp 2026 – Winter Camp
@@ -50,98 +51,99 @@ URL:https://global.scoutingevent.com/553-wintercamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:278211@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261222T140000Z
 DTEND:20261222T173000Z
 SUMMARY:Wildland Fire Management Merit Badge Session – Wildlands Fire Ma
  nagement Merit Badge
 LOCATION:Harbison State Forest\, Columbia\, South Carolina
-DESCRIPTION:Indian Waters Council\nhttps://global.scoutingevent.com/553-wi
- ldlandfirembday26\n\nForestry\n\nWildland Fire Management\nMerit Badge Se
- ssion\nTuesday\, December 22\, 2026\n9:30am-12:30pm\nGet a great start on
- the new Wildland Fire Management Merit Badge!\nJoin us at Harbison State 
- Forest’s Environmental Education Center to work on your Wildland Fire M
- anagement Merit Badge in a fun\, hands-on\, educational workshop.  In w
- orking through this Merit Badge requirements\, Scouts will explore ways t
- o prevent fires and how to control them.  See the equipment and gear use
- d to control fires and keep firefight
+DESCRIPTION:REGISTER BY Fri Dec 18\, 2026 11:59 PM\n\nIndian Waters Counci
+ l\nhttps://global.scoutingevent.com/553-wildlandfirembday26\n\nForestry\n
+ \nWildland Fire Management\nMerit Badge Session\nTuesday\, December 22\, 
+ 2026\n9:30am-12:30pm\nGet a great start onthe new Wildland Fire Managemen
+ t Merit Badge!\nJoin us at Harbison State Forest’s Environmental Educat
+ ion Center to work on your Wildland Fire Management Merit Badge in a fun\
+ , hands-on\, educational workshop.  In working through this Merit Badge
+  requirements\, Scouts will explore ways to prevent fires and how to cont
+ rol them.  See the equipment and gear used to control fires and keep fir
+ efight
 URL:https://global.scoutingevent.com/553-wildlandfirembday26
 END:VEVENT
 BEGIN:VEVENT
 UID:279971@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:Nuclear Science Merit Badge – Jan 2027 Nuclear Science
 LOCATION:Savannah River Site Nuclear Museum\, Aiken\, South Carolina
-DESCRIPTION:Georgia-Carolina Council\nhttps://global.scoutingevent.com/093
- -nucsci\n\nNuclear Science\n\nScouts are invited to earn the Nuclear Scie
- nce Merit Badge on January 23 at the Savannah River Site Museum. Discover
-  the principles of nuclear energy\, radiation\, and atomic science throug
- h engaging\, hands-on activities at this unique historic site. A great op
- portunity to explore STEM and complete a fascinating merit badge!\nWhen &
-  Where\nRegistration Opens 11-24-2026 12:00 AM\nJan 2027 Nuclear Science\
- nSavannah River Site Nuclear Museum\nSaturday 01-23-2027\n9:00 AM ET to 1
- :00 PM ET\nMore Information\nM
+DESCRIPTION:REGISTER BY Thu Jan 21\, 2027 11:59 PM\n\nGeorgia-Carolina Cou
+ ncil\nhttps://global.scoutingevent.com/093-nucsci\n\nNuclear Science\n\nS
+ couts are invited to earn the Nuclear Science Merit Badge on January 23 a
+ t the Savannah River Site Museum. Discover the principles of nuclear ener
+ gy\, radiation\, and atomic science through engaging\, hands-on activitie
+ s at this unique historic site. A great opportunity to explore STEM and c
+ omplete a fascinating merit badge!\nWhen & Where\nRegistration Opens 11-2
+ 4-2026 12:00 AM\nJan 2027 Nuclear Science\nSavannah River Site Nuclear Mu
+ seum\nSaturday 01-23-2027\n9:00 AM ET to 1:00 PM ET\nMore Information\nM
 URL:https://global.scoutingevent.com/093-nucsci
 END:VEVENT
 BEGIN:VEVENT
 UID:278206@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270130T130000Z
 DTEND:20270130T213000Z
 SUMMARY:Scouts BSA Law Merit Badge Day
 LOCATION:Lexington County Judicial Center\, Lexington\, South Carolina
-DESCRIPTION:Indian Waters Council\nhttps://global.scoutingevent.com/553-la
- wday27\n\nLaw\n\nLaw Merit Badge Day\nJanuary 30\, 2027\nfrom 8 a.m. - 4:
- 30 p.m.\nLexington County Judicial Center\nLaw Merit Badge Day is an oppo
- rtunity for Scouts to earn the Law Merit Badge taught by distinguished le
- aders in the legal\, government and law enforcement professions.  Scouts
-  will participate in activities such as mock trials\, panel discussions\,
-  and law enforcement exhibits.  This event is open to 120 Scouts who wil
- l be put into patrols during the day\, as well as parents who want to sta
- y and participate
+DESCRIPTION:REGISTER BY Wed Jan 27\, 2027 5:00 PM\n\nIndian Waters Council
+ \nhttps://global.scoutingevent.com/553-lawday27\n\nLaw\n\nLaw Merit Badge
+  Day\nJanuary 30\, 2027\nfrom 8 a.m. - 4:30 p.m.\nLexington County Judici
+ al Center\nLaw Merit Badge Day is an opportunity for Scouts to earn the L
+ aw Merit Badge taught by distinguished leaders in the legal\, government 
+ and law enforcement professions.  Scouts will participate in activities 
+ such as mock trials\, panel discussions\, and law enforcement exhibits. 
+  This event is open to 120 Scouts who will be put into patrols during the
+  day\, as well as parents who want to stay and participate
 URL:https://global.scoutingevent.com/553-lawday27
 END:VEVENT
 BEGIN:VEVENT
 UID:270124@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270313T140000Z
 DTEND:20270313T200000Z
 SUMMARY:Merit Badge University & University of Scouting – Merit Badge Un
  iversity
 LOCATION:River Bluff High School\, Lexington\, South Carolina
-DESCRIPTION:Indian Waters Council\nhttps://global.scoutingevent.com/553-mb
- uuos27\n\nArt\, Citizenship in the Community\, Citizenship in the Nation\
- , Citizenship in the World\, Cooking\, Emergency Preparedness\, Golf\, He
- alth Care Professions\, Journalism\, Nuclear Science\, Personal Managemen
- t\, Scholarship\, Sustainability\, Commissioner / University of Scouting\
- n\nMerit Badge University\nand\nUniversity of Scouting\nSaturday\, March 
- 13\, 2027\nMerit Badge University\nScouts have the opportunity to focus o
- n and complete one merit badge during this exciting event! A variety of b
- adges will be offered to suit different interests.\nIt is important that 
- you review the Registration Packet before signing up for any classes. 
-  Numbers shown with badges are just different sessions of the same clas
- s\, scouts can sign up for either class.\nDate & Time:\nSessions run from
-  8:30 AM
+DESCRIPTION:REGISTER BY Sun Mar 7\, 2027 6:00 PM\n\nIndian Waters Council\
+ nhttps://global.scoutingevent.com/553-mbuuos27\n\nArt\, Citizenship in th
+ e Community\, Citizenship in the Nation\, Citizenship in the World\, Cook
+ ing\, Emergency Preparedness\, Golf\, Health Care Professions\, Journalis
+ m\, Nuclear Science\, Personal Management\, Scholarship\, Sustainability\
+ , Commissioner / University of Scouting\n\nMerit Badge University\nand\nU
+ niversity of Scouting\nSaturday\, March 13\, 2027\nMerit Badge University
+ \nScouts have the opportunity to focus on and complete one merit badge du
+ ring this exciting event! A variety of badges will be offered to suit dif
+ ferent interests.\nIt is important that you review the Registration Pack
+ et before signing up for any classes.  Numbers shown with badges are j
+ ust different sessions of the same class\, scouts can sign up for either
+  class.\nDate & Time:\nSessions run from 8:30 AM
 URL:https://global.scoutingevent.com/553-mbuuos27
 END:VEVENT
 BEGIN:VEVENT
 UID:271679@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271022T210000Z
 DTEND:20271024T140000Z
 SUMMARY:2027 Cub-O-Ween hosted by the Chicora District
 LOCATION:Thompson Farm\, Conway\, South Carolina
-DESCRIPTION:Indian Waters Council\nhttps://global.scoutingevent.com/553-11
- 9763\n\nCamping\n\n2027 Chicora District\nCUB-O-WEEN\nOctober 22-24\, 202
- 7\nCheck-in Friday Night 5 pm to 7 pm\nCost: Cub Scouts $30 Adults: $30 S
- iblings: $30\nThere is no on-site registration. All participants MUST pre
- -register.\nCost includes Event Patch\, Friday and Saturday night Camping
- \, Corn Maze\, Petting Zoo\, Tractor Wagon Ride\, Playground\, Jump Pads\
- , Craft Table\, target sports\, and more.\nEvery adult/child/sibling must
-  print\, complete\, and bring the Thompson Farm and Nursery Waiver attach
- ed to the event page. You w
+DESCRIPTION:REGISTER BY Sun Oct 17\, 2027 11:59 PM\n\nIndian Waters Counci
+ l\nhttps://global.scoutingevent.com/553-119763\n\nCamping\n\n2027 Chicora
+  District\nCUB-O-WEEN\nOctober 22-24\, 2027\nCheck-in Friday Night 5 pm t
+ o 7 pm\nCost: Cub Scouts $30 Adults: $30 Siblings: $30\nThere is no on-si
+ te registration. All participants MUST pre-register.\nCost includes Event
+  Patch\, Friday and Saturday night Camping\, Corn Maze\, Petting Zoo\, Tr
+ actor Wagon Ride\, Playground\, Jump Pads\, Craft Table\, target sports\,
+  and more.\nEvery adult/child/sibling must print\, complete\, and bring t
+ he Thompson Farm and Nursery Waiver attached to the event page. You w
 URL:https://global.scoutingevent.com/553-119763
 END:VEVENT
 END:VCALENDAR

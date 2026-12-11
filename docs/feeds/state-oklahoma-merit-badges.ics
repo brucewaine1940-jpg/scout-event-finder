@@ -7,57 +7,57 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:275334@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270416T220000Z
 DTEND:20270418T170000Z
 SUMMARY:ZBASE Backpacking Shakedown Weekend – Backpacking Shakedown Week
  end
 LOCATION:ZBASE\, Skiatook\, Oklahoma
-DESCRIPTION:Indian Nations Council\nhttps://global.scoutingevent.com/488-1
- 21631\n\nBackpacking\n\nBackpacking Shakedown Weekend\nApril 16 - 18\, 20
- 27\nZink High Adventure Base\nCost: Scouts and Adults - $40.00 per person
- \nLimited to first 40 participants (Scouts\, Scouters\, Venturers) to reg
- ister.\nFor Scouts wanting to test their backpacking skills. Experienced 
- backpackers recommended.\nThis event is intended for units planning to at
- tend a high adventure trekking program. No merit badge material or requir
- ements will be covered. This is purely a shakedown for your high adventur
- e treks\, such as Philm
+DESCRIPTION:REGISTER BY Tue Apr 6\, 2027 11:59 PM\n\nIndian Nations Counci
+ l\nhttps://global.scoutingevent.com/488-121631\n\nBackpacking\n\nBackpack
+ ing Shakedown Weekend\nApril 16 - 18\, 2027\nZink High Adventure Base\nCo
+ st: Scouts and Adults - $40.00 per person\nLimited to first 40 participan
+ ts (Scouts\, Scouters\, Venturers) to register.\nFor Scouts wanting to te
+ st their backpacking skills. Experienced backpackers recommended.\nThis e
+ vent is intended for units planning to attend a high adventure trekking p
+ rogram. No merit badge material or requirements will be covered. This is 
+ purely a shakedown for your high adventure treks\, such as Philm
 URL:https://global.scoutingevent.com/488-121631
 END:VEVENT
 BEGIN:VEVENT
 UID:275333@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270416T230000Z
 DTEND:20270418T160000Z
 SUMMARY:ZBASE Canoeing Shakedown Weekend – Canoeing Shakedown Weekend
 LOCATION:ZBASE\, Skiatook\, Oklahoma
-DESCRIPTION:Indian Nations Council\nhttps://global.scoutingevent.com/488-1
- 21630\n\nCanoeing\n\nCanoeing Shakedown Weekend\nApril 16 - 18\, 2027\nZB
- ase Base Camp\nCost: Scouts and Adults - $40.00 per person\nLimited to fi
- rst 40 participants (Scouts\, Scouters\, Venturers) to register.\nFor Sco
- uts wanting to test their canoeing skills - shakedown weekend for prepara
- tion for Northern Tier or Swamp Base type canoe trips. Only register for 
- this event if you are a crew preparing for a high adventure canoeing prog
- ram.\nIndividuals\, small groups\, and beginners should look to our Canoe
- ing Merit Badge Weeke
+DESCRIPTION:REGISTER BY Tue Apr 6\, 2027 11:59 PM\n\nIndian Nations Counci
+ l\nhttps://global.scoutingevent.com/488-121630\n\nCanoeing\n\nCanoeing Sh
+ akedown Weekend\nApril 16 - 18\, 2027\nZBase Base Camp\nCost: Scouts and 
+ Adults - $40.00 per person\nLimited to first 40 participants (Scouts\, Sc
+ outers\, Venturers) to register.\nFor Scouts wanting to test their canoei
+ ng skills - shakedown weekend for preparation for Northern Tier or Swamp 
+ Base type canoe trips. Only register for this event if you are a crew pre
+ paring for a high adventure canoeing program.\nIndividuals\, small groups
+ \, and beginners should look to our Canoeing Merit Badge Weeke
 URL:https://global.scoutingevent.com/488-121630
 END:VEVENT
 BEGIN:VEVENT
 UID:277201@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271112T230000Z
 DTEND:20271114T180000Z
 SUMMARY:Fall Encampment 2027 – Fall Encampment
 LOCATION:Diamond H Scout Ranch\, Cookson\, Oklahoma
-DESCRIPTION:Last Frontier Council\nhttps://global.scoutingevent.com/480-12
- 2579\n\nGeocaching\, Surveying\n\nFall Encampment is an encampment for Sc
- outs BSA Boy and Girl Troops and Venturers to learn in-depth skills and u
- nique opportunities. A wide variety of experiences are offered each year.
-  Past events have included shooting sports\, fishing & fly fishing\, wild
- erness survival\, outdoor cooking\, geocashing and surveying. Youth parti
- cipants will choose their weekend program. The youth working on fly fishi
- ng\, fishing\, search and rescue\, wilderness survival\, geocaching and s
- urveying will cover requirement
+DESCRIPTION:REGISTER BY Fri Nov 5\, 2027 11:59 PM\n\nLast Frontier Council
+ \nhttps://global.scoutingevent.com/480-122579\n\nGeocaching\, Surveying\n
+ \nFall Encampment is an encampment for Scouts BSA Boy and Girl Troops and
+  Venturers to learn in-depth skills and unique opportunities. A wide vari
+ ety of experiences are offered each year. Past events have included shoot
+ ing sports\, fishing & fly fishing\, wilderness survival\, outdoor cookin
+ g\, geocashing and surveying. Youth participants will choose their weeken
+ d program. The youth working on fly fishing\, fishing\, search and rescue
+ \, wilderness survival\, geocaching and surveying will cover requirement
 URL:https://global.scoutingevent.com/480-122579
 END:VEVENT
 END:VCALENDAR

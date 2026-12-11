@@ -7,116 +7,118 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:226920@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261211T220000Z
 DTEND:20261213T160000Z
 SUMMARY:Klondike 2026 Pinelands District
 LOCATION:Pine Hill Scout Reservation\, Pine Hill\, New Jersey
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nGarden State Council\nhttps://
- global.scoutingevent.com/690-PLDKlondike\n\n\n\nPinelands District's 2026
-  Klondike Derby\nDecember 11-13\nat Pine Hill Scout Reservation\nGet your
-  unit ready for Operation Polar Bear\, a fun-fueled day of Scout skill co
- mpetitions\, in-person at Pine Hill Scout Reservation\nA Klondike Derby i
- s a competitive event that uses sledges and Klondike Gold Rush themes t
- o complete a multiple “city” course and sledge race\, challenging eac
- h sled team’s skills and teamwork. The purpose of the Derby is first\,
-  a grand outdoor “winter” adventure full of fun and su
+DESCRIPTION:REGISTER BY Thu Dec 10\, 2026 8:00 AM\n\nNOTE: No longer liste
+ d on scoutingevent.com - registration may be closed. Confirm with the org
+ anizer.\n\nGarden State Council\nhttps://global.scoutingevent.com/690-PLD
+ Klondike\n\n\n\nPinelands District's 2026 Klondike Derby\nDecember 11-13\
+ nat Pine Hill Scout Reservation\nGet your unit ready for Operation Polar 
+ Bear\, a fun-fueled day of Scout skill competitions\, in-person at Pine H
+ ill Scout Reservation\nA Klondike Derby is a competitive event that use
+ s sledges and Klondike Gold Rush themes to complete a multiple “city”
+  course and sledge race\, challenging each sled team’s skills and teamw
+ ork. The purpose of the Derby is first\, a grand outdoor “winter” ad
+ venture full of fun and su
 URL:https://global.scoutingevent.com/690-PLDKlondike
 END:VEVENT
 BEGIN:VEVENT
 UID:251153@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261227T180000Z
 DTEND:20261230T180000Z
 SUMMARY:Winter Camp 2026
 LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
-DESCRIPTION:Greater New York Councils\nhttps://global.scoutingevent.com/64
- 0-winter26\n\n\n\nHead to\ntenmileriver.org/wintercamp\nfor merit badges 
- and more information!\nScratch that summer camp itch and come to Winter C
- amp! Join us with your troop or as a solo Scout and catch up with your fa
- vorite counselors from TMR and Alpine. Your favorite summer camp staff wi
- ll be taking the stage once more this winter to bring you Winter Camp at 
- Alpine!\nWe will be offering top of the line merit badge classes\, traini
- ngs and 5 star meals. Housing in troop cabins located around Alpine Scout
-  Camp.\nWhen 
+DESCRIPTION:REGISTER BY Tue Dec 22\, 2026 11:59 PM\n\nGreater New York Cou
+ ncils\nhttps://global.scoutingevent.com/640-winter26\n\n\n\nHead to\ntenm
+ ileriver.org/wintercamp\nfor merit badges and more information!\nScratch 
+ that summer camp itch and come to Winter Camp! Join us with your troop or
+  as a solo Scout and catch up with your favorite counselors from TMR and 
+ Alpine. Your favorite summer camp staff will be taking the stage once mor
+ e this winter to bring you Winter Camp at Alpine!\nWe will be offering to
+ p of the line merit badge classes\, trainings and 5 star meals. Housing i
+ n troop cabins located around Alpine Scout Camp.\nWhen 
 URL:https://global.scoutingevent.com/640-winter26
 END:VEVENT
 BEGIN:VEVENT
 UID:271086@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270115T230000Z
 DTEND:20270117T170000Z
 SUMMARY:2027 Crossroads Klondike Derby – Klondike Derby 2026
 LOCATION:Pine Hill Scout Reservation\, Pine Hill\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-cro
- ssroadsklondike\n\n\n\nCrossroads District - Garden State Council\nScouti
- ng America Klondike Derby\n"There can only be One"\nJanuary 15th - 17th\,
-  2027\nPine Hill Scout Reservation\,\n120 Watsontown New Freedom Road.\nP
- ine Hill\, NJ 08021\nThe Crossroads District Klondike is a three-day\, tw
- o-night winter camping experience designed to challenge Scouts through ou
- tdoor skills\, t eamwork\, leadership\, and cold-weather preparedness. Th
- is full-weekend event immerses participants in authentic Winter Camping C
- onditions\, reinforcing the
+DESCRIPTION:REGISTER BY Thu Dec 31\, 2026 6:00 PM\n\nGarden State Council\
+ nhttps://global.scoutingevent.com/690-crossroadsklondike\n\n\n\nCrossroad
+ s District - Garden State Council\nScouting America Klondike Derby\n"Ther
+ e can only be One"\nJanuary 15th - 17th\, 2027\nPine Hill Scout Reservati
+ on\,\n120 Watsontown New Freedom Road.\nPine Hill\, NJ 08021\nThe Crossro
+ ads District Klondike is a three-day\, two-night winter camping experienc
+ e designed to challenge Scouts through outdoor skills\, t eamwork\, leade
+ rship\, and cold-weather preparedness. This full-weekend event immerses p
+ articipants in authentic Winter Camping Conditions\, reinforcing the
 URL:https://global.scoutingevent.com/690-crossroadsklondike
 END:VEVENT
 BEGIN:VEVENT
 UID:266223@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270115T233000Z
 DTEND:20270117T170000Z
 SUMMARY:RVD Klondike Derby
 LOCATION:Camp No-Be-Bo-Sco\, Blairstown\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-RVDKlondike2027\n\n\n\n2027 Ramapo Valley District Klondike Derby:\nT
- heme: NoBe 100\nWho: All Scouts\, Venturing\, Explorers\, and Arrow of Li
- ghts\nWhen:\nSaturday\, January 16th\, 7:30am to 4pm\nWhere: Camp NoBeBoS
- co\nFees: $75 a sled before January 2nd\, 2027\n$95 a sled January 3rd\, 
- 2027 and afterwards\nContact: Bill Langner at langner151@optimum.net with
-  questions.\nIf you would like to sign up to host a town use this link:\n
- Town Sign Up\nWhen & Where\nRegistration Opens 11-14-2026 12:00 PM\nCamp 
- No-Be-Bo-Sco\nFriday 01-15-2027 6:30 
+DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 12:00 PM\n\nNorthern New Jersey C
+ ouncil\nhttps://global.scoutingevent.com/333-RVDKlondike2027\n\n\n\n2027 
+ Ramapo Valley District Klondike Derby:\nTheme: NoBe 100\nWho: All Scouts\
+ , Venturing\, Explorers\, and Arrow of Lights\nWhen:\nSaturday\, January 
+ 16th\, 7:30am to 4pm\nWhere: Camp NoBeBoSco\nFees: $75 a sled before Janu
+ ary 2nd\, 2027\n$95 a sled January 3rd\, 2027 and afterwards\nContact: Bi
+ ll Langner at langner151@optimum.net with questions.\nIf you would like t
+ o sign up to host a town use this link:\nTown Sign Up\nWhen & Where\nRegi
+ stration Opens 11-14-2026 12:00 PM\nCamp No-Be-Bo-Sco\nFriday 01-15-2027 
+ 6:30 
 URL:https://global.scoutingevent.com/333-RVDKlondike2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278826@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270122T220000Z
 DTEND:20270124T170000Z
 SUMMARY:Klondike 2027 Pine Hill District
 LOCATION:Pine Hill Scout Reservation\, Pine Hill\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-PHK
- londike\n\n\n\nPine Hill District's 2027 Zombie Apocalypse Klondike Derby
- \nWhen: Friday\, January 22 – Sunday\, January 24\, 2027\nWhere: Pine H
- ill Scout Reservation\nGet ready for an exciting weekend of Scout skill c
- ompetitions at Pine Hill Scout Reservation! The Klondike Derby is a thril
- ling\, themed event where teams use sleds to complete challenges across a
-  multi-“city” course\, culminating in a sled race. This event is desi
- gned to:\nProvide a grand outdoor “winter” adventure full of fun and 
- surprises. Test Scouts'
+DESCRIPTION:REGISTER BY Thu Jan 21\, 2027 8:00 PM\n\nGarden State Council\
+ nhttps://global.scoutingevent.com/690-PHKlondike\n\n\n\nPine Hill Distric
+ t's 2027 Zombie Apocalypse Klondike Derby\nWhen: Friday\, January 22 – 
+ Sunday\, January 24\, 2027\nWhere: Pine Hill Scout Reservation\nGet ready
+  for an exciting weekend of Scout skill competitions at Pine Hill Scout R
+ eservation! The Klondike Derby is a thrilling\, themed event where teams 
+ use sleds to complete challenges across a multi-“city” course\, culmi
+ nating in a sled race. This event is designed to:\nProvide a grand outdoo
+ r “winter” adventure full of fun and surprises. Test Scouts'
 URL:https://global.scoutingevent.com/690-PHKlondike
 END:VEVENT
 BEGIN:VEVENT
 UID:266180@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270122T233000Z
 DTEND:20270124T170000Z
 SUMMARY:2027 3 Rivers District Klondike – 3 RIVERS KLONDIKE DERBY
 LOCATION:Camp No-Be-Bo-Sco\, Blairstown\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-3RKlondike\n\n\n\nThree Rivers District Klondike Derby 2027\nDate: Ja
- nuary 22-24\, 2027\nLocation: Camp No-Be-Bo-Sco\nEvent Day: Saturday\, Ja
- nuary 23\, 2027\nGet ready for an unforgettable winter adventure at the T
- hree Rivers District Klondike! Scouts and Scouters are invited to test th
- eir skills\, teamwork\, and endurance in a day filled with outdoor challe
- nges and fun. This event is perfect for those who love the outdoors\, wan
- t to push their limits\, and enjoy a bit of friendly competition.\nYouth 
- Participants: $20 early
+DESCRIPTION:REGISTER BY Sun Jan 10\, 2027 11:59 PM\n\nNorthern New Jersey 
+ Council\nhttps://global.scoutingevent.com/333-3RKlondike\n\n\n\nThree Riv
+ ers District Klondike Derby 2027\nDate: January 22-24\, 2027\nLocation: C
+ amp No-Be-Bo-Sco\nEvent Day: Saturday\, January 23\, 2027\nGet ready for 
+ an unforgettable winter adventure at the Three Rivers District Klondike! 
+ Scouts and Scouters are invited to test their skills\, teamwork\, and end
+ urance in a day filled with outdoor challenges and fun. This event is per
+ fect for those who love the outdoors\, want to push their limits\, and en
+ joy a bit of friendly competition.\nYouth Participants: $20 early
 URL:https://global.scoutingevent.com/333-3RKlondike
 END:VEVENT
 BEGIN:VEVENT
 UID:274182@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T050000Z
 DTEND:20270207T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 2/6: First Aid
@@ -135,97 +137,100 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:266181@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T130000Z
 DTEND:20270206T210000Z
 SUMMARY:BSA Wilderness First Aid – WFA Day 1
 LOCATION:Our Lady of Consolation\, Wayne\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-116812\n\nWilderness First Aid\n\nWilderness first aid\, or “WFA”
- \, is a generic term that commonly refers to any training course that foc
- uses on prevention\, assessment\, and treatment for an ill or injured per
- son in a remote environment where definitive care by a physician and/or r
- apid transport is not readily available. This is defined as being an hour
-  or more away from advanced care.  WFA courses are intended for anyone p
- lanning a remote high adventure\, from lay responders to medical professi
- onals.\nThis is a 2 day\, 16 hour total
+DESCRIPTION:REGISTER BY Wed Feb 3\, 2027 11:59 PM\n\nNorthern New Jersey C
+ ouncil\nhttps://global.scoutingevent.com/333-116812\n\nWilderness First A
+ id\n\nWilderness first aid\, or “WFA”\, is a generic term that common
+ ly refers to any training course that focuses on prevention\, assessment\
+ , and treatment for an ill or injured person in a remote environment wher
+ e definitive care by a physician and/or rapid transport is not readily av
+ ailable. This is defined as being an hour or more away from advanced care
+ .  WFA courses are intended for anyone planning a remote high adventure\
+ , from lay responders to medical professionals.\nThis is a 2 day\, 16 hou
+ r total
 URL:https://global.scoutingevent.com/333-116812
 END:VEVENT
 BEGIN:VEVENT
 UID:278871@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T133000Z
 DTEND:20270206T213000Z
 SUMMARY:2027 University of Scouting – University of Scouting
 LOCATION:Rowan College of South Jersey\, Sewell\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-Uof
- Scouting\n\nCommissioner / University of Scouting\n\nGarden State Council
-  University of Scouting\nUniversity of Scouting is a fun-filled annual ev
- ent of supplemental training for adults involved in the Scouting program.
-  It is the only time during the year when volunteers can find the widest 
- variety of training opportunities in all program areas. The University of
-  Scouting degrees provide Scouters with a structured program in which the
- y can advance and be rewarded for each level of achievement. Led by exper
- ienced volunteers\, courses are designed to 
+DESCRIPTION:REGISTER BY Fri Feb 5\, 2027 11:00 PM\n\nGarden State Council\
+ nhttps://global.scoutingevent.com/690-UofScouting\n\nCommissioner / Unive
+ rsity of Scouting\n\nGarden State Council University of Scouting\nUnivers
+ ity of Scouting is a fun-filled annual event of supplemental training for
+  adults involved in the Scouting program. It is the only time during the 
+ year when volunteers can find the widest variety of training opportunitie
+ s in all program areas. The University of Scouting degrees provide Scoute
+ rs with a structured program in which they can advance and be rewarded fo
+ r each level of achievement. Led by experienced volunteers\, courses are 
+ designed to 
 URL:https://global.scoutingevent.com/690-UofScouting
 END:VEVENT
 BEGIN:VEVENT
 UID:266182@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270207T130000Z
 DTEND:20270207T210000Z
 SUMMARY:BSA Wilderness First Aid – WFA Day 2
 LOCATION:Our Lady of Consolation\, Wayne\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-116812\n\nWilderness First Aid\n\nWilderness first aid\, or “WFA”
- \, is a generic term that commonly refers to any training course that foc
- uses on prevention\, assessment\, and treatment for an ill or injured per
- son in a remote environment where definitive care by a physician and/or r
- apid transport is not readily available. This is defined as being an hour
-  or more away from advanced care.  WFA courses are intended for anyone p
- lanning a remote high adventure\, from lay responders to medical professi
- onals.\nThis is a 2 day\, 16 hour total
+DESCRIPTION:REGISTER BY Wed Feb 3\, 2027 11:59 PM\n\nNorthern New Jersey C
+ ouncil\nhttps://global.scoutingevent.com/333-116812\n\nWilderness First A
+ id\n\nWilderness first aid\, or “WFA”\, is a generic term that common
+ ly refers to any training course that focuses on prevention\, assessment\
+ , and treatment for an ill or injured person in a remote environment wher
+ e definitive care by a physician and/or rapid transport is not readily av
+ ailable. This is defined as being an hour or more away from advanced care
+ .  WFA courses are intended for anyone planning a remote high adventure\
+ , from lay responders to medical professionals.\nThis is a 2 day\, 16 hou
+ r total
 URL:https://global.scoutingevent.com/333-116812
 END:VEVENT
 BEGIN:VEVENT
 UID:281125@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270213T140000Z
 DTEND:20270213T170000Z
 SUMMARY:Lion and Tiger Fun Day
 LOCATION:Gateway Regional High School \, Woodbury Heights\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-Lio
- nandTigerFun\n\n\n\nLion and Tiger Fun Day\nFebruary 13\, 2027\n9:00am -1
- 2:00pm\nJoin us for a morning of fun for our youngest Cub Scouts and thei
- r friends!\nFrom 9-12 pm at Gateway Regional High School Cafeteria join u
- s for hands-on winter-themed fun designed specifically for Lion and Tiger
-  Cubs!\n>>Activities to include:\nArts and Crafts\nScout Skills\nCommunit
- y Service Project\nSnack and Hot Chocolate!\nand a Patch!\nCost:  $10 pe
- r youth participant-Registered Lion or Tiger\nWalk Ins are welcomed!\nWhe
- n & Where\nSave the Date\n
+DESCRIPTION:REGISTER BY Fri Feb 12\, 2027 11:59 PM\n\nGarden State Council
+ \nhttps://global.scoutingevent.com/690-LionandTigerFun\n\n\n\nLion and Ti
+ ger Fun Day\nFebruary 13\, 2027\n9:00am -12:00pm\nJoin us for a morning o
+ f fun for our youngest Cub Scouts and their friends!\nFrom 9-12 pm at Gat
+ eway Regional High School Cafeteria join us for hands-on winter-themed fu
+ n designed specifically for Lion and Tiger Cubs!\n>>Activities to include
+ :\nArts and Crafts\nScout Skills\nCommunity Service Project\nSnack and Ho
+ t Chocolate!\nand a Patch!\nCost:  $10 per youth participant-Registered 
+ Lion or Tiger\nWalk Ins are welcomed!\nWhen & Where\nSave the Date\n
 URL:https://global.scoutingevent.com/690-LionandTigerFun
 END:VEVENT
 BEGIN:VEVENT
 UID:278794@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270219T220000Z
 DTEND:20270221T160000Z
 SUMMARY:Klondike Pinelands District – February 19-21
 LOCATION:Pine Hill Scout Reservation\, Pine Hill\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-PLD
- Klondike\n\n\n\nPinelands District's 2026 Klondike Derby\nDecember 11-13\
- nat Pine Hill Scout Reservation\nGet your unit ready for Operation Polar 
- Bear\, a fun-fueled day of Scout skill competitions\, in-person at Pine H
- ill Scout Reservation\nA Klondike Derby is a competitive event that use
- s sledges and Klondike Gold Rush themes to complete a multiple “city”
-  course and sledge race\, challenging each sled team’s skills and teamw
- ork. The purpose of the Derby is first\, a grand outdoor “winter” ad
- venture full of fun and su
+DESCRIPTION:REGISTER BY Thu Dec 10\, 2026 8:00 AM\n\nGarden State Council\
+ nhttps://global.scoutingevent.com/690-PLDKlondike\n\n\n\nPinelands Distri
+ ct's 2026 Klondike Derby\nDecember 11-13\nat Pine Hill Scout Reservation\
+ nGet your unit ready for Operation Polar Bear\, a fun-fueled day of Scout
+  skill competitions\, in-person at Pine Hill Scout Reservation\nA Klondik
+ e Derby is a competitive event that uses sledges and Klondike Gold Rush
+  themes to complete a multiple “city” course and sledge race\, challe
+ nging each sled team’s skills and teamwork. The purpose of the Derby is
+  first\, a grand outdoor “winter” adventure full of fun and su
 URL:https://global.scoutingevent.com/690-PLDKlondike
 END:VEVENT
 BEGIN:VEVENT
 UID:274183@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270313T050000Z
 DTEND:20270314T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 3/13: Fire & Steel
@@ -244,7 +249,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:274184@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270424T040000Z
 DTEND:20270425T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 4/24 First Aid EMS
@@ -263,26 +268,26 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:266192@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270424T130000Z
 DTEND:20270424T200000Z
 SUMMARY:Introduction to Leadership Skills for Troops – Introduction to L
  eadership Skills for Troops (ILST)
 LOCATION:The Reformed Church of Oradell\, Oradell\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-116817\n\nNAYLE\, NYLT\n\nIntroduction to Leadership Skills for Troop
- s (ILST)\nThe purpose of the ILST course is to teach Scouts with leadersh
- ip positions about their new roles and how to most effectively reach succ
- ess in that role. It is intended to help Scouts in leadership positions w
- ithin their troop understand their responsibilities and to equip them wit
- h organizational and leadership skills to fulfill those responsibilities.
-  This course presentation intends to prepare the youth scout with the too
- ls to implement the 
+DESCRIPTION:REGISTER BY Thu Apr 22\, 2027 11:59 PM\n\nNorthern New Jersey 
+ Council\nhttps://global.scoutingevent.com/333-116817\n\nNAYLE\, NYLT\n\nI
+ ntroduction to Leadership Skills for Troops (ILST)\nThe purpose of the IL
+ ST course is to teach Scouts with leadership positions about their new ro
+ les and how to most effectively reach success in that role. It is intende
+ d to help Scouts in leadership positions within their troop understand th
+ eir responsibilities and to equip them with organizational and leadership
+  skills to fulfill those responsibilities. This course presentation inten
+ ds to prepare the youth scout with the tools to implement the 
 URL:https://global.scoutingevent.com/333-116817
 END:VEVENT
 BEGIN:VEVENT
 UID:244923@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270514T110000Z
 DTEND:20270516T210000Z
 SUMMARY:2027 Garden State Council Wood Badge – Part 1
@@ -300,137 +305,140 @@ URL:https://global.scoutingevent.com/690-106392
 END:VEVENT
 BEGIN:VEVENT
 UID:266194@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270521T230000Z
 DTEND:20270523T160000Z
 SUMMARY:IOLS - Intro to Outdoor Leader Skills – Fall Course
 LOCATION:Camp No-Be-Bo-Sco\, Blairstown\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-116819\n\nIOLS\, Safeguarding Youth / YPT\n\nWorking as patrols\, thi
- s hands-on course provides adult leaders the practical outdoor skills the
- y need to lead Scouts in the out-of-doors. Upon completion\, leaders shou
- ld feel comfortable teaching Scouts the basic skills required to obtain t
- he First Class rank and utilize in Scouting outdoor programs. Along with 
- Youth Protection and Unit Leader Specific Training\, this course is requi
- red of all direct contact leaders registered in Scouts BSA Troops and Ven
- turing Crews in order to be considered “t
+DESCRIPTION:REGISTER BY Sun Apr 25\, 2027 11:59 PM\n\nNorthern New Jersey 
+ Council\nhttps://global.scoutingevent.com/333-116819\n\nIOLS\, Safeguardi
+ ng Youth / YPT\n\nWorking as patrols\, this hands-on course provides adul
+ t leaders the practical outdoor skills they need to lead Scouts in the ou
+ t-of-doors. Upon completion\, leaders should feel comfortable teaching Sc
+ outs the basic skills required to obtain the First Class rank and utilize
+  in Scouting outdoor programs. Along with Youth Protection and Unit Leade
+ r Specific Training\, this course is required of all direct contact leade
+ rs registered in Scouts BSA Troops and Venturing Crews in order to be con
+ sidered “t
 URL:https://global.scoutingevent.com/333-116819
 END:VEVENT
 BEGIN:VEVENT
 UID:265346@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270604T220000Z
 DTEND:20270606T150000Z
 SUMMARY:Cub World Family Fun Weekends 2027 – Family Fun Weekend - STEM T
  heme
 LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
-DESCRIPTION:Greater New York Councils\nhttps://global.scoutingevent.com/64
- 0-116392\n\n\n\nJoin us for an amazing weekend at Alpine Scout Camp and d
- ive into the excitement of Cub World! Experience the thrill of camping un
- der the stars\, enjoying hearty meals in the Dining Hall accompanied by l
- ively sing-alongs.\nUnleash your inner adventurer with archery and BB ran
- ge activities\, and if the weather permits\, take a refreshing dip in the
-  pool for some aquatic fun.\nWith so much to explore and enjoy\, from out
- door adventures to cozy campfire moments\, there's something for everyone
-  at Cub Worl
+DESCRIPTION:REGISTER BY Thu Jun 3\, 2027 11:59 PM\n\nGreater New York Coun
+ cils\nhttps://global.scoutingevent.com/640-116392\n\n\n\nJoin us for an a
+ mazing weekend at Alpine Scout Camp and dive into the excitement of Cub W
+ orld! Experience the thrill of camping under the stars\, enjoying hearty 
+ meals in the Dining Hall accompanied by lively sing-alongs.\nUnleash your
+  inner adventurer with archery and BB range activities\, and if the weath
+ er permits\, take a refreshing dip in the pool for some aquatic fun.\nWit
+ h so much to explore and enjoy\, from outdoor adventures to cozy campfire
+  moments\, there's something for everyone at Cub Worl
 URL:https://global.scoutingevent.com/640-116392
 END:VEVENT
 BEGIN:VEVENT
 UID:244922@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270605T120000Z
 DTEND:20270606T210000Z
 SUMMARY:2027 Garden State Council Wood Badge – Part 2
 LOCATION:Pine Hill Scout Reservation\, Pine Hill\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-106
- 392\n\nIOLS\, Wood Badge\n\nNo Registration Needed\nWood Badge 2027\nCST1
- 3-690-27\nMay 14-16\, 2027                  &            
-      June 5-6\, 2027\nFRIDAY\, SATURDAY\, SUNDAY              
-  SATURDAY\, SUNDAY\nWood Badge is leadership training for all Scout Lead
- ers and Scouters who are involved in the programs of Scouting America: Cu
- b Scouting\, Scouts BSA\, Sea Scouting\, and Venturing\, as well as Counc
- il and District leaders\, and professionals.\nThis contemporary training 
- program focuses on leadership and team-building skills\, not S
+DESCRIPTION:REGISTER BY Wed Apr 14\, 2027 11:59 PM\n\nGarden State Council
+ \nhttps://global.scoutingevent.com/690-106392\n\nIOLS\, Wood Badge\n\nNo 
+ Registration Needed\nWood Badge 2027\nCST13-690-27\nMay 14-16\, 2027   
+                &                 June 5-6\, 2027\nFRIDAY\
+ , SATURDAY\, SUNDAY               SATURDAY\, SUNDAY\nWood Badge i
+ s leadership training for all Scout Leaders and Scouters who are involved
+  in the programs of Scouting America: Cub Scouting\, Scouts BSA\, Sea Sco
+ uting\, and Venturing\, as well as Council and District leaders\, and pro
+ fessionals.\nThis contemporary training program focuses on leadership and
+  team-building skills\, not S
 URL:https://global.scoutingevent.com/690-106392
 END:VEVENT
 BEGIN:VEVENT
 UID:265347@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270611T220000Z
 DTEND:20270613T150000Z
 SUMMARY:Cub World Family Fun Weekends 2027 – Family Fun Weekend - Into t
  he Wild Theme
 LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
-DESCRIPTION:Greater New York Councils\nhttps://global.scoutingevent.com/64
- 0-116392\n\n\n\nJoin us for an amazing weekend at Alpine Scout Camp and d
- ive into the excitement of Cub World! Experience the thrill of camping un
- der the stars\, enjoying hearty meals in the Dining Hall accompanied by l
- ively sing-alongs.\nUnleash your inner adventurer with archery and BB ran
- ge activities\, and if the weather permits\, take a refreshing dip in the
-  pool for some aquatic fun.\nWith so much to explore and enjoy\, from out
- door adventures to cozy campfire moments\, there's something for everyone
-  at Cub Worl
+DESCRIPTION:REGISTER BY Thu Jun 10\, 2027 12:00 PM\n\nGreater New York Cou
+ ncils\nhttps://global.scoutingevent.com/640-116392\n\n\n\nJoin us for an 
+ amazing weekend at Alpine Scout Camp and dive into the excitement of Cub 
+ World! Experience the thrill of camping under the stars\, enjoying hearty
+  meals in the Dining Hall accompanied by lively sing-alongs.\nUnleash you
+ r inner adventurer with archery and BB range activities\, and if the weat
+ her permits\, take a refreshing dip in the pool for some aquatic fun.\nWi
+ th so much to explore and enjoy\, from outdoor adventures to cozy campfir
+ e moments\, there's something for everyone at Cub Worl
 URL:https://global.scoutingevent.com/640-116392
 END:VEVENT
 BEGIN:VEVENT
 UID:265348@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270618T220000Z
 DTEND:20270620T150000Z
 SUMMARY:Cub World Family Fun Weekends 2027 – Family Fun Weekend - Range 
  & Target Theme
 LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
-DESCRIPTION:Greater New York Councils\nhttps://global.scoutingevent.com/64
- 0-116392\n\n\n\nJoin us for an amazing weekend at Alpine Scout Camp and d
- ive into the excitement of Cub World! Experience the thrill of camping un
- der the stars\, enjoying hearty meals in the Dining Hall accompanied by l
- ively sing-alongs.\nUnleash your inner adventurer with archery and BB ran
- ge activities\, and if the weather permits\, take a refreshing dip in the
-  pool for some aquatic fun.\nWith so much to explore and enjoy\, from out
- door adventures to cozy campfire moments\, there's something for everyone
-  at Cub Worl
+DESCRIPTION:REGISTER BY Thu Jun 17\, 2027 12:00 PM\n\nGreater New York Cou
+ ncils\nhttps://global.scoutingevent.com/640-116392\n\n\n\nJoin us for an 
+ amazing weekend at Alpine Scout Camp and dive into the excitement of Cub 
+ World! Experience the thrill of camping under the stars\, enjoying hearty
+  meals in the Dining Hall accompanied by lively sing-alongs.\nUnleash you
+ r inner adventurer with archery and BB range activities\, and if the weat
+ her permits\, take a refreshing dip in the pool for some aquatic fun.\nWi
+ th so much to explore and enjoy\, from outdoor adventures to cozy campfir
+ e moments\, there's something for everyone at Cub Worl
 URL:https://global.scoutingevent.com/640-116392
 END:VEVENT
 BEGIN:VEVENT
 UID:281084@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T110000Z
 DTEND:20270703T180000Z
 SUMMARY:NYLT 2027 900924 – NYLT June 2027
 LOCATION:Winnebago Scout Reservation\, Rockaway\, New Jersey
-DESCRIPTION:Patriots' Path Council\nhttps://global.scoutingevent.com/358-N
- YLT\n\nNYLT\n\nWhat is NYLT?\nThe purpose of NYLT is to provide training 
- to youth members of Scouts BSA troops\, Sea Scout ships and Venturing cr
- ews to be the best leaders in their home unit.\nWho may attend NYLT?\nA 
- registered Scouts BSA:\n13 years of age but not older than 18 years of a
- ge.\nScouts must have obtained First Class rank and completed Introducti
- on to Leadership Skills for Troops at their home unit.\nHighly recommende
- d to have 1 year of outdoor and summer camping experience.\nor\nProgram 
- eligible youth Ven
+DESCRIPTION:REGISTER BY Mon Jun 14\, 2027 11:59 PM\n\nPatriots' Path Counc
+ il\nhttps://global.scoutingevent.com/358-NYLT\n\nNYLT\n\nWhat is NYLT?\nT
+ he purpose of NYLT is to provide training to youth members of Scouts BSA 
+ troops\, Sea Scout ships and Venturing crews to be the best leaders in 
+ their home unit.\nWho may attend NYLT?\nA registered Scouts BSA:\n13 year
+ s of age but not older than 18 years of age.\nScouts must have obtained
+  First Class rank and completed Introduction to Leadership Skills for Tro
+ ops at their home unit.\nHighly recommended to have 1 year of outdoor and
+  summer camping experience.\nor\nProgram eligible youth Ven
 URL:https://global.scoutingevent.com/358-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:273051@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270628T124500Z
 DTEND:20270702T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 1:Pine Tree Education and Environ
  mental Center
 LOCATION:Pine Tree Center\, Tabernacle\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-120
- 506\n\nSafeguarding Youth / YPT\n\nUnder the Waves\nCub Scout Day Camps 2
- 027!\nCub Scouts going into grades 1-5 are invited to join us for an unfo
- rgettable summer of fun\, adventure\, and discovery!\nNot a Cub Scout yet
- ? No problem. Visit BeAScout.org to find a Pack near you and join in the 
- excitement!\nCamp Theme  Under the Waves\nGrab your snorkel and dive int
- o adventure! Our 2027 theme\, Under the Waves\, will take Cub Scouts on a
- n exciting journey beneath the surface of the ocean to explore marine lif
- e\, underwater ecosystems\, nautical
+DESCRIPTION:REGISTER BY Wed Jun 23\, 2027 12:00 PM\n\nGarden State Council
+ \nhttps://global.scoutingevent.com/690-120506\n\nSafeguarding Youth / YPT
+ \n\nUnder the Waves\nCub Scout Day Camps 2027!\nCub Scouts going into gra
+ des 1-5 are invited to join us for an unforgettable summer of fun\, adven
+ ture\, and discovery!\nNot a Cub Scout yet? No problem. Visit BeAScout.or
+ g to find a Pack near you and join in the excitement!\nCamp Theme  Under
+  the Waves\nGrab your snorkel and dive into adventure! Our 2027 theme\, U
+ nder the Waves\, will take Cub Scouts on an exciting journey beneath the 
+ surface of the ocean to explore marine life\, underwater ecosystems\, nau
+ tical
 URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273045@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270705T124500Z
 DTEND:20270709T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 2: Pine Tree Education and Enviro
@@ -449,7 +457,7 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273046@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270705T124500Z
 DTEND:20270709T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 2: Atlantic Cape Community Colleg
@@ -468,7 +476,7 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273049@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270712T124500Z
 DTEND:20270716T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 3: Camp Roosevelt
@@ -486,7 +494,7 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273047@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270712T124500Z
 DTEND:20270716T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 3: Pine Hill Scout Reservation
@@ -504,7 +512,7 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273050@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270719T124500Z
 DTEND:20270723T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 4: Pine Hill Scout Reservation
@@ -522,7 +530,7 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:273048@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270726T124500Z
 DTEND:20270730T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 5: Pine Hill Scout Reservation
@@ -540,25 +548,25 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:281085@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270801T110000Z
 DTEND:20270807T180000Z
 SUMMARY:NYLT 2027 900924 – NYLT August 2027
 LOCATION:Winnebago Scout Reservation\, Rockaway\, New Jersey
-DESCRIPTION:Patriots' Path Council\nhttps://global.scoutingevent.com/358-N
- YLT\n\nNYLT\n\nWhat is NYLT?\nThe purpose of NYLT is to provide training 
- to youth members of Scouts BSA troops\, Sea Scout ships and Venturing cr
- ews to be the best leaders in their home unit.\nWho may attend NYLT?\nA 
- registered Scouts BSA:\n13 years of age but not older than 18 years of a
- ge.\nScouts must have obtained First Class rank and completed Introducti
- on to Leadership Skills for Troops at their home unit.\nHighly recommende
- d to have 1 year of outdoor and summer camping experience.\nor\nProgram 
- eligible youth Ven
+DESCRIPTION:REGISTER BY Mon Jul 12\, 2027 11:59 PM\n\nPatriots' Path Counc
+ il\nhttps://global.scoutingevent.com/358-NYLT\n\nNYLT\n\nWhat is NYLT?\nT
+ he purpose of NYLT is to provide training to youth members of Scouts BSA 
+ troops\, Sea Scout ships and Venturing crews to be the best leaders in 
+ their home unit.\nWho may attend NYLT?\nA registered Scouts BSA:\n13 year
+ s of age but not older than 18 years of age.\nScouts must have obtained
+  First Class rank and completed Introduction to Leadership Skills for Tro
+ ops at their home unit.\nHighly recommended to have 1 year of outdoor and
+  summer camping experience.\nor\nProgram eligible youth Ven
 URL:https://global.scoutingevent.com/358-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:280018@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270802T124500Z
 DTEND:20270806T200000Z
 SUMMARY:2027 Cub Scout Day Camp – Week 6: Pine Hill Scout Reservation
@@ -576,43 +584,43 @@ URL:https://global.scoutingevent.com/690-120506
 END:VEVENT
 BEGIN:VEVENT
 UID:266199@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270815T120000Z
 DTEND:20270821T150000Z
 SUMMARY:National Youth Leadership Training (NYLT) – NYLT
 LOCATION:Camp Yaw Paw\, Mahwah\, New Jersey
-DESCRIPTION:Northern New Jersey Council\nhttps://global.scoutingevent.com/
- 333-NYLT27\n\nNYLT\n\nNational Youth Leadership Training (NYLT) is an 
- exciting\, action-packed program developed by Scouting America and is pre
- sented by volunteer NNJC youth and adult staff to provide youth members w
- ith leadership skills\, methods and experiences to become better leaders 
- in their unit.\nThe course centers around the concept of what a leader mu
- st be\, what they must know\, and what they must do – with a clear focu
- s on how to accomplish all this. Through a wide range of activities\, gam
- es\, and adventures\, pa
+DESCRIPTION:REGISTER BY Wed Aug 4\, 2027 11:59 PM\n\nNorthern New Jersey C
+ ouncil\nhttps://global.scoutingevent.com/333-NYLT27\n\nNYLT\n\nNational 
+ Youth Leadership Training (NYLT) is an exciting\, action-packed program
+  developed by Scouting America and is presented by volunteer NNJC youth a
+ nd adult staff to provide youth members with leadership skills\, methods 
+ and experiences to become better leaders in their unit.\nThe course cente
+ rs around the concept of what a leader must be\, what they must know\, an
+ d what they must do – with a clear focus on how to accomplish all this.
+  Through a wide range of activities\, games\, and adventures\, pa
 URL:https://global.scoutingevent.com/333-NYLT27
 END:VEVENT
 BEGIN:VEVENT
 UID:273042@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270815T180000Z
 DTEND:20270821T000000Z
 SUMMARY:2027 Kuweike Trek Camp
 LOCATION:Pine Tree Center\, Tabernacle\, New Jersey
-DESCRIPTION:Garden State Council\nhttps://global.scoutingevent.com/690-120
- 504\n\n\n\nKuweike Trek Camp\nAugust 15–20\, 2027\nKuweike Trek Camp re
- turns for its fifth year! This premier\nhigh-adventure\nprogram is design
- ed for Scouts BSA\,Venturers\, and Sea Scouts ages 13 and older who are r
- eady to challenge themselves\, explore the outdoors\, and take their Scou
- ting skills to the next level.\nExperience the beauty and challenge of Ne
- w Jersey’s legendary Pine Barrens as you hike\, bike\, and canoe throug
- h one of the most unique ecosystems in the United States. Along the way\,
-  participants wil
+DESCRIPTION:REGISTER BY Sun Aug 1\, 2027 11:59 PM\n\nGarden State Council\
+ nhttps://global.scoutingevent.com/690-120504\n\n\n\nKuweike Trek Camp\nAu
+ gust 15–20\, 2027\nKuweike Trek Camp returns for its fifth year! This p
+ remier\nhigh-adventure\nprogram is designed for Scouts BSA\,Venturers\, a
+ nd Sea Scouts ages 13 and older who are ready to challenge themselves\, e
+ xplore the outdoors\, and take their Scouting skills to the next level.\n
+ Experience the beauty and challenge of New Jersey’s legendary Pine Barr
+ ens as you hike\, bike\, and canoe through one of the most unique ecosyst
+ ems in the United States. Along the way\, participants wil
 URL:https://global.scoutingevent.com/690-120504
 END:VEVENT
 BEGIN:VEVENT
 UID:266205@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270918T130000Z
 DTEND:20270918T180000Z
 SUMMARY:Den Chief Training
@@ -630,7 +638,7 @@ URL:https://global.scoutingevent.com/333-116830
 END:VEVENT
 BEGIN:VEVENT
 UID:274185@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271002T040000Z
 DTEND:20271003T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 10/2 First Aid
@@ -649,25 +657,25 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:281082@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271105T110000Z
 DTEND:20271107T190000Z
 SUMMARY:NYLT 2027 900924 – NYLT November 2027 Weekend 1
 LOCATION:Winnebago Scout Reservation\, Rockaway\, New Jersey
-DESCRIPTION:Patriots' Path Council\nhttps://global.scoutingevent.com/358-N
- YLT\n\nNYLT\n\nWhat is NYLT?\nThe purpose of NYLT is to provide training 
- to youth members of Scouts BSA troops\, Sea Scout ships and Venturing cr
- ews to be the best leaders in their home unit.\nWho may attend NYLT?\nA 
- registered Scouts BSA:\n13 years of age but not older than 18 years of a
- ge.\nScouts must have obtained First Class rank and completed Introducti
- on to Leadership Skills for Troops at their home unit.\nHighly recommende
- d to have 1 year of outdoor and summer camping experience.\nor\nProgram 
- eligible youth Ven
+DESCRIPTION:REGISTER BY Mon Oct 18\, 2027 11:59 PM\n\nPatriots' Path Counc
+ il\nhttps://global.scoutingevent.com/358-NYLT\n\nNYLT\n\nWhat is NYLT?\nT
+ he purpose of NYLT is to provide training to youth members of Scouts BSA 
+ troops\, Sea Scout ships and Venturing crews to be the best leaders in 
+ their home unit.\nWho may attend NYLT?\nA registered Scouts BSA:\n13 year
+ s of age but not older than 18 years of age.\nScouts must have obtained
+  First Class rank and completed Introduction to Leadership Skills for Tro
+ ops at their home unit.\nHighly recommended to have 1 year of outdoor and
+  summer camping experience.\nor\nProgram eligible youth Ven
 URL:https://global.scoutingevent.com/358-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:274186@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271106T040000Z
 DTEND:20271107T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 11/6 Bushcraft
@@ -686,7 +694,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:281083@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271112T223000Z
 DTEND:20271114T200000Z
 SUMMARY:NYLT 2027 900924 – NYLT November 2027 Weekend 2
@@ -704,7 +712,7 @@ URL:https://global.scoutingevent.com/358-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:274187@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271204T050000Z
 DTEND:20271205T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 12/4: Fire & Steel

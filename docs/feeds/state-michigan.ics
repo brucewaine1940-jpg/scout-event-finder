@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:252990@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270116T133000Z
 DTEND:20270117T180000Z
 SUMMARY:Okpik Winter Camping Adventure 2026/2027 – Overnight Practical C
@@ -26,224 +26,233 @@ URL:https://global.scoutingevent.com/456-okpik2026
 END:VEVENT
 BEGIN:VEVENT
 UID:275736@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270116T140000Z
 DTEND:20270116T170000Z
 SUMMARY:2027 Winter STEM Games – A.M. Session
 LOCATION:D-bar-A Scout Ranch\, Metamora\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-2027WinterSTEMGames\n\n\n\nOnline registration for this event closes 
- on January 2\, 2027\nWinter STEM Games\nTo celebrate the spirit of scouti
- ng\, we are holding our own Winter STEM Games! Come out and participate i
- n various STEM Adventures to "Do Your Best" in showing the Olympic Spirit
-  while Scouting!\nThe following activities are offered:\nCardboard Sled R
- acing (Individual and/or Team) Cub Scouts/Webelos Race\nScouts BSA/Ventur
- ing/Sea Scouts Race\nOpen Race\nSnow Snakes\nWinter STEM Activities leadi
- ng Cub Scouts to work on Scien
+DESCRIPTION:REGISTER BY Sat Jan 2\, 2027 11:59 PM\n\nMichigan Crossroads C
+ ouncil\nhttps://global.scoutingevent.com/272-2027WinterSTEMGames\n\n\n\nO
+ nline registration for this event closes on January 2\, 2027\nWinter STEM
+  Games\nTo celebrate the spirit of scouting\, we are holding our own Wint
+ er STEM Games! Come out and participate in various STEM Adventures to "Do
+  Your Best" in showing the Olympic Spirit while Scouting!\nThe following 
+ activities are offered:\nCardboard Sled Racing (Individual and/or Team) C
+ ub Scouts/Webelos Race\nScouts BSA/Venturing/Sea Scouts Race\nOpen Race\n
+ Snow Snakes\nWinter STEM Activities leading Cub Scouts to work on Scien
 URL:https://global.scoutingevent.com/272-2027WinterSTEMGames
 END:VEVENT
 BEGIN:VEVENT
 UID:275950@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270130T150000Z
 DTEND:20270130T170000Z
 SUMMARY:Winter Jam on the Pine
 LOCATION:Silver Creek State Forest Campground\, Luther\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-winterjam\n\n\n\nOnline registration closes for this event on January
-  16\, 2027\nJanuary 30\, 2027\, is Winter Jam on the Pine\nIf you’re lo
- oking for a winter rafting wilderness adventure that will build character
- \, skills\, and lifelong memories\, then this is the trip for you and you
- r Troop. The Pine River Winter Jam rafting trip will challenge Scouts and
-  Venturers to turn off all the distractions around them and become immers
- ed in the now—to explore outside. And most importantly\, it’s the opp
- ortunity to instill a lif
+DESCRIPTION:REGISTER BY Sat Jan 16\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-winterjam\n\n\n\nOnline reg
+ istration closes for this event on January 16\, 2027\nJanuary 30\, 2027\,
+  is Winter Jam on the Pine\nIf you’re looking for a winter rafting wild
+ erness adventure that will build character\, skills\, and lifelong memori
+ es\, then this is the trip for you and your Troop. The Pine River Winter 
+ Jam rafting trip will challenge Scouts and Venturers to turn off all the 
+ distractions around them and become immersed in the now—to explore outs
+ ide. And most importantly\, it’s the opportunity to instill a lif
 URL:https://global.scoutingevent.com/272-winterjam
 END:VEVENT
 BEGIN:VEVENT
 UID:278036@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270205T233000Z
 DTEND:20270207T153000Z
 SUMMARY:Kick Back 2027
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-KickBack27\n\n\n\nOnline Registration for this event closes on Januar
- y 22\, 2027\nIt's that time of year again ... Winter in Michigan means Ve
- nturing KickBack weekend at Gerber Scout Reservation.\nJoin your Venturin
- g Officer's Association (VOA) and Venturers from around the state for a w
- eekend of Fun\, Relaxation & Fellowship. You didn't read that wrong\, we'
- re moving the event up to\nFebruary 5 to 7\nin hopes of better snow! This
-  year's theme is "STEAM".\nCheck in on Friday is from\n6:30pm to 8:30pm a
- t Centennial Dinning
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-KickBack27\n\n\n\nOnline Re
+ gistration for this event closes on January 22\, 2027\nIt's that time of 
+ year again ... Winter in Michigan means Venturing KickBack weekend at Ger
+ ber Scout Reservation.\nJoin your Venturing Officer's Association (VOA) a
+ nd Venturers from around the state for a weekend of Fun\, Relaxation & Fe
+ llowship. You didn't read that wrong\, we're moving the event up to\nFebr
+ uary 5 to 7\nin hopes of better snow! This year's theme is "STEAM".\nChec
+ k in on Friday is from\n6:30pm to 8:30pm at Centennial Dinning
 URL:https://global.scoutingevent.com/272-KickBack27
 END:VEVENT
 BEGIN:VEVENT
 UID:276821@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270212T223000Z
 DTEND:20270215T023000Z
 SUMMARY:GSR Cabin Camping Weekend
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-CabinCamping27\n\nSnow Sports\, Merit Badge Counselor\n\nJoin the Ger
- ber Scout Reservation Merit Badge Counselors for Innaugural Cabin Camping
-  Weekend! This year campers will also be work on the Snow Sports Merit Ba
- dge.\nThis weekend will be very similar to our ever popular Polar Bear ca
- mpout\, with one main exception.  All participants will sleep inside all
-  weekend!\nFriday night we will start by completing the indoor parts of t
- he Snow Sports merit badge. On Saturday morning\, participants will head
-  outside for the Snow Sports MB\, sledding and winter fun
+DESCRIPTION:REGISTER BY Fri Jan 29\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-CabinCamping27\n\nSnow Spor
+ ts\, Merit Badge Counselor\n\nJoin the Gerber Scout Reservation Merit Bad
+ ge Counselors for Innaugural Cabin Camping Weekend! This year campers wil
+ l also be work on the Snow Sports Merit Badge.\nThis weekend will be very
+  similar to our ever popular Polar Bear campout\, with one main exception
+ .  All participants will sleep inside all weekend!\nFriday night we will
+  start by completing the indoor parts of the Snow Sports merit badge. On
+  Saturday morning\, participants will head outside for the Snow Sports MB
+ \, sledding and winter fun
 URL:https://global.scoutingevent.com/272-CabinCamping27
 END:VEVENT
 BEGIN:VEVENT
 UID:280502@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270219T220000Z
 DTEND:20270221T140000Z
 SUMMARY:2027 Ice Climbing Hosted by Camp Hiawatha
 LOCATION:Camp Hiawatha\, Munising\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-iceclimbing\n\nClimbing Instructor\n\nCamp Hiawatha Ice Climbing Even
- t\nFebruary 19-21\, 2027\nEvent is limited to 30 Participnts\nClimbing Yo
- uth*/Adult: $250\nNon-Climbing Youth/Adults: $50\n*Youth must be 14+ to P
- articipate in Ice Climbing.\nCost covers: lodging\, food\, all Equipment 
- needed to Ice climb and Instruction at Downwind Sports in Munising.\nThin
- gs you will need to Bring:\n- Sleeping Bag or bedding\n- Warm Hat\n- Glov
- es\n- Snow Pants\n- Warm Jacket\n- Change of Clothes\nLodging:\nHeated Sn
- owshoe Village Cabin with 2 twin Bunk beds\nMax Ca
+DESCRIPTION:REGISTER BY Fri Feb 5\, 2027 11:59 PM\n\nMichigan Crossroads C
+ ouncil\nhttps://global.scoutingevent.com/272-iceclimbing\n\nClimbing Inst
+ ructor\n\nCamp Hiawatha Ice Climbing Event\nFebruary 19-21\, 2027\nEvent 
+ is limited to 30 Participnts\nClimbing Youth*/Adult: $250\nNon-Climbing Y
+ outh/Adults: $50\n*Youth must be 14+ to Participate in Ice Climbing.\nCos
+ t covers: lodging\, food\, all Equipment needed to Ice climb and Instruct
+ ion at Downwind Sports in Munising.\nThings you will need to Bring:\n- Sl
+ eeping Bag or bedding\n- Warm Hat\n- Gloves\n- Snow Pants\n- Warm Jacket\
+ n- Change of Clothes\nLodging:\nHeated Snowshoe Village Cabin with 2 twin
+  Bunk beds\nMax Ca
 URL:https://global.scoutingevent.com/272-iceclimbing
 END:VEVENT
 BEGIN:VEVENT
 UID:280526@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270226T220000Z
 DTEND:20270228T140000Z
 SUMMARY:Camp Hiawatha Winter Fun Weekends – Weekend One
 LOCATION:Camp Hiawatha\, Munising\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-winterfun\n\n\n\nHiawatha Winter Fun Weekends\nSession One:\n2/26/27 
- - 2/28/27\nSession Two:\n3/5/27 - 3/7/27\nCost:\n$45 Per Person\nIncludes
-  Food & Lodging\nEvent Offerings:\n- Snowshoe\n- Cross Country Ski\n- Sle
- dding\n- Broom Ball\n- Knitting - Scarf or Hat\n- Night Hikes\n- Stargazi
- ng\nArea Exploring:\n- Eben Ice Caves\n- Munising Frozen Waterfalls\n- M
- olly Becker Island\nLodging Choices:\n- Heated Cabins (Sleeps 4-6)\n- Bui
- ld a Quinzee Snow Shelter\n- Tent Camping\nDress:\nOutdoor Winter Gear\nM
- enu\n: is 2026. 2027 Menu is TBA\nFrida
+DESCRIPTION:REGISTER BY Fri Feb 19\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-winterfun\n\n\n\nHiawatha W
+ inter Fun Weekends\nSession One:\n2/26/27 - 2/28/27\nSession Two:\n3/5/27
+  - 3/7/27\nCost:\n$45 Per Person\nIncludes Food & Lodging\nEvent Offering
+ s:\n- Snowshoe\n- Cross Country Ski\n- Sledding\n- Broom Ball\n- Knitting
+  - Scarf or Hat\n- Night Hikes\n- Stargazing\nArea Exploring:\n- Eben Ice
+  Caves\n- Munising Frozen Waterfalls\n- Molly Becker Island\nLodging Cho
+ ices:\n- Heated Cabins (Sleeps 4-6)\n- Build a Quinzee Snow Shelter\n- Te
+ nt Camping\nDress:\nOutdoor Winter Gear\nMenu\n: is 2026. 2027 Menu is TB
+ A\nFrida
 URL:https://global.scoutingevent.com/272-winterfun
 END:VEVENT
 BEGIN:VEVENT
 UID:280527@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270305T220000Z
 DTEND:20270307T140000Z
 SUMMARY:Camp Hiawatha Winter Fun Weekends – Weekend Two
 LOCATION:Camp Hiawatha\, Munising\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-winterfun\n\n\n\nHiawatha Winter Fun Weekends\nSession One:\n2/26/27 
- - 2/28/27\nSession Two:\n3/5/27 - 3/7/27\nCost:\n$45 Per Person\nIncludes
-  Food & Lodging\nEvent Offerings:\n- Snowshoe\n- Cross Country Ski\n- Sle
- dding\n- Broom Ball\n- Knitting - Scarf or Hat\n- Night Hikes\n- Stargazi
- ng\nArea Exploring:\n- Eben Ice Caves\n- Munising Frozen Waterfalls\n- M
- olly Becker Island\nLodging Choices:\n- Heated Cabins (Sleeps 4-6)\n- Bui
- ld a Quinzee Snow Shelter\n- Tent Camping\nDress:\nOutdoor Winter Gear\nM
- enu\n: is 2026. 2027 Menu is TBA\nFrida
+DESCRIPTION:REGISTER BY Fri Feb 26\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-winterfun\n\n\n\nHiawatha W
+ inter Fun Weekends\nSession One:\n2/26/27 - 2/28/27\nSession Two:\n3/5/27
+  - 3/7/27\nCost:\n$45 Per Person\nIncludes Food & Lodging\nEvent Offering
+ s:\n- Snowshoe\n- Cross Country Ski\n- Sledding\n- Broom Ball\n- Knitting
+  - Scarf or Hat\n- Night Hikes\n- Stargazing\nArea Exploring:\n- Eben Ice
+  Caves\n- Munising Frozen Waterfalls\n- Molly Becker Island\nLodging Cho
+ ices:\n- Heated Cabins (Sleeps 4-6)\n- Build a Quinzee Snow Shelter\n- Te
+ nt Camping\nDress:\nOutdoor Winter Gear\nMenu\n: is 2026. 2027 Menu is TB
+ A\nFrida
 URL:https://global.scoutingevent.com/272-winterfun
 END:VEVENT
 BEGIN:VEVENT
 UID:261353@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270409T120000Z
 DTEND:20270411T220000Z
 SUMMARY:Wood Badge 2027 – Wood Badge Weekend 1
 LOCATION:Camp Frank S Betz\, Berrien Springs\, Michigan
-DESCRIPTION:Pathway to Adventure Council\nhttps://global.scoutingevent.com
- /456-114119\n\nSafeguarding Youth / YPT\, Wood Badge\n\nWood Badge 2027\n
- Camp Betz\nWhat is Wood Badge?\nWood Badge is advanced leadership trainin
- g for Cub Scout\, Scouts BSA and Venturing adult leaders at the unit\, di
- strict\, council\, and professional levels. It is taught by living the ex
- perience of a Scouts BSA Troop\, utilizing the patrol method\, over two w
- eekends.\nWood Badge is about learning and developing Leadership skills\,
-  rather than basic Scouting skills - skills that can be used in Scouting 
- and in all facets of life.\nBy using a variety of learnin
+DESCRIPTION:REGISTER BY Sun Apr 4\, 2027 12:00 AM\n\nPathway to Adventure 
+ Council\nhttps://global.scoutingevent.com/456-114119\n\nSafeguarding Yout
+ h / YPT\, Wood Badge\n\nWood Badge 2027\nCamp Betz\nWhat is Wood Badge?\n
+ Wood Badge is advanced leadership training for Cub Scout\, Scouts BSA and
+  Venturing adult leaders at the unit\, district\, council\, and professio
+ nal levels. It is taught by living the experience of a Scouts BSA Troop\,
+  utilizing the patrol method\, over two weekends.\nWood Badge is about le
+ arning and developing Leadership skills\, rather than basic Scouting skil
+ ls - skills that can be used in Scouting and in all facets of life.\nBy u
+ sing a variety of learnin
 URL:https://global.scoutingevent.com/456-114119
 END:VEVENT
 BEGIN:VEVENT
 UID:261352@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270501T120000Z
 DTEND:20270502T220000Z
 SUMMARY:Wood Badge 2027 – Wood Badge Weekend 2
 LOCATION:Camp Frank S Betz\, Berrien Springs\, Michigan
-DESCRIPTION:Pathway to Adventure Council\nhttps://global.scoutingevent.com
- /456-114119\n\nSafeguarding Youth / YPT\, Wood Badge\n\nWood Badge 2027\n
- Camp Betz\nWhat is Wood Badge?\nWood Badge is advanced leadership trainin
- g for Cub Scout\, Scouts BSA and Venturing adult leaders at the unit\, di
- strict\, council\, and professional levels. It is taught by living the ex
- perience of a Scouts BSA Troop\, utilizing the patrol method\, over two w
- eekends.\nWood Badge is about learning and developing Leadership skills\,
-  rather than basic Scouting skills - skills that can be used in Scouting 
- and in all facets of life.\nBy using a variety of learnin
+DESCRIPTION:REGISTER BY Sun Apr 4\, 2027 12:00 AM\n\nPathway to Adventure 
+ Council\nhttps://global.scoutingevent.com/456-114119\n\nSafeguarding Yout
+ h / YPT\, Wood Badge\n\nWood Badge 2027\nCamp Betz\nWhat is Wood Badge?\n
+ Wood Badge is advanced leadership training for Cub Scout\, Scouts BSA and
+  Venturing adult leaders at the unit\, district\, council\, and professio
+ nal levels. It is taught by living the experience of a Scouts BSA Troop\,
+  utilizing the patrol method\, over two weekends.\nWood Badge is about le
+ arning and developing Leadership skills\, rather than basic Scouting skil
+ ls - skills that can be used in Scouting and in all facets of life.\nBy u
+ sing a variety of learnin
 URL:https://global.scoutingevent.com/456-114119
 END:VEVENT
 BEGIN:VEVENT
 UID:271579@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270613T160000Z
 DTEND:20270618T230000Z
 SUMMARY:2027 MCC National Youth Leadership Training (NYLT) Courses – Cam
  p Teetonkah Course
 LOCATION:Camp Teetonkah\, Jackson\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-2027NYLT\n\nNYLT\, Position-Specific Leader Training\n\nNational Yout
- h Leadership Training\nTraining youth leaders in Scouting is important fo
- r promoting individual youth growth and for providing a leadership model
-  for the Scout BSA\, Venturing\, and Sea Scouting (unit) programs. The u
- nit leader is the primary source of youth leader training. As a supplemen
- t to that training\, the National Youth Leader Training course provides y
- outh with a one-week or two-weekend-long experience – a month in the li
- fe of a model unit - designed to give potential youth lea
+DESCRIPTION:REGISTER BY Fri May 14\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-2027NYLT\n\nNYLT\, Position
+ -Specific Leader Training\n\nNational Youth Leadership Training\nTraining
+  youth leaders in Scouting is important for promoting individual youth gr
+ owth and for providing a leadership model for the Scout BSA\, Venturing
+ \, and Sea Scouting (unit) programs. The unit leader is the primary sourc
+ e of youth leader training. As a supplement to that training\, the Nation
+ al Youth Leader Training course provides youth with a one-week or two-wee
+ kend-long experience – a month in the life of a model unit - designed t
+ o give potential youth lea
 URL:https://global.scoutingevent.com/272-2027NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:266882@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270613T170000Z
 DTEND:20270619T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session I
 LOCATION:Camp Wolverine\, Twin Lake\, Michigan
-DESCRIPTION:Pathway to Adventure Council\nhttps://global.scoutingevent.com
- /456-117165\n\n\n\nCamp Wolverine\nOwasippe Scout Reservation\nTo learn m
- ore about Camp Wolverine\,\nclick here\nFor Camping Resources\, such as f
- orms\,\nclick here\nFor campership application\,\nclick here\nCampsite Ma
- trix\nCampsite availability is shown in real time for each session of cam
- p.\nWolverine Site 01\n(capacity: 1 unit\, min 5*\, max 45)\nSession I\n2
- 28B MCC\n38\nSession II\n943B TRI\n11\nSession III\n949B CH\n7\nSession I
- V\n74B MCC\n14\nSession V\n51B TRI\n8\nSession VI\n599B IH\n17\nWolverine
-  Site 02\n(capacity: 1 unit\, min 5*\, max 40)\n
+DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 5:00 PM\n\nPathway to Adventure C
+ ouncil\nhttps://global.scoutingevent.com/456-117165\n\n\n\nCamp Wolverine
+ \nOwasippe Scout Reservation\nTo learn more about Camp Wolverine\,\nclick
+  here\nFor Camping Resources\, such as forms\,\nclick here\nFor campershi
+ p application\,\nclick here\nCampsite Matrix\nCampsite availability is sh
+ own in real time for each session of camp.\nWolverine Site 01\n(capacity:
+  1 unit\, min 5*\, max 45)\nSession I\n228B MCC\n38\nSession II\n943B TRI
+ \n11\nSession III\n949B CH\n7\nSession IV\n74B MCC\n14\nSession V\n51B TR
+ I\n8\nSession VI\n599B IH\n17\nWolverine Site 02\n(capacity: 1 unit\, min
+  5*\, max 40)\n
 URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:262146@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270620T043000Z
 DTEND:20270626T130000Z
 SUMMARY:Scouts BSA Summer Camp – Week 1
 LOCATION:Camp Tamarack\, Jones\, Michigan
-DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-Summer\n
- \n\n\nCampsite Matrix\nArapaho Campsite\n(capacity: 1 unit\, 32 attendees
- )\nWeek 1\n453B AL\n1\nWeek 2\nWeek 3\nWeek 4\n995B DM\n1\nBlackfoot Camp
- site\n(capacity: 1 unit\, 16 attendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWee
- k 3\nWeek 4\nCrow Campsite\n(capacity: 1 unit\, 24 attendees)\nWeek 1\nWe
- ek 2\nWeek 3\nWeek 4\nDelaware Campsite\n(capacity: 1 unit\, 48 attendees
- )\nWeek 1\nWeek 2\n593B PT\n7\nWeek 3\n105B AL\n16\nWeek 4\nErie Campsite
- \n(capacity: 1 unit\, 32 attendees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\
- nWeek 4\nFox Campsite\n(capacity: 1 unit\, 24
+DESCRIPTION:REGISTER BY Thu Jun 10\, 2027 11:59 PM\n\nLaSalle Council\nhtt
+ ps://global.scoutingevent.com/165-Summer\n\n\n\nCampsite Matrix\nArapaho 
+ Campsite\n(capacity: 1 unit\, 32 attendees)\nWeek 1\n453B AL\n1\nWeek 2\n
+ Week 3\nWeek 4\n995B DM\n1\nBlackfoot Campsite\n(capacity: 1 unit\, 16 at
+ tendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWeek 3\nWeek 4\nCrow Campsite\n(ca
+ pacity: 1 unit\, 24 attendees)\nWeek 1\nWeek 2\nWeek 3\nWeek 4\nDelaware 
+ Campsite\n(capacity: 1 unit\, 48 attendees)\nWeek 1\nWeek 2\n593B PT\n7\n
+ Week 3\n105B AL\n16\nWeek 4\nErie Campsite\n(capacity: 1 unit\, 32 attend
+ ees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\nWeek 4\nFox Campsite\n(capacit
+ y: 1 unit\, 24
 URL:https://global.scoutingevent.com/165-Summer
 END:VEVENT
 BEGIN:VEVENT
 UID:266282@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #1
@@ -261,7 +270,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266296@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #1
@@ -279,7 +288,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266878@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270620T170000Z
 DTEND:20270626T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session II
@@ -297,7 +306,7 @@ URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:278686@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270621T120000Z
 DTEND:20270625T203000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 1 (5 Days)
@@ -315,7 +324,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:266283@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #2
@@ -333,7 +342,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266297@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #2
@@ -351,25 +360,26 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:262147@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270627T163000Z
 DTEND:20270703T130000Z
 SUMMARY:Scouts BSA Summer Camp – Week 2
 LOCATION:Camp Tamarack\, Jones\, Michigan
-DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-Summer\n
- \n\n\nCampsite Matrix\nArapaho Campsite\n(capacity: 1 unit\, 32 attendees
- )\nWeek 1\n453B AL\n1\nWeek 2\nWeek 3\nWeek 4\n995B DM\n1\nBlackfoot Camp
- site\n(capacity: 1 unit\, 16 attendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWee
- k 3\nWeek 4\nCrow Campsite\n(capacity: 1 unit\, 24 attendees)\nWeek 1\nWe
- ek 2\nWeek 3\nWeek 4\nDelaware Campsite\n(capacity: 1 unit\, 48 attendees
- )\nWeek 1\nWeek 2\n593B PT\n7\nWeek 3\n105B AL\n16\nWeek 4\nErie Campsite
- \n(capacity: 1 unit\, 32 attendees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\
- nWeek 4\nFox Campsite\n(capacity: 1 unit\, 24
+DESCRIPTION:REGISTER BY Thu Jun 17\, 2027 11:59 PM\n\nLaSalle Council\nhtt
+ ps://global.scoutingevent.com/165-Summer\n\n\n\nCampsite Matrix\nArapaho 
+ Campsite\n(capacity: 1 unit\, 32 attendees)\nWeek 1\n453B AL\n1\nWeek 2\n
+ Week 3\nWeek 4\n995B DM\n1\nBlackfoot Campsite\n(capacity: 1 unit\, 16 at
+ tendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWeek 3\nWeek 4\nCrow Campsite\n(ca
+ pacity: 1 unit\, 24 attendees)\nWeek 1\nWeek 2\nWeek 3\nWeek 4\nDelaware 
+ Campsite\n(capacity: 1 unit\, 48 attendees)\nWeek 1\nWeek 2\n593B PT\n7\n
+ Week 3\n105B AL\n16\nWeek 4\nErie Campsite\n(capacity: 1 unit\, 32 attend
+ ees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\nWeek 4\nFox Campsite\n(capacit
+ y: 1 unit\, 24
 URL:https://global.scoutingevent.com/165-Summer
 END:VEVENT
 BEGIN:VEVENT
 UID:266883@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270627T170000Z
 DTEND:20270703T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session III (OSR MAXE
@@ -388,7 +398,7 @@ URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:278688@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270628T120000Z
 DTEND:20270701T203000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 2 (4 Days)
@@ -406,7 +416,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:266284@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #3
@@ -424,7 +434,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266298@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #3
@@ -442,25 +452,26 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:262148@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270704T163000Z
 DTEND:20270710T130000Z
 SUMMARY:Scouts BSA Summer Camp – Week 3
 LOCATION:Camp Tamarack\, Jones\, Michigan
-DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-Summer\n
- \n\n\nCampsite Matrix\nArapaho Campsite\n(capacity: 1 unit\, 32 attendees
- )\nWeek 1\n453B AL\n1\nWeek 2\nWeek 3\nWeek 4\n995B DM\n1\nBlackfoot Camp
- site\n(capacity: 1 unit\, 16 attendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWee
- k 3\nWeek 4\nCrow Campsite\n(capacity: 1 unit\, 24 attendees)\nWeek 1\nWe
- ek 2\nWeek 3\nWeek 4\nDelaware Campsite\n(capacity: 1 unit\, 48 attendees
- )\nWeek 1\nWeek 2\n593B PT\n7\nWeek 3\n105B AL\n16\nWeek 4\nErie Campsite
- \n(capacity: 1 unit\, 32 attendees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\
- nWeek 4\nFox Campsite\n(capacity: 1 unit\, 24
+DESCRIPTION:REGISTER BY Thu Jun 24\, 2027 11:59 PM\n\nLaSalle Council\nhtt
+ ps://global.scoutingevent.com/165-Summer\n\n\n\nCampsite Matrix\nArapaho 
+ Campsite\n(capacity: 1 unit\, 32 attendees)\nWeek 1\n453B AL\n1\nWeek 2\n
+ Week 3\nWeek 4\n995B DM\n1\nBlackfoot Campsite\n(capacity: 1 unit\, 16 at
+ tendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWeek 3\nWeek 4\nCrow Campsite\n(ca
+ pacity: 1 unit\, 24 attendees)\nWeek 1\nWeek 2\nWeek 3\nWeek 4\nDelaware 
+ Campsite\n(capacity: 1 unit\, 48 attendees)\nWeek 1\nWeek 2\n593B PT\n7\n
+ Week 3\n105B AL\n16\nWeek 4\nErie Campsite\n(capacity: 1 unit\, 32 attend
+ ees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\nWeek 4\nFox Campsite\n(capacit
+ y: 1 unit\, 24
 URL:https://global.scoutingevent.com/165-Summer
 END:VEVENT
 BEGIN:VEVENT
 UID:266879@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270704T170000Z
 DTEND:20270710T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session IV
@@ -478,7 +489,7 @@ URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:278680@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270705T120000Z
 DTEND:20270709T203000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 3 (5 Days)
@@ -496,25 +507,26 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:262149@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T130000Z
 DTEND:20270717T130000Z
 SUMMARY:Scouts BSA Summer Camp – Week 4
 LOCATION:Camp Tamarack\, Jones\, Michigan
-DESCRIPTION:LaSalle Council\nhttps://global.scoutingevent.com/165-Summer\n
- \n\n\nCampsite Matrix\nArapaho Campsite\n(capacity: 1 unit\, 32 attendees
- )\nWeek 1\n453B AL\n1\nWeek 2\nWeek 3\nWeek 4\n995B DM\n1\nBlackfoot Camp
- site\n(capacity: 1 unit\, 16 attendees)\nWeek 1\nWeek 2\n3257G AL\n4\nWee
- k 3\nWeek 4\nCrow Campsite\n(capacity: 1 unit\, 24 attendees)\nWeek 1\nWe
- ek 2\nWeek 3\nWeek 4\nDelaware Campsite\n(capacity: 1 unit\, 48 attendees
- )\nWeek 1\nWeek 2\n593B PT\n7\nWeek 3\n105B AL\n16\nWeek 4\nErie Campsite
- \n(capacity: 1 unit\, 32 attendees)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\
- nWeek 4\nFox Campsite\n(capacity: 1 unit\, 24
+DESCRIPTION:REGISTER BY Thu Jul 1\, 2027 11:59 PM\n\nLaSalle Council\nhttp
+ s://global.scoutingevent.com/165-Summer\n\n\n\nCampsite Matrix\nArapaho C
+ ampsite\n(capacity: 1 unit\, 32 attendees)\nWeek 1\n453B AL\n1\nWeek 2\nW
+ eek 3\nWeek 4\n995B DM\n1\nBlackfoot Campsite\n(capacity: 1 unit\, 16 att
+ endees)\nWeek 1\nWeek 2\n3257G AL\n4\nWeek 3\nWeek 4\nCrow Campsite\n(cap
+ acity: 1 unit\, 24 attendees)\nWeek 1\nWeek 2\nWeek 3\nWeek 4\nDelaware C
+ ampsite\n(capacity: 1 unit\, 48 attendees)\nWeek 1\nWeek 2\n593B PT\n7\nW
+ eek 3\n105B AL\n16\nWeek 4\nErie Campsite\n(capacity: 1 unit\, 32 attende
+ es)\nWeek 1\n907B DM\n12\nWeek 2\nWeek 3\nWeek 4\nFox Campsite\n(capacity
+ : 1 unit\, 24
 URL:https://global.scoutingevent.com/165-Summer
 END:VEVENT
 BEGIN:VEVENT
 UID:266285@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #4
@@ -532,7 +544,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266299@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #4
@@ -550,44 +562,45 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267560@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
   #1
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-GSRSBSA27\n\nCamping\, Safety\n\nThank you for choosing Gerber Scout 
- Reservation as the destination for your 2026 Summer Camping experience!\
- nStarting on January 1\, 2027\, Units will be required to confirm the hea
- dcount that they estimated at the time of their initial registration\nThe
- ir confirmation payment of $80 per person will be due on February 1st.\nF
- or units that placed a deposit for camp in the fall\, this deposit will b
- e applied to your February 1st payment.\nCampsite Matrix\nApache Campsite
- \n(capacity: 3 units\, 44 attendees)\n
+DESCRIPTION:REGISTER BY Sun Jun 20\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-GSRSBSA27\n\nCamping\, Safe
+ ty\n\nThank you for choosing Gerber Scout Reservation as the destination
+  for your 2026 Summer Camping experience!\nStarting on January 1\, 2027\,
+  Units will be required to confirm the headcount that they estimated at t
+ he time of their initial registration\nTheir confirmation payment of $80 
+ per person will be due on February 1st.\nFor units that placed a deposit 
+ for camp in the fall\, this deposit will be applied to your February 1st 
+ payment.\nCampsite Matrix\nApache Campsite\n(capacity: 3 units\, 44 atten
+ dees)\n
 URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266279@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:Camp Hiawatha Scouts BSA Resident Camp 2027 – Session 1
 LOCATION:Camp Hiawatha\, Munising\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-CHSBSA27\n\n\n\nLive the Adventure.\nCamp Hiawatha Scout Summer Camp 
- provides a GREAT 6 night / 6 day OUTDOOR ADVENTURE for Scouts BSA & Ventu
- ring Scouts\, their trusted adults and leaders nestled on the shores of b
- eautiful Bunting Lake between the towns of Munising and Chathama\, MI in 
- the Hiawatha National Forest.\nCamp amenities include a shower house\, 
- flush latrines in all campsites\, water and meals served by means of patr
- ol cooking in the units campsite.\nThe program consists of waterfront\, v
- arious merit badges
+DESCRIPTION:REGISTER BY Sun Jun 27\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-CHSBSA27\n\n\n\nLive the Ad
+ venture.\nCamp Hiawatha Scout Summer Camp provides a GREAT 6 night / 6 da
+ y OUTDOOR ADVENTURE for Scouts BSA & Venturing Scouts\, their trusted adu
+ lts and leaders nestled on the shores of beautiful Bunting Lake between t
+ he towns of Munising and Chathama\, MI in the Hiawatha National Forest.\
+ nCamp amenities include a shower house\, flush latrines in all campsites
+ \, water and meals served by means of patrol cooking in the units campsit
+ e.\nThe program consists of waterfront\, various merit badges
 URL:https://global.scoutingevent.com/272-CHSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266880@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T170000Z
 DTEND:20270717T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session V
@@ -605,7 +618,7 @@ URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:278684@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270712T123000Z
 DTEND:20270716T200000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 4 (5 Days)
@@ -623,7 +636,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:266286@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #5
@@ -641,7 +654,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266300@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #5
@@ -659,44 +672,45 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267561@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
   #2
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-GSRSBSA27\n\nCamping\, Safety\n\nThank you for choosing Gerber Scout 
- Reservation as the destination for your 2026 Summer Camping experience!\
- nStarting on January 1\, 2027\, Units will be required to confirm the hea
- dcount that they estimated at the time of their initial registration\nThe
- ir confirmation payment of $80 per person will be due on February 1st.\nF
- or units that placed a deposit for camp in the fall\, this deposit will b
- e applied to your February 1st payment.\nCampsite Matrix\nApache Campsite
- \n(capacity: 3 units\, 44 attendees)\n
+DESCRIPTION:REGISTER BY Sun Jun 27\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-GSRSBSA27\n\nCamping\, Safe
+ ty\n\nThank you for choosing Gerber Scout Reservation as the destination
+  for your 2026 Summer Camping experience!\nStarting on January 1\, 2027\,
+  Units will be required to confirm the headcount that they estimated at t
+ he time of their initial registration\nTheir confirmation payment of $80 
+ per person will be due on February 1st.\nFor units that placed a deposit 
+ for camp in the fall\, this deposit will be applied to your February 1st 
+ payment.\nCampsite Matrix\nApache Campsite\n(capacity: 3 units\, 44 atten
+ dees)\n
 URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266280@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:Camp Hiawatha Scouts BSA Resident Camp 2027 – Session 2
 LOCATION:Camp Hiawatha\, Munising\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-CHSBSA27\n\n\n\nLive the Adventure.\nCamp Hiawatha Scout Summer Camp 
- provides a GREAT 6 night / 6 day OUTDOOR ADVENTURE for Scouts BSA & Ventu
- ring Scouts\, their trusted adults and leaders nestled on the shores of b
- eautiful Bunting Lake between the towns of Munising and Chathama\, MI in 
- the Hiawatha National Forest.\nCamp amenities include a shower house\, 
- flush latrines in all campsites\, water and meals served by means of patr
- ol cooking in the units campsite.\nThe program consists of waterfront\, v
- arious merit badges
+DESCRIPTION:REGISTER BY Sun Jul 4\, 2027 11:59 PM\n\nMichigan Crossroads C
+ ouncil\nhttps://global.scoutingevent.com/272-CHSBSA27\n\n\n\nLive the Adv
+ enture.\nCamp Hiawatha Scout Summer Camp provides a GREAT 6 night / 6 day
+  OUTDOOR ADVENTURE for Scouts BSA & Venturing Scouts\, their trusted adul
+ ts and leaders nestled on the shores of beautiful Bunting Lake between th
+ e towns of Munising and Chathama\, MI in the Hiawatha National Forest.\n
+ Camp amenities include a shower house\, flush latrines in all campsites\
+ , water and meals served by means of patrol cooking in the units campsite
+ .\nThe program consists of waterfront\, various merit badges
 URL:https://global.scoutingevent.com/272-CHSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266881@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270718T170000Z
 DTEND:20270724T150000Z
 SUMMARY:Owasippe Camp Wolverine Summer Camp 2027 – Session VI
@@ -714,7 +728,7 @@ URL:https://global.scoutingevent.com/456-117165
 END:VEVENT
 BEGIN:VEVENT
 UID:278685@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270719T123000Z
 DTEND:20270723T200000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 5 (5 Days)
@@ -732,7 +746,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:266301@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270725T160000Z
 DTEND:20270731T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #6
@@ -750,7 +764,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:278681@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270726T123000Z
 DTEND:20270730T200000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 6 (5 Days)
@@ -768,7 +782,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:278701@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270802T123000Z
 DTEND:20270806T200000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 7 (5 Days)
@@ -786,7 +800,7 @@ URL:https://global.scoutingevent.com/272-apdaycamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:278702@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270809T123000Z
 DTEND:20270813T200000Z
 SUMMARY:Adventure Point Summer Day Camp 2027 – Session 8 (5 Days)

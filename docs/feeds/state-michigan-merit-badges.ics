@@ -7,25 +7,26 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:276821@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270212T223000Z
 DTEND:20270215T023000Z
 SUMMARY:GSR Cabin Camping Weekend
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-CabinCamping27\n\nSnow Sports\, Merit Badge Counselor\n\nJoin the Ger
- ber Scout Reservation Merit Badge Counselors for Innaugural Cabin Camping
-  Weekend! This year campers will also be work on the Snow Sports Merit Ba
- dge.\nThis weekend will be very similar to our ever popular Polar Bear ca
- mpout\, with one main exception.  All participants will sleep inside all
-  weekend!\nFriday night we will start by completing the indoor parts of t
- he Snow Sports merit badge. On Saturday morning\, participants will head
-  outside for the Snow Sports MB\, sledding and winter fun
+DESCRIPTION:REGISTER BY Fri Jan 29\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-CabinCamping27\n\nSnow Spor
+ ts\, Merit Badge Counselor\n\nJoin the Gerber Scout Reservation Merit Bad
+ ge Counselors for Innaugural Cabin Camping Weekend! This year campers wil
+ l also be work on the Snow Sports Merit Badge.\nThis weekend will be very
+  similar to our ever popular Polar Bear campout\, with one main exception
+ .  All participants will sleep inside all weekend!\nFriday night we will
+  start by completing the indoor parts of the Snow Sports merit badge. On
+  Saturday morning\, participants will head outside for the Snow Sports MB
+ \, sledding and winter fun
 URL:https://global.scoutingevent.com/272-CabinCamping27
 END:VEVENT
 BEGIN:VEVENT
 UID:266282@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #1
@@ -43,7 +44,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266296@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #1
@@ -61,7 +62,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266283@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #2
@@ -79,7 +80,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266297@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #2
@@ -97,7 +98,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266284@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #3
@@ -115,7 +116,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266298@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #3
@@ -133,7 +134,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266285@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #4
@@ -151,7 +152,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266299@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #4
@@ -169,26 +170,27 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267560@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
   #1
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-GSRSBSA27\n\nCamping\, Safety\n\nThank you for choosing Gerber Scout 
- Reservation as the destination for your 2026 Summer Camping experience!\
- nStarting on January 1\, 2027\, Units will be required to confirm the hea
- dcount that they estimated at the time of their initial registration\nThe
- ir confirmation payment of $80 per person will be due on February 1st.\nF
- or units that placed a deposit for camp in the fall\, this deposit will b
- e applied to your February 1st payment.\nCampsite Matrix\nApache Campsite
- \n(capacity: 3 units\, 44 attendees)\n
+DESCRIPTION:REGISTER BY Sun Jun 20\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-GSRSBSA27\n\nCamping\, Safe
+ ty\n\nThank you for choosing Gerber Scout Reservation as the destination
+  for your 2026 Summer Camping experience!\nStarting on January 1\, 2027\,
+  Units will be required to confirm the headcount that they estimated at t
+ he time of their initial registration\nTheir confirmation payment of $80 
+ per person will be due on February 1st.\nFor units that placed a deposit 
+ for camp in the fall\, this deposit will be applied to your February 1st 
+ payment.\nCampsite Matrix\nApache Campsite\n(capacity: 3 units\, 44 atten
+ dees)\n
 URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266286@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #5
@@ -206,7 +208,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266300@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #5
@@ -224,26 +226,27 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267561@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
   #2
 LOCATION:Gerber Scout Reservation\, Twin Lake\, Michigan
-DESCRIPTION:Michigan Crossroads Council\nhttps://global.scoutingevent.com/
- 272-GSRSBSA27\n\nCamping\, Safety\n\nThank you for choosing Gerber Scout 
- Reservation as the destination for your 2026 Summer Camping experience!\
- nStarting on January 1\, 2027\, Units will be required to confirm the hea
- dcount that they estimated at the time of their initial registration\nThe
- ir confirmation payment of $80 per person will be due on February 1st.\nF
- or units that placed a deposit for camp in the fall\, this deposit will b
- e applied to your February 1st payment.\nCampsite Matrix\nApache Campsite
- \n(capacity: 3 units\, 44 attendees)\n
+DESCRIPTION:REGISTER BY Sun Jun 27\, 2027 11:59 PM\n\nMichigan Crossroads 
+ Council\nhttps://global.scoutingevent.com/272-GSRSBSA27\n\nCamping\, Safe
+ ty\n\nThank you for choosing Gerber Scout Reservation as the destination
+  for your 2026 Summer Camping experience!\nStarting on January 1\, 2027\,
+  Units will be required to confirm the headcount that they estimated at t
+ he time of their initial registration\nTheir confirmation payment of $80 
+ per person will be due on February 1st.\nFor units that placed a deposit 
+ for camp in the fall\, this deposit will be applied to your February 1st 
+ payment.\nCampsite Matrix\nApache Campsite\n(capacity: 3 units\, 44 atten
+ dees)\n
 URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266301@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270725T160000Z
 DTEND:20270731T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #6

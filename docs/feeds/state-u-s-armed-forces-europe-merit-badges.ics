@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:257994@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261227T230000Z
 DTEND:20270104T225900Z
 SUMMARY:Camp Kenya '26 – Camp Kenya '26 Staff
@@ -25,7 +25,7 @@ URL:https://global.scoutingevent.com/802-CampKenya26
 END:VEVENT
 BEGIN:VEVENT
 UID:257993@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261228T230000Z
 DTEND:20270104T225900Z
 SUMMARY:Camp Kenya '26 – Camp Kenya
@@ -43,38 +43,40 @@ URL:https://global.scoutingevent.com/802-CampKenya26
 END:VEVENT
 BEGIN:VEVENT
 UID:279436@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270130T150000Z
 DTEND:20270130T170000Z
 SUMMARY:AE (Angling Educator) Course – Session 1 of 2
 LOCATION:Virtual Class\, Brussels\, U.S. Armed Forces – Europe
-DESCRIPTION:Transatlantic Council\nhttps://global.scoutingevent.com/802-AE
- 27\n\nFish and Wildlife Management\, Fishing\, Fly Fishing\n\nANGLING EDU
- CATOR COURSE\nJanaury 30 and February 6\, 2027\nThe course was developed 
- and is directed by the Scouting America National Fishing Team\nHelp Your 
- Council or Unit Deliver a Quality Fishing Program.\nThis course is design
- ed to give Scouts and Scouters tools and ideas to get Scouts fishing. We 
- will ignite your desire to introduce Scouts to the wonderful world of fis
- hing. A Scout’s Life recent survey found that Scouts chose fishing as t
- he fourth most preferred outdoor activity\, yet only 35% go
+DESCRIPTION:REGISTER BY Fri Jan 29\, 2027 11:59 PM\n\nTransatlantic Counci
+ l\nhttps://global.scoutingevent.com/802-AE27\n\nFish and Wildlife Managem
+ ent\, Fishing\, Fly Fishing\n\nANGLING EDUCATOR COURSE\nJanaury 30 and Fe
+ bruary 6\, 2027\nThe course was developed and is directed by the Scouting
+  America National Fishing Team\nHelp Your Council or Unit Deliver a Quali
+ ty Fishing Program.\nThis course is designed to give Scouts and Scouters 
+ tools and ideas to get Scouts fishing. We will ignite your desire to intr
+ oduce Scouts to the wonderful world of fishing. A Scout’s Life recent s
+ urvey found that Scouts chose fishing as the fourth most preferred outdoo
+ r activity\, yet only 35% go
 URL:https://global.scoutingevent.com/802-AE27
 END:VEVENT
 BEGIN:VEVENT
 UID:279437@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T150000Z
 DTEND:20270206T170000Z
 SUMMARY:AE (Angling Educator) Course – Session 2 of 2
 LOCATION:Virtual Class\, Brussels\, U.S. Armed Forces – Europe
-DESCRIPTION:Transatlantic Council\nhttps://global.scoutingevent.com/802-AE
- 27\n\nFish and Wildlife Management\, Fishing\, Fly Fishing\n\nANGLING EDU
- CATOR COURSE\nJanaury 30 and February 6\, 2027\nThe course was developed 
- and is directed by the Scouting America National Fishing Team\nHelp Your 
- Council or Unit Deliver a Quality Fishing Program.\nThis course is design
- ed to give Scouts and Scouters tools and ideas to get Scouts fishing. We 
- will ignite your desire to introduce Scouts to the wonderful world of fis
- hing. A Scout’s Life recent survey found that Scouts chose fishing as t
- he fourth most preferred outdoor activity\, yet only 35% go
+DESCRIPTION:REGISTER BY Thu Feb 4\, 2027 11:59 PM\n\nTransatlantic Council
+ \nhttps://global.scoutingevent.com/802-AE27\n\nFish and Wildlife Manageme
+ nt\, Fishing\, Fly Fishing\n\nANGLING EDUCATOR COURSE\nJanaury 30 and Feb
+ ruary 6\, 2027\nThe course was developed and is directed by the Scouting 
+ America National Fishing Team\nHelp Your Council or Unit Deliver a Qualit
+ y Fishing Program.\nThis course is designed to give Scouts and Scouters t
+ ools and ideas to get Scouts fishing. We will ignite your desire to intro
+ duce Scouts to the wonderful world of fishing. A Scout’s Life recent su
+ rvey found that Scouts chose fishing as the fourth most preferred outdoor
+  activity\, yet only 35% go
 URL:https://global.scoutingevent.com/802-AE27
 END:VEVENT
 END:VCALENDAR

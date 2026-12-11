@@ -111,6 +111,19 @@ def api_events(org_id, token):
     return []
 
 
+def sales_end(event_id, token):
+    """When ticket sales end (the registration deadline), local time 'YYYY-MM-DDTHH:MM', or ''."""
+    try:
+        r = requests.get(f"{API}/events/{event_id}/ticket_classes/", headers={"Authorization": f"Bearer {token}", **HDR}, timeout=60)
+        time.sleep(0.3)
+        if not r.ok:
+            return ""
+        ends = [t.get("sales_end") for t in r.json().get("ticket_classes", []) if t.get("sales_end") and not t.get("hidden")]
+        return max(ends)[:16] if ends else ""  # Eventbrite gives sales_end in the event's local time
+    except (requests.RequestException, ValueError):
+        return ""
+
+
 def main():
     token = os.environ.get("EVENTBRITE_TOKEN", "").strip()
     if not token:
@@ -166,8 +179,11 @@ def main():
             abbr = lst.strftime("%Z")
             tzl = {"PDT": "PT", "PST": "PT", "MDT": "MT", "MST": "MT", "CDT": "CT", "CST": "CT", "EDT": "ET",
                    "EST": "ET", "HST": "HT", "AKDT": "AKT", "AKST": "AKT"}.get(abbr, abbr if abbr.isalpha() else "")
+            reg = sales_end(e.get("id"), token)
+            if reg >= len_.strftime("%Y-%m-%dT%H:%M"):  # sales run to the end = no real deadline
+                reg = ""
             events.append({
-                "id": sid, "eid": sid, "org": "", "council": org.get("name") or "Eventbrite listing",
+                "id": sid, "eid": sid, "org": "", "council": org.get("name") or "Eventbrite listing", **({"regBy": reg} if reg else {}),
                 "title": title, "session": "",
                 "start": lst.strftime("%Y-%m-%dT%H:%M"), "end": len_.strftime("%Y-%m-%dT%H:%M"),
                 "tz": tzl or tz_label(region, lst),

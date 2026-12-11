@@ -7,39 +7,40 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:270696@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270109T140000Z
 DTEND:20270109T230000Z
 SUMMARY:Delta Area Merit Badge College
 LOCATION:Delta Area Merit Badge College\, Cleveland\, Mississippi
-DESCRIPTION:Chickasaw Council\nhttps://global.scoutingevent.com/558-Deltaa
- reaMBC27\n\nAviation\n\nDelta Area Merit Badge College 2027\nPlease compl
- ete all waivers before starting registration.  You will need to upload t
- he completed and signed waivers during the registration process for each 
- scout.\nWhen & Where\nDelta Area Merit Badge College\nDelta Area Merit Ba
- dge College\nDelta Area Merit Badge College\nSaturday 01-09-2027\n8:00 AM
-  CT to 5:00 PM CT\nMore Information\n$\nView Pricing\nCleveland\, Mississ
- ippi 38732\nRegistration Closes:\n&nbsp01-05-2027 11:59 PM\nContact\nAtta
- chments\n2027 Merit Badge Colle
+DESCRIPTION:REGISTER BY Tue Jan 5\, 2027 11:59 PM\n\nChickasaw Council\nht
+ tps://global.scoutingevent.com/558-DeltaareaMBC27\n\nAviation\n\nDelta Ar
+ ea Merit Badge College 2027\nPlease complete all waivers before starting 
+ registration.  You will need to upload the completed and signed waivers 
+ during the registration process for each scout.\nWhen & Where\nDelta Area
+  Merit Badge College\nDelta Area Merit Badge College\nDelta Area Merit Ba
+ dge College\nSaturday 01-09-2027\n8:00 AM CT to 5:00 PM CT\nMore Informat
+ ion\n$\nView Pricing\nCleveland\, Mississippi 38732\nRegistration Closes:
+ \n&nbsp01-05-2027 11:59 PM\nContact\nAttachments\n2027 Merit Badge Colle
 URL:https://global.scoutingevent.com/558-DeltaareaMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:279727@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270514T220000Z
 DTEND:20270516T200000Z
 SUMMARY:Certified Angling Instructor
 LOCATION:Hood Scout Reservation\, Hazlehurst\, Mississippi
-DESCRIPTION:Mississippi Riverlands Council\nhttps://global.scoutingevent.c
- om/303-27HoodAnglingInstructor\n\nFishing\, Merit Badge Counselor\, Range
-  Officer / Shooting Instructor\n\nThis course is designed to give Scouts 
- (15+) and Scouters tools and ideas to get Scouts fishing. We will ignite 
- your desire for introducing Scouts to the wonderful world of fishing.\nFi
- shing with Scouts is an outdoor activity providing Scouts with fun\, skil
- ls development\, family participation\, and strongly supports sound conse
- rvation awareness. And it’s a “Thrifty” Scout activity. Become a Ce
- rtified Angling Instructor (CAI)\, and you can make fishing a priority wi
- thin your Scouting world!\nWho:\nReg
+DESCRIPTION:REGISTER BY Tue May 11\, 2027 5:00 PM\n\nMississippi Riverland
+ s Council\nhttps://global.scoutingevent.com/303-27HoodAnglingInstructor\n
+ \nFishing\, Merit Badge Counselor\, Range Officer / Shooting Instructor\n
+ \nThis course is designed to give Scouts (15+) and Scouters tools and ide
+ as to get Scouts fishing. We will ignite your desire for introducing Scou
+ ts to the wonderful world of fishing.\nFishing with Scouts is an outdoor 
+ activity providing Scouts with fun\, skills development\, family particip
+ ation\, and strongly supports sound conservation awareness. And it’s a 
+ “Thrifty” Scout activity. Become a Certified Angling Instructor (CAI)
+ \, and you can make fishing a priority within your Scouting world!\nWho:\
+ nReg
 URL:https://global.scoutingevent.com/303-27HoodAnglingInstructor
 END:VEVENT
 END:VCALENDAR

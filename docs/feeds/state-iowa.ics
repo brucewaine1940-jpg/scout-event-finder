@@ -7,82 +7,83 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:278225@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270130T143000Z
 DTEND:20270130T200000Z
 SUMMARY:Mesquakie District Klondike Derby – 2027 Mesquakie Klondike Derb
  y
 LOCATION:Rock Creek Marina & Campground\, Camanche\, Iowa
-DESCRIPTION:Illowa Council\nhttps://global.scoutingevent.com/133-MSQKlondi
- keDerby\n\n\n\nMesquakie District Klondike Derby\nSaturday\, January 30\,
-  2027 | Rock Creek Campground & Marina\, Camanche\, IA\nBundle up and get
-  ready for a winter adventure!\nJoin us for the Mesquakie District Klondi
- ke Derby\, where Scouts will brave the elements\, put their outdoor skill
- s to the test\, and work together to tackle exciting challenges!\nThis wi
- nter event is all about building patrol spirit\, teamwork\, and Scouting 
- skills while enjoying a day of friendly competition. Cold temperatures an
- d possibly snow a
+DESCRIPTION:REGISTER BY Mon Nov 23\, 2026 11:59 PM\n\nIllowa Council\nhttp
+ s://global.scoutingevent.com/133-MSQKlondikeDerby\n\n\n\nMesquakie Distri
+ ct Klondike Derby\nSaturday\, January 30\, 2027 | Rock Creek Campground &
+  Marina\, Camanche\, IA\nBundle up and get ready for a winter adventure!\
+ nJoin us for the Mesquakie District Klondike Derby\, where Scouts will br
+ ave the elements\, put their outdoor skills to the test\, and work togeth
+ er to tackle exciting challenges!\nThis winter event is all about buildin
+ g patrol spirit\, teamwork\, and Scouting skills while enjoying a day of 
+ friendly competition. Cold temperatures and possibly snow a
 URL:https://global.scoutingevent.com/133-MSQKlondikeDerby
 END:VEVENT
 BEGIN:VEVENT
 UID:277659@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270325T000000Z
 DTEND:20270325T013000Z
 SUMMARY:Scouts BSA Resident Camp Leader Orientation – 2027 Scouts BSA Re
  sident Camp Leader Orientation
 LOCATION:Illowa Council Service Center\, Davenport\, Iowa
-DESCRIPTION:Illowa Council\nhttps://global.scoutingevent.com/133-ResCampLe
- aderOrientation\n\n\n\n2027 Scouts BSA Resident Camp Leader Orientation\n
- Get ready for an exciting summer at Camp Loud Thunder! Join us for our an
- nual Scouts BSA Resident Camp Leader Orientation\, where we'll review imp
- ortant information to help your unit prepare for a successful summer camp
-  experience.\nWe'll cover key topics from the 2027 Leader Guide\, share i
- mportant camp updates\, discuss registration procedures in Black Pug\, an
- d answer your questions.\nDate:\nWednesday\, March 24\, 2027\nTime:\n7:00
-  PM\nLocation:\nIllowa Cou
+DESCRIPTION:REGISTER BY Mon Mar 22\, 2027 11:59 PM\n\nIllowa Council\nhttp
+ s://global.scoutingevent.com/133-ResCampLeaderOrientation\n\n\n\n2027 Sco
+ uts BSA Resident Camp Leader Orientation\nGet ready for an exciting summe
+ r at Camp Loud Thunder! Join us for our annual Scouts BSA Resident Camp L
+ eader Orientation\, where we'll review important information to help your
+  unit prepare for a successful summer camp experience.\nWe'll cover key t
+ opics from the 2027 Leader Guide\, share important camp updates\, discuss
+  registration procedures in Black Pug\, and answer your questions.\nDate:
+ \nWednesday\, March 24\, 2027\nTime:\n7:00 PM\nLocation:\nIllowa Cou
 URL:https://global.scoutingevent.com/133-ResCampLeaderOrientation
 END:VEVENT
 BEGIN:VEVENT
 UID:275263@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270417T220000Z
 DTEND:20270418T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE & Climbing F
  oundation Training
 LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
-DESCRIPTION:Mid-Iowa Council\nhttps://global.scoutingevent.com/177-Challen
- getraining\n\nClimbing\, Climbing Instructor\n\nBecome a COPE/Climbing Fa
- cilitator in your local BSA Councils!\nMid-Iowa - Hawkeye Area - Northeas
- t Iowa - Winnebago - Blackhawk - Mitigwa - Howard H Cherry - CS Klaus - I
- ngawanis - Canyon - Lowden\n3 Training Modules:\nCOPE & Climbing Founatio
- n Training\nFunndamentals of COPE & Climbing\nInitiative Games\nSfety Mea
- sures\nLife Safety Systems\nEmergency Procedures\nClimbing Tower & Zip Li
- ne Operations\nApril 17-18\, 2027 at Mitigwa Scout Reservation\nCOPE Ins
- tructor Training\nPrerequisite: COPE & Climbing Fou
+DESCRIPTION:REGISTER BY Tue Apr 13\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-Challengetraining\n\nClimbing\, Climbi
+ ng Instructor\n\nBecome a COPE/Climbing Facilitator in your local BSA Cou
+ ncils!\nMid-Iowa - Hawkeye Area - Northeast Iowa - Winnebago - Blackhawk 
+ - Mitigwa - Howard H Cherry - CS Klaus - Ingawanis - Canyon - Lowden\n3 T
+ raining Modules:\nCOPE & Climbing Founation Training\nFunndamentals of CO
+ PE & Climbing\nInitiative Games\nSfety Measures\nLife Safety Systems\nEme
+ rgency Procedures\nClimbing Tower & Zip Line Operations\nApril 17-18\, 20
+ 27 at Mitigwa Scout Reservation\nCOPE Instructor Training\nPrerequisite:
+  COPE & Climbing Fou
 URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:262586@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270423T220000Z
 DTEND:20270425T160000Z
 SUMMARY:Mid-Iowa Council Railroad Camporee
 LOCATION:Boone Fairgrounds\, Boone\, Iowa
-DESCRIPTION:Mid-Iowa Council\nhttps://global.scoutingevent.com/177-railroa
- d\n\n\n\nWE’VE BEEN WORKING ON THE RAILROAD…\nCAMPOREE\, THAT IS!\nMA
- KE PLANS NOW TO HAVE YOUR TROOP ATTEND THE 2027 MID-IOWA COUNCIL’S SPRI
- NG RAILROAD CAMPOREE.\nApril 23-25\, 2027\nBOONE COUNTY FAIRGROUNDS\, BOO
- NE IA\nCost:\nIn-Council Youth & Adult TBD\nOut of Council Youth & Adult 
- TBD\nRegistration is limited to the first 1000 Scouts\nRegistration opens
-  for In-Council Troops January 1st\, 2027\nOut of Council registration op
- ens January 15th\, 2027\nRegistration Closes April 21st\, 2027 @11:59pm\n
- When & Where\nSave the 
+DESCRIPTION:REGISTER BY Wed Apr 21\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-railroad\n\n\n\nWE’VE BEEN WORKING O
+ N THE RAILROAD…\nCAMPOREE\, THAT IS!\nMAKE PLANS NOW TO HAVE YOUR TROOP
+  ATTEND THE 2027 MID-IOWA COUNCIL’S SPRING RAILROAD CAMPOREE.\nApril 23
+ -25\, 2027\nBOONE COUNTY FAIRGROUNDS\, BOONE IA\nCost:\nIn-Council Youth 
+ & Adult TBD\nOut of Council Youth & Adult TBD\nRegistration is limited to
+  the first 1000 Scouts\nRegistration opens for In-Council Troops January 
+ 1st\, 2027\nOut of Council registration opens January 15th\, 2027\nRegist
+ ration Closes April 21st\, 2027 @11:59pm\nWhen & Where\nSave the 
 URL:https://global.scoutingevent.com/177-railroad
 END:VEVENT
 BEGIN:VEVENT
 UID:275265@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270430T220000Z
 DTEND:20270502T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE Instructor T
@@ -101,43 +102,44 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:278988@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270430T223000Z
 DTEND:20270501T170000Z
 SUMMARY:BALOO Training (Basic Adult Leader Outdoor Orientation)
 LOCATION:Camp Burton\, Durango\, Iowa
-DESCRIPTION:Northeast Iowa Council\nhttps://global.scoutingevent.com/178-B
- ALOO27\n\nBALOO\n\nBALOO Training\nBALOO stands for Basic Adult Leader Ou
- tdoor Orientation. This course is designed to introduce Cub Scout leaders
-  to the exciting opportunities for Pack overnight camping. BALOO is also 
- a\nrequired\ncertification training for all Packs planning an overnight c
- ampout.\nThe BALOO course will cover everything you need to know in order
-  to plan and run a safe and fun pack overnighter. BALOO training is about
-  more than just camping-the course includes ideas for outdoor activities\
- , games\, and 
+DESCRIPTION:REGISTER BY Fri Apr 23\, 2027 12:00 PM\n\nNortheast Iowa Counc
+ il\nhttps://global.scoutingevent.com/178-BALOO27\n\nBALOO\n\nBALOO Traini
+ ng\nBALOO stands for Basic Adult Leader Outdoor Orientation. This course 
+ is designed to introduce Cub Scout leaders to the exciting opportunities 
+ for Pack overnight camping. BALOO is also a\nrequired\ncertification trai
+ ning for all Packs planning an overnight campout.\nThe BALOO course will 
+ cover everything you need to know in order to plan and run a safe and fun
+  pack overnighter. BALOO training is about more than just camping-the cou
+ rse includes ideas for outdoor activities\, games\, and 
 URL:https://global.scoutingevent.com/178-BALOO27
 END:VEVENT
 BEGIN:VEVENT
 UID:278973@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270515T140000Z
 DTEND:20270516T140000Z
 SUMMARY:Range Safety Officer Training
 LOCATION:Camp C.S. Klaus\, Greeley\, Iowa
-DESCRIPTION:Northeast Iowa Council\nhttps://global.scoutingevent.com/178-R
- ANGE27\n\nRange Officer / Shooting Instructor\n\nNRA Range Safety Officer
-  Training\n-Hosted by the Northeast Council–\nhe NRA Range Safety Offic
- er program was developed in response to the demand for a nationally-recog
- nized range safety officer certification. NRA Range Safety Officers are p
- eople who possess the knowledge\, skills\, and attitude essential to orga
- nizing\, conducting\, and supervising safe shooting activities and range 
- operations.\nThis course does not encompass the functions and responsibil
- ities of a Range Officer who conducts NRA compe
+DESCRIPTION:REGISTER BY Fri Apr 30\, 2027 11:59 PM\n\nNortheast Iowa Counc
+ il\nhttps://global.scoutingevent.com/178-RANGE27\n\nRange Officer / Shoot
+ ing Instructor\n\nNRA Range Safety Officer Training\n-Hosted by the North
+ east Council–\nhe NRA Range Safety Officer program was developed in res
+ ponse to the demand for a nationally-recognized range safety officer cert
+ ification. NRA Range Safety Officers are people who possess the knowledge
+ \, skills\, and attitude essential to organizing\, conducting\, and super
+ vising safe shooting activities and range operations.\nThis course does n
+ ot encompass the functions and responsibilities of a Range Officer who co
+ nducts NRA compe
 URL:https://global.scoutingevent.com/178-RANGE27
 END:VEVENT
 BEGIN:VEVENT
 UID:272169@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270611T210000Z
 DTEND:20270612T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Overnight (Option 1)
@@ -155,7 +157,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268073@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270612T140000Z
 DTEND:20270612T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Day Camp (Option 1)
@@ -173,7 +175,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268069@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 1
@@ -191,7 +193,7 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268070@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 2
@@ -209,7 +211,7 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268076@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270630T150000Z
 DTEND:20270703T140000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Webelos & Arrow of Light Camp
@@ -227,7 +229,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268074@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270707T140000Z
 DTEND:20270709T140000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Adventure - 3 Day/2 Nigh
@@ -246,7 +248,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268075@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270709T210000Z
 DTEND:20270710T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Overnight (Option 2)
@@ -264,7 +266,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272168@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270710T140000Z
 DTEND:20270710T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Day Camp (Option 2)
@@ -282,7 +284,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268071@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 3
@@ -300,57 +302,58 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275266@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271001T220000Z
 DTEND:20271002T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – Natural Rock Clim
  bing Instructor Training
 LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
-DESCRIPTION:Mid-Iowa Council\nhttps://global.scoutingevent.com/177-Challen
- getraining\n\nClimbing\, Climbing Instructor\n\nBecome a COPE/Climbing Fa
- cilitator in your local BSA Councils!\nMid-Iowa - Hawkeye Area - Northeas
- t Iowa - Winnebago - Blackhawk - Mitigwa - Howard H Cherry - CS Klaus - I
- ngawanis - Canyon - Lowden\n3 Training Modules:\nCOPE & Climbing Founatio
- n Training\nFunndamentals of COPE & Climbing\nInitiative Games\nSfety Mea
- sures\nLife Safety Systems\nEmergency Procedures\nClimbing Tower & Zip Li
- ne Operations\nApril 17-18\, 2027 at Mitigwa Scout Reservation\nCOPE Ins
- tructor Training\nPrerequisite: COPE & Climbing Fou
+DESCRIPTION:REGISTER BY Tue Sep 28\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-Challengetraining\n\nClimbing\, Climbi
+ ng Instructor\n\nBecome a COPE/Climbing Facilitator in your local BSA Cou
+ ncils!\nMid-Iowa - Hawkeye Area - Northeast Iowa - Winnebago - Blackhawk 
+ - Mitigwa - Howard H Cherry - CS Klaus - Ingawanis - Canyon - Lowden\n3 T
+ raining Modules:\nCOPE & Climbing Founation Training\nFunndamentals of CO
+ PE & Climbing\nInitiative Games\nSfety Measures\nLife Safety Systems\nEme
+ rgency Procedures\nClimbing Tower & Zip Line Operations\nApril 17-18\, 20
+ 27 at Mitigwa Scout Reservation\nCOPE Instructor Training\nPrerequisite:
+  COPE & Climbing Fou
 URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:279085@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271016T170000Z
 DTEND:20271016T210000Z
 SUMMARY:Cub-A-Ree – Cub-A-Ree 2027
 LOCATION:Swiss Valley Park\, Dubuque\, Iowa
-DESCRIPTION:Northeast Iowa Council\nhttps://global.scoutingevent.com/178-C
- AR27\n\n\n\nCalling all Cub Scouts to the Cub-A-Ree!\nDate\n: October 16\
- , 2027\nTime\n:Check-in begins at 11:30am\, activities 12:00pm - 4:00pm\n
- Location\n: Swiss Valley Park\, 10369 Swiss Valley Rd\, Peosta\nRegistrat
- ion\n: $25 per youth through Sept 30\nLate Registration:\n$40 per youth s
- tarting Oct 1\, no walk-ins\nActivities\nArchery\nBB Guns\nSlingshots\nPl
- ease note - All youth must have a caring adult in attendance. There is no
-  charge for adults.\nALL ELEMENTARY YOUTH ARE WELCOME! You do not need t
- o be a Cub Scout to par
+DESCRIPTION:REGISTER BY Mon Oct 11\, 2027 9:00 AM\n\nNortheast Iowa Counci
+ l\nhttps://global.scoutingevent.com/178-CAR27\n\n\n\nCalling all Cub Scou
+ ts to the Cub-A-Ree!\nDate\n: October 16\, 2027\nTime\n:Check-in begins a
+ t 11:30am\, activities 12:00pm - 4:00pm\nLocation\n: Swiss Valley Park\, 
+ 10369 Swiss Valley Rd\, Peosta\nRegistration\n: $25 per youth through Sep
+ t 30\nLate Registration:\n$40 per youth starting Oct 1\, no walk-ins\nAct
+ ivities\nArchery\nBB Guns\nSlingshots\nPlease note - All youth must have 
+ a caring adult in attendance. There is no charge for adults.\nALL ELEMENT
+ ARY YOUTH ARE WELCOME! You do not need to be a Cub Scout to par
 URL:https://global.scoutingevent.com/178-CAR27
 END:VEVENT
 BEGIN:VEVENT
 UID:279949@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271120T150000Z
 DTEND:20271120T220000Z
 SUMMARY:Merit Badge University
 LOCATION:Beckman Catholic High School\, Dyersville\, Iowa
-DESCRIPTION:Northeast Iowa Council\nhttps://global.scoutingevent.com/178-1
- 24012\n\n\n\nEagle Required Merit Badge University with Catholic Emblems
- \nWhen\n: Saturday\, November 20\, 2027\nTimeframe\n: 9am-4pm\; *Lunch br
- eak from 12pm-1pm\nWhere\n: Beckman Catholic High School\, Dyersville\nCo
- st\n: Early Bird rate $5 per class through November 6\, 2027\n+$5 per reg
- istration will be added starting November 7\, 2027\n*Several options are 
- available close to Beckman Catholic High School or bring a sack lunch. Fo
- od will not be avaialable for purchase.\nCub Scout Catholic Emblems\nMorn
- ing Classes\nScouts BS
+DESCRIPTION:REGISTER BY Wed Nov 17\, 2027 9:00 AM\n\nNortheast Iowa Counci
+ l\nhttps://global.scoutingevent.com/178-124012\n\n\n\nEagle Required Mer
+ it Badge University with Catholic Emblems\nWhen\n: Saturday\, November 20
+ \, 2027\nTimeframe\n: 9am-4pm\; *Lunch break from 12pm-1pm\nWhere\n: Beck
+ man Catholic High School\, Dyersville\nCost\n: Early Bird rate $5 per cla
+ ss through November 6\, 2027\n+$5 per registration will be added starting
+  November 7\, 2027\n*Several options are available close to Beckman Catho
+ lic High School or bring a sack lunch. Food will not be avaialable for pu
+ rchase.\nCub Scout Catholic Emblems\nMorning Classes\nScouts BS
 URL:https://global.scoutingevent.com/178-124012
 END:VEVENT
 END:VCALENDAR

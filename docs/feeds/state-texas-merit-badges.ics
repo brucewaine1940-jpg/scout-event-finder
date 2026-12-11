@@ -7,82 +7,84 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:269910@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261211T180000Z
 DTEND:20261213T180000Z
 SUMMARY:Training Climbing Level 2 - Real Rock Surfaces (Strake) – Weeken
  d Training
 LOCATION:Enchanted Rock State Natural Area\, Fredericksburg\, Texas
-DESCRIPTION:Sam Houston Area Council\nhttps://global.scoutingevent.com/576
- -ClimbingLevel2realrock\n\nClimbing\, Climbing Instructor\n\nNo Registrat
- ion Needed\nClimbing Level 2 Training\nReal Rock Surface\nClimbing Level 
- 2 real rock training is held at the\nEnchanted Rock State Natural Area\n.
-  Climbing Level 2 tests current climbing knowledge and skills\, covers th
- e skills and information needed to supervise climbing activities at permi
- ssible locations\, expands Level 1 knowledge using troop or personal equi
- pment and gear brought by the participant. The training builds upon exist
- ing knowledge and focuses on event and site management\, a
+DESCRIPTION:REGISTER BY Tue Dec 8\, 2026 12:00 PM\n\nSam Houston Area Coun
+ cil\nhttps://global.scoutingevent.com/576-ClimbingLevel2realrock\n\nClimb
+ ing\, Climbing Instructor\n\nNo Registration Needed\nClimbing Level 2 Tra
+ ining\nReal Rock Surface\nClimbing Level 2 real rock training is held at 
+ the\nEnchanted Rock State Natural Area\n. Climbing Level 2 tests current 
+ climbing knowledge and skills\, covers the skills and information needed 
+ to supervise climbing activities at permissible locations\, expands Level
+  1 knowledge using troop or personal equipment and gear brought by the pa
+ rticipant. The training builds upon existing knowledge and focuses on eve
+ nt and site management\, a
 URL:https://global.scoutingevent.com/576-ClimbingLevel2realrock
 END:VEVENT
 BEGIN:VEVENT
 UID:277533@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:2026 Wildland Fire Management Merit Badge
 LOCATION:Camp Don Harrington\, Canyon\, Texas
-DESCRIPTION:Prairie Sky Council\nhttps://global.scoutingevent.com/562-2026
- WildlandFireManagement\n\nForestry\n\nBRAND NEW! The Wildland Fire Manage
- ment Merit Badge Is Here!\nScouts\, get ready for an exciting new adventu
- re!\nWe’re thrilled to announce the BRAND-NEW Wildland Fire Management 
- Merit Badge! This is your opportunity to step into the world of wildland 
- firefighting and discover the science\, skills\, teamwork\, and dedicatio
- n it takes to protect our forests\, grasslands\, communities\, and natura
- l resources.\nWHAT WILL YOU DISCOVER?\nThe science behind wildland fires 
- and how they spread.\nHow firefighters pr
+DESCRIPTION:REGISTER BY Fri Dec 4\, 2026 11:59 PM\n\nPrairie Sky Council\n
+ https://global.scoutingevent.com/562-2026WildlandFireManagement\n\nForest
+ ry\n\nBRAND NEW! The Wildland Fire Management Merit Badge Is Here!\nScout
+ s\, get ready for an exciting new adventure!\nWe’re thrilled to announc
+ e the BRAND-NEW Wildland Fire Management Merit Badge! This is your opport
+ unity to step into the world of wildland firefighting and discover the sc
+ ience\, skills\, teamwork\, and dedication it takes to protect our forest
+ s\, grasslands\, communities\, and natural resources.\nWHAT WILL YOU DISC
+ OVER?\nThe science behind wildland fires and how they spread.\nHow firefi
+ ghters pr
 URL:https://global.scoutingevent.com/562-2026WildlandFireManagement
 END:VEVENT
 BEGIN:VEVENT
 UID:258007@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261220T150000Z
 DTEND:20261223T180000Z
 SUMMARY:Winter Camp 2026 – Session 1
 LOCATION:Lost Pines Scout Reservation\, Bastrop\, Texas
-DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-LPS
- RWinter2026\n\nCamping\, Citizenship in the Community\, First Aid\, Wood 
- Carving\n\nWinter Camp is a great time to be at Lost Pines Scout Reservat
- ion!  Our staff is focused on providing the best possible program for yo
- ur Scouts BSA Troop.\nAs usual\, two sessions will be offered\, with a he
- avy emphasis on Eagle-required merit badges\, including:\nCamping\nCitize
- nship in the Community\nCitizenship in the Nation\nCitizenship in the Wor
- ld\nCommunication\nCooking\nCycling\nEmergency Preparedness\nEnvironmenta
- l Science\nFirst Aid\nPersonal Fitness\nPersonal Management\nSustainabili
- ty\nEagle Quest is 
+DESCRIPTION:REGISTER BY Sat Dec 12\, 2026 11:59 PM\n\nCapitol Area Council
+ \nhttps://global.scoutingevent.com/564-LPSRWinter2026\n\nCamping\, Citize
+ nship in the Community\, First Aid\, Wood Carving\n\nWinter Camp is a gre
+ at time to be at Lost Pines Scout Reservation!  Our staff is focused on 
+ providing the best possible program for your Scouts BSA Troop.\nAs usual\
+ , two sessions will be offered\, with a heavy emphasis on Eagle-required 
+ merit badges\, including:\nCamping\nCitizenship in the Community\nCitizen
+ ship in the Nation\nCitizenship in the World\nCommunication\nCooking\nCyc
+ ling\nEmergency Preparedness\nEnvironmental Science\nFirst Aid\nPersonal 
+ Fitness\nPersonal Management\nSustainability\nEagle Quest is 
 URL:https://global.scoutingevent.com/564-LPSRWinter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:258008@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261227T150000Z
 DTEND:20261230T180000Z
 SUMMARY:Winter Camp 2026 – Session 2
 LOCATION:Lost Pines Scout Reservation\, Bastrop\, Texas
-DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-LPS
- RWinter2026\n\nCamping\, Citizenship in the Community\, First Aid\, Wood 
- Carving\n\nWinter Camp is a great time to be at Lost Pines Scout Reservat
- ion!  Our staff is focused on providing the best possible program for yo
- ur Scouts BSA Troop.\nAs usual\, two sessions will be offered\, with a he
- avy emphasis on Eagle-required merit badges\, including:\nCamping\nCitize
- nship in the Community\nCitizenship in the Nation\nCitizenship in the Wor
- ld\nCommunication\nCooking\nCycling\nEmergency Preparedness\nEnvironmenta
- l Science\nFirst Aid\nPersonal Fitness\nPersonal Management\nSustainabili
- ty\nEagle Quest is 
+DESCRIPTION:REGISTER BY Sat Dec 12\, 2026 11:59 PM\n\nCapitol Area Council
+ \nhttps://global.scoutingevent.com/564-LPSRWinter2026\n\nCamping\, Citize
+ nship in the Community\, First Aid\, Wood Carving\n\nWinter Camp is a gre
+ at time to be at Lost Pines Scout Reservation!  Our staff is focused on 
+ providing the best possible program for your Scouts BSA Troop.\nAs usual\
+ , two sessions will be offered\, with a heavy emphasis on Eagle-required 
+ merit badges\, including:\nCamping\nCitizenship in the Community\nCitizen
+ ship in the Nation\nCitizenship in the World\nCommunication\nCooking\nCyc
+ ling\nEmergency Preparedness\nEnvironmental Science\nFirst Aid\nPersonal 
+ Fitness\nPersonal Management\nSustainability\nEagle Quest is 
 URL:https://global.scoutingevent.com/564-LPSRWinter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:271910@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270109T143000Z
 DTEND:20270109T220000Z
 SUMMARY:2027 Horse Program – Jan 9 Veterinary Medicine/Animal Science
@@ -101,7 +103,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271900@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270123T143000Z
 DTEND:20270123T220000Z
 SUMMARY:2027 Horse Program – Jan 23 Horsemanship Merit Badge
@@ -120,7 +122,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271905@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270130T143000Z
 DTEND:20270130T220000Z
 SUMMARY:2027 Horse Program – Jan 30 Horsemanship Merit Badge
@@ -139,25 +141,26 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:272667@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T140000Z
 DTEND:20270206T190000Z
 SUMMARY:Merit Badge College-Frontier Trails – Session 1
 LOCATION:Harpool Middle School\, Lantana\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-FTMBC27
- \n\nCooking\, Merit Badge Counselor\n\nMerit Badge College 2027\n– Fron
- tier Trails District\nHarpool Middle School\nEvent Dates & Times\nWeekend
-  1: February 6\, 2027\nWeekend 2: February 20\, 2027\n8am to 1pm both dat
- es\nCheck-in begins at 8:00am\nAbout the Event\nMerit Badge College is op
- en to all Scouts BSA youth from Longhorn Council and beyond. Scouts will 
- work with trained adult merit badge counselors in a classroom-style setti
- ng to complete requirements through hands-on activities\, guided instruct
- ion\, and group discussion.\nThe same merit 
+DESCRIPTION:REGISTER BY Fri Jan 29\, 2027 11:59 PM\n\nLonghorn Council\nht
+ tps://global.scoutingevent.com/662-FTMBC27\n\nCooking\, Merit Badge Couns
+ elor\n\nMerit Badge College 2027\n– Frontier Trails District\nHarpool M
+ iddle School\nEvent Dates & Times\nWeekend 1: February 6\, 2027\nWeekend 
+ 2: February 20\, 2027\n8am to 1pm both dates\nCheck-in begins at 8:00am\n
+ About the Event\nMerit Badge College is open to all Scouts BSA youth from
+  Longhorn Council and beyond. Scouts will work with trained adult merit b
+ adge counselors in a classroom-style setting to complete requirements thr
+ ough hands-on activities\, guided instruction\, and group discussion.\nTh
+ e same merit 
 URL:https://global.scoutingevent.com/662-FTMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:271932@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270206T143000Z
 DTEND:20270206T220000Z
 SUMMARY:2027 Horse Program – Feb 6 Veterianry Medicine/Animal Science
@@ -176,7 +179,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:275048@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270220T133000Z
 DTEND:20270220T223000Z
 SUMMARY:STEM Merit Badge College
@@ -195,25 +198,26 @@ URL:https://global.scoutingevent.com/662-STEM
 END:VEVENT
 BEGIN:VEVENT
 UID:272668@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270220T140000Z
 DTEND:20270220T190000Z
 SUMMARY:Merit Badge College-Frontier Trails – Session 2
 LOCATION:Harpool Middle School\, Lantana\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-FTMBC27
- \n\nCooking\, Merit Badge Counselor\n\nMerit Badge College 2027\n– Fron
- tier Trails District\nHarpool Middle School\nEvent Dates & Times\nWeekend
-  1: February 6\, 2027\nWeekend 2: February 20\, 2027\n8am to 1pm both dat
- es\nCheck-in begins at 8:00am\nAbout the Event\nMerit Badge College is op
- en to all Scouts BSA youth from Longhorn Council and beyond. Scouts will 
- work with trained adult merit badge counselors in a classroom-style setti
- ng to complete requirements through hands-on activities\, guided instruct
- ion\, and group discussion.\nThe same merit 
+DESCRIPTION:REGISTER BY Fri Jan 29\, 2027 11:59 PM\n\nLonghorn Council\nht
+ tps://global.scoutingevent.com/662-FTMBC27\n\nCooking\, Merit Badge Couns
+ elor\n\nMerit Badge College 2027\n– Frontier Trails District\nHarpool M
+ iddle School\nEvent Dates & Times\nWeekend 1: February 6\, 2027\nWeekend 
+ 2: February 20\, 2027\n8am to 1pm both dates\nCheck-in begins at 8:00am\n
+ About the Event\nMerit Badge College is open to all Scouts BSA youth from
+  Longhorn Council and beyond. Scouts will work with trained adult merit b
+ adge counselors in a classroom-style setting to complete requirements thr
+ ough hands-on activities\, guided instruction\, and group discussion.\nTh
+ e same merit 
 URL:https://global.scoutingevent.com/662-FTMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:271916@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270220T143000Z
 DTEND:20270220T220000Z
 SUMMARY:2027 Horse Program – Feb 20 Horsemanship Merit Badge
@@ -232,7 +236,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271917@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270227T143000Z
 DTEND:20270227T220000Z
 SUMMARY:2027 Horse Program – Feb 27 Horsemanship Merit Badge
@@ -251,26 +255,26 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:270123@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270306T140000Z
 DTEND:20270306T230000Z
 SUMMARY:2027 Texas Fin-Fur-Con (TFFC)
 LOCATION:Clements Scout Ranch/Trevor Rees-Jones Scout Camp/Camp Meisenbach
  \, Athens\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027T
- FFC\n\nCamping\n\n202 Texas Fin-Fur-Con (TFFC)\nTrevor Rees-Jones Scout C
- amp\nSaturday\, March 6\, 2027\nScouts BSA\, Venturing\, Sea Scout Youth\
- nRegistration closes 2/28/27 at 11:00 p.m.\nNo Late Additions - No Walk-i
- ns -\nTexas Fin-Fur-Con (TFFC) is a one-day Wildlife and Conservation Mer
- it Badge University\nEvent Details:\nCheck-in opens Saturday\, March 6 
- at 8:00 a.m.\nClasses begin 9:00 a.m. and end approximately at 5:00 p.m. 
- *IF YOU ARE NOT STAYING AT CAMP\, YOU MUST RETURN BY 4:00 P.M. FOR PICK-U
- P\nRegistration Deadline:
+DESCRIPTION:REGISTER BY Sun Feb 28\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027TFFC\n\nCamping\n\n202 Texas Fin
+ -Fur-Con (TFFC)\nTrevor Rees-Jones Scout Camp\nSaturday\, March 6\, 2027\
+ nScouts BSA\, Venturing\, Sea Scout Youth\nRegistration closes 2/28/27 at
+  11:00 p.m.\nNo Late Additions - No Walk-ins -\nTexas Fin-Fur-Con (TFFC) 
+ is a one-day Wildlife and Conservation Merit Badge University\nEvent Deta
+ ils:\nCheck-in opens Saturday\, March 6 at 8:00 a.m.\nClasses begin 9:0
+ 0 a.m. and end approximately at 5:00 p.m. *IF YOU ARE NOT STAYING AT CAMP
+ \, YOU MUST RETURN BY 4:00 P.M. FOR PICK-UP\nRegistration Deadline:
 URL:https://global.scoutingevent.com/571-2027TFFC
 END:VEVENT
 BEGIN:VEVENT
 UID:271934@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270306T143000Z
 DTEND:20270306T220000Z
 SUMMARY:2027 Horse Program – Mar 6 Veterinary Medicine/Animal Science
@@ -289,7 +293,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271936@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270313T143000Z
 DTEND:20270313T220000Z
 SUMMARY:2027 Horse Program – Mar 13 Horsemanship Merit Badge
@@ -308,7 +312,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271937@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270320T133000Z
 DTEND:20270320T210000Z
 SUMMARY:2027 Horse Program – Mar 20 Horsemanship Merit Badge
@@ -327,64 +331,64 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:261045@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270327T130000Z
 DTEND:20270327T230000Z
 SUMMARY:USA Archery LEVEL 1 – USA Archery LEVEL 1 Practical - Spring
 LOCATION:Worth Ranch\, Palo Pinto\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-113928\
- n\nArchery\, Camping\, Merit Badge Counselor\, Range Officer / Shooting I
- nstructor\n\nLHC USA Archery Level I Instructor Course\nMarch 27th\, 2027
-  &    Nov. 6th\, 2027\nWorth Ranch\, LHC\nThose wishing to run Troop an
- d Venture Unit archery activities and to become an approved Archery Merit
-  Badge Counselor\, will need to complete the USA Archery Level 1 Instruct
- or Certification or above.\nThe class will start at 8:00 am at the Archer
- y Range. The Practical class is a busy\, hands-on 4.5 hours. We will brea
- k for a short lunch and continue BSA Shooting Sports policy\, LHC Archery
-  Policy\, and h
+DESCRIPTION:REGISTER BY Sat Mar 13\, 2027 11:59 PM\n\nLonghorn Council\nht
+ tps://global.scoutingevent.com/662-113928\n\nArchery\, Camping\, Merit Ba
+ dge Counselor\, Range Officer / Shooting Instructor\n\nLHC USA Archery Le
+ vel I Instructor Course\nMarch 27th\, 2027 &    Nov. 6th\, 2027\nWorth 
+ Ranch\, LHC\nThose wishing to run Troop and Venture Unit archery activiti
+ es and to become an approved Archery Merit Badge Counselor\, will need to
+  complete the USA Archery Level 1 Instructor Certification or above.\nThe
+  class will start at 8:00 am at the Archery Range. The Practical class is
+  a busy\, hands-on 4.5 hours. We will break for a short lunch and continu
+ e BSA Shooting Sports policy\, LHC Archery Policy\, and h
 URL:https://global.scoutingevent.com/662-113928
 END:VEVENT
 BEGIN:VEVENT
 UID:272207@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270403T000000Z
 DTEND:20270404T220000Z
 SUMMARY:2027 Climbing Tower Training Level 1 & 2 – Spring Session
 LOCATION:Clements Scout Ranch/Trevor Rees-Jones Scout Camp/Camp Meisenbach
  \, Athens\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027C
- limbing\n\nClimbing\n\nScouting America Climbing Level I & II\nTrevor Ree
- s-Jones Scout Camp\nApril 2-4 / October 1-3\nParticipant type: Older Scou
- ts and adult leaders\nRegistration closes the Sunday prior to each sessio
- n\n- No Walk-ins -\nScouting America Climbing Level I & II Training is a 
- weekend event at the Trevor Rees-Jones Scout Camp Climbing Tower complex 
- that is offered twice a year.  Attendance Friday evening through Sunday 
- develops competency needed to qualify for Scouting America Level I and Le
- vel II Climbing Cer
+DESCRIPTION:REGISTER BY Sun Mar 28\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027Climbing\n\nClimbing\n\nScouting
+  America Climbing Level I & II\nTrevor Rees-Jones Scout Camp\nApril 2-4 /
+  October 1-3\nParticipant type: Older Scouts and adult leaders\nRegistrat
+ ion closes the Sunday prior to each session\n- No Walk-ins -\nScouting Am
+ erica Climbing Level I & II Training is a weekend event at the Trevor Ree
+ s-Jones Scout Camp Climbing Tower complex that is offered twice a year. 
+  Attendance Friday evening through Sunday develops competency needed to q
+ ualify for Scouting America Level I and Level II Climbing Cer
 URL:https://global.scoutingevent.com/571-2027Climbing
 END:VEVENT
 BEGIN:VEVENT
 UID:270754@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270403T143000Z
 DTEND:20270403T213000Z
 SUMMARY:2027 Northeast Texas Merit Badge College
 LOCATION:Northeast Texas Community College\, Mount Pleasant\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027N
- ETXMeritBadge\n\nAutomotive Maintenance\, Farm Mechanics\n\n2027 Northeas
- t Merit Badge College\nNortheast Texas Community College\nSaturday\, Apri
- l 3\, 2027\n9:00 a.m. - 4:30 p.m.\nParticipant Types: Scouts BSA and Vent
- uring Youth\nRegistration\ncloses March 27\nat 11:00 p.m.\n- NO WALK-INS 
- -\nDate: Saturday\, April 3\, 2027\nCheck-in: 8:30 a.m.\nSession begins 
- 9:00 a.m.\nSession Ends: 4:30 p.m.\nLocation: Northeast Texas Community 
- College\, 2886 FM 1735\, Mount Pleasant\, TX 75455\nCost: Scouts:\n$TBD\
- n\; Adults and Staff:\n$TBD\nLunch and a patch are included in the cost.\
- nRegis
+DESCRIPTION:REGISTER BY Sat Mar 27\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027NETXMeritBadge\n\nAutomotive Mai
+ ntenance\, Farm Mechanics\n\n2027 Northeast Merit Badge College\nNortheas
+ t Texas Community College\nSaturday\, April 3\, 2027\n9:00 a.m. - 4:30 p.
+ m.\nParticipant Types: Scouts BSA and Venturing Youth\nRegistration\nclos
+ es March 27\nat 11:00 p.m.\n- NO WALK-INS -\nDate: Saturday\, April 3\, 2
+ 027\nCheck-in: 8:30 a.m.\nSession begins 9:00 a.m.\nSession Ends: 4:30 
+ p.m.\nLocation: Northeast Texas Community College\, 2886 FM 1735\, Mount
+  Pleasant\, TX 75455\nCost: Scouts:\n$TBD\n\; Adults and Staff:\n$TBD\nLu
+ nch and a patch are included in the cost.\nRegis
 URL:https://global.scoutingevent.com/571-2027NETXMeritBadge
 END:VEVENT
 BEGIN:VEVENT
 UID:271938@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270410T133000Z
 DTEND:20270410T210000Z
 SUMMARY:2027 Horse Program – Apr 10 Veterinary Medicine/Animal Science
@@ -403,7 +407,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271907@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270417T133000Z
 DTEND:20270417T210000Z
 SUMMARY:2027 Horse Program – Apr 17 Beyond the Badge
@@ -423,27 +427,27 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:272327@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270417T150000Z
 DTEND:20270417T190000Z
 SUMMARY:2027 USAA Archery Level I Practical – Spring Archery I
 LOCATION:Camp Wisdom/Billy Sowell Scout Camp/Shirley Sowell Cub World\, Da
  llas\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027A
- rcheryPractical\n\nArchery\, Merit Badge Counselor\, Range Officer / Shoo
- ting Instructor\n\nUSAA Archery Level I Practical\nCamp Wisdom\nSpring re
- gistration closes: April 17\nFall registration closes: September 18\n- NO
-  WALK-INS -\nAttending and passing this course will qualify you to teach 
- the Scouting America Archery Range Master class as well as how to teach b
- asic archery skills to the youth in your unit. It will also qualify you t
- o open and run an Archery Range at a Scouting event\, such as Cub Day C
- amp.\nYOU MUST HAVE ALREADY TAKEN THE ONLINE LEVEL I CLASS FROM USA ARCHE
- RY TO TAKE THIS C
+DESCRIPTION:REGISTER BY Sat Apr 17\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027ArcheryPractical\n\nArchery\, Me
+ rit Badge Counselor\, Range Officer / Shooting Instructor\n\nUSAA Archery
+  Level I Practical\nCamp Wisdom\nSpring registration closes: April 17\nFa
+ ll registration closes: September 18\n- NO WALK-INS -\nAttending and pass
+ ing this course will qualify you to teach the Scouting America Archery Ra
+ nge Master class as well as how to teach basic archery skills to the yout
+ h in your unit. It will also qualify you to open and run an Archery Ran
+ ge at a Scouting event\, such as Cub Day Camp.\nYOU MUST HAVE ALREADY TAK
+ EN THE ONLINE LEVEL I CLASS FROM USA ARCHERY TO TAKE THIS C
 URL:https://global.scoutingevent.com/571-2027ArcheryPractical
 END:VEVENT
 BEGIN:VEVENT
 UID:271912@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270501T140000Z
 DTEND:20270501T150000Z
 SUMMARY:2027 Horse Program – May 1 Trail Ride Session 1
@@ -462,80 +466,81 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:279113@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270621T140000Z
 DTEND:20270625T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 1
 LOCATION:Anderson High School\, Austin\, Texas
-DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-123
- 647\n\nWelding\n\nOur premiere STEAM (the “A” stands for Art) camp pr
- ovides engaging\, exciting\, and hands-on activities during the summer in
-  Austin Independent School District’s state-of-the-art Applied Technolo
- gy Center at Anderson High School.\nCamp attendees will use tools like:\n
- DSLR cameras\n3D printers\nrobotics kits\nhydrology display boards\nLabvi
- ew\, Tinkercad\, Photoshop\, Imovie and many more!\nWant to learn more ab
- out our classes - please see\nhttps://techlab.camp/lessons-and-requiremen
- ts-1\nCAMP SESSIONS\nWeek 1 
+DESCRIPTION:REGISTER BY Tue Jun 15\, 2027 11:59 PM\n\nCapitol Area Council
+ \nhttps://global.scoutingevent.com/564-123647\n\nWelding\n\nOur premiere 
+ STEAM (the “A” stands for Art) camp provides engaging\, exciting\, an
+ d hands-on activities during the summer in Austin Independent School Dist
+ rict’s state-of-the-art Applied Technology Center at Anderson High Scho
+ ol.\nCamp attendees will use tools like:\nDSLR cameras\n3D printers\nrobo
+ tics kits\nhydrology display boards\nLabview\, Tinkercad\, Photoshop\, Im
+ ovie and many more!\nWant to learn more about our classes - please see\nh
+ ttps://techlab.camp/lessons-and-requirements-1\nCAMP SESSIONS\nWeek 1 
 URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:279116@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270628T140000Z
 DTEND:20270703T045900Z
 SUMMARY:TechLab – Rainforest 2027: Week 2
 LOCATION:Anderson High School\, Austin\, Texas
-DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-123
- 647\n\nWelding\n\nOur premiere STEAM (the “A” stands for Art) camp pr
- ovides engaging\, exciting\, and hands-on activities during the summer in
-  Austin Independent School District’s state-of-the-art Applied Technolo
- gy Center at Anderson High School.\nCamp attendees will use tools like:\n
- DSLR cameras\n3D printers\nrobotics kits\nhydrology display boards\nLabvi
- ew\, Tinkercad\, Photoshop\, Imovie and many more!\nWant to learn more ab
- out our classes - please see\nhttps://techlab.camp/lessons-and-requiremen
- ts-1\nCAMP SESSIONS\nWeek 1 
+DESCRIPTION:REGISTER BY Tue Jun 22\, 2027 4:30 PM\n\nCapitol Area Council\
+ nhttps://global.scoutingevent.com/564-123647\n\nWelding\n\nOur premiere S
+ TEAM (the “A” stands for Art) camp provides engaging\, exciting\, and
+  hands-on activities during the summer in Austin Independent School Distr
+ ict’s state-of-the-art Applied Technology Center at Anderson High Schoo
+ l.\nCamp attendees will use tools like:\nDSLR cameras\n3D printers\nrobot
+ ics kits\nhydrology display boards\nLabview\, Tinkercad\, Photoshop\, Imo
+ vie and many more!\nWant to learn more about our classes - please see\nht
+ tps://techlab.camp/lessons-and-requirements-1\nCAMP SESSIONS\nWeek 1 
 URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:263409@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T144500Z
 DTEND:20270717T164500Z
 SUMMARY:Aquatic School 2027 – Aquatic School
 LOCATION:Lost Pines Scout Reservation\, Bastrop\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-AS2027\
- n\nCanoeing\, Kayaking\, Lifesaving\, Public Speaking\, Rowing\, Safety\,
-  Swimming\, Aquatics (Lifeguard / Water Rescue)\n\nAquatic School: An Unp
- aralleled Leadership and Aquatic Training Program\nSince its inception in
-  1954\, Aquatic School has been the Longhorn Council's premier week-long 
- program dedicated to cultivating leadership and advanced aquatic skills a
- mong Scouts.\nProgram Overview:\nWho:\nScouts aged 13-17 seeking to enhan
- ce their leadership capabilities and aquatic proficiency.\nTradition:\nFo
- r over seventy years\, Aquatic School has consistently served as the foun
- dational training ground for the Longhorn Counci
+DESCRIPTION:REGISTER BY Sun Jul 4\, 2027 11:59 PM\n\nLonghorn Council\nhtt
+ ps://global.scoutingevent.com/662-AS2027\n\nCanoeing\, Kayaking\, Lifesav
+ ing\, Public Speaking\, Rowing\, Safety\, Swimming\, Aquatics (Lifeguard 
+ / Water Rescue)\n\nAquatic School: An Unparalleled Leadership and Aquatic
+  Training Program\nSince its inception in 1954\, Aquatic School has been 
+ the Longhorn Council's premier week-long program dedicated to cultivating
+  leadership and advanced aquatic skills among Scouts.\nProgram Overview:\
+ nWho:\nScouts aged 13-17 seeking to enhance their leadership capabilities
+  and aquatic proficiency.\nTradition:\nFor over seventy years\, Aquatic S
+ chool has consistently served as the foundational training ground for the
+  Longhorn Counci
 URL:https://global.scoutingevent.com/662-AS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279114@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270712T140000Z
 DTEND:20270716T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 3
 LOCATION:Anderson High School\, Austin\, Texas
-DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-123
- 647\n\nWelding\n\nOur premiere STEAM (the “A” stands for Art) camp pr
- ovides engaging\, exciting\, and hands-on activities during the summer in
-  Austin Independent School District’s state-of-the-art Applied Technolo
- gy Center at Anderson High School.\nCamp attendees will use tools like:\n
- DSLR cameras\n3D printers\nrobotics kits\nhydrology display boards\nLabvi
- ew\, Tinkercad\, Photoshop\, Imovie and many more!\nWant to learn more ab
- out our classes - please see\nhttps://techlab.camp/lessons-and-requiremen
- ts-1\nCAMP SESSIONS\nWeek 1 
+DESCRIPTION:REGISTER BY Tue Jul 6\, 2027 11:59 PM\n\nCapitol Area Council\
+ nhttps://global.scoutingevent.com/564-123647\n\nWelding\n\nOur premiere S
+ TEAM (the “A” stands for Art) camp provides engaging\, exciting\, and
+  hands-on activities during the summer in Austin Independent School Distr
+ ict’s state-of-the-art Applied Technology Center at Anderson High Schoo
+ l.\nCamp attendees will use tools like:\nDSLR cameras\n3D printers\nrobot
+ ics kits\nhydrology display boards\nLabview\, Tinkercad\, Photoshop\, Imo
+ vie and many more!\nWant to learn more about our classes - please see\nht
+ tps://techlab.camp/lessons-and-requirements-1\nCAMP SESSIONS\nWeek 1 
 URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:279115@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270719T140000Z
 DTEND:20270723T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 4
@@ -553,83 +558,85 @@ URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:272328@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270918T150000Z
 DTEND:20270918T190000Z
 SUMMARY:2027 USAA Archery Level I Practical – Fall Archery I
 LOCATION:Camp Wisdom/Billy Sowell Scout Camp/Shirley Sowell Cub World\, Da
  llas\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027A
- rcheryPractical\n\nArchery\, Merit Badge Counselor\, Range Officer / Shoo
- ting Instructor\n\nUSAA Archery Level I Practical\nCamp Wisdom\nSpring re
- gistration closes: April 17\nFall registration closes: September 18\n- NO
-  WALK-INS -\nAttending and passing this course will qualify you to teach 
- the Scouting America Archery Range Master class as well as how to teach b
- asic archery skills to the youth in your unit. It will also qualify you t
- o open and run an Archery Range at a Scouting event\, such as Cub Day C
- amp.\nYOU MUST HAVE ALREADY TAKEN THE ONLINE LEVEL I CLASS FROM USA ARCHE
- RY TO TAKE THIS C
+DESCRIPTION:REGISTER BY Sat Sep 18\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027ArcheryPractical\n\nArchery\, Me
+ rit Badge Counselor\, Range Officer / Shooting Instructor\n\nUSAA Archery
+  Level I Practical\nCamp Wisdom\nSpring registration closes: April 17\nFa
+ ll registration closes: September 18\n- NO WALK-INS -\nAttending and pass
+ ing this course will qualify you to teach the Scouting America Archery Ra
+ nge Master class as well as how to teach basic archery skills to the yout
+ h in your unit. It will also qualify you to open and run an Archery Ran
+ ge at a Scouting event\, such as Cub Day Camp.\nYOU MUST HAVE ALREADY TAK
+ EN THE ONLINE LEVEL I CLASS FROM USA ARCHERY TO TAKE THIS C
 URL:https://global.scoutingevent.com/571-2027ArcheryPractical
 END:VEVENT
 BEGIN:VEVENT
 UID:272208@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271002T000000Z
 DTEND:20271003T220000Z
 SUMMARY:2027 Climbing Tower Training Level 1 & 2 – Fall Session
 LOCATION:Clements Scout Ranch/Trevor Rees-Jones Scout Camp/Camp Meisenbach
  \, Athens\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027C
- limbing\n\nClimbing\n\nScouting America Climbing Level I & II\nTrevor Ree
- s-Jones Scout Camp\nApril 2-4 / October 1-3\nParticipant type: Older Scou
- ts and adult leaders\nRegistration closes the Sunday prior to each sessio
- n\n- No Walk-ins -\nScouting America Climbing Level I & II Training is a 
- weekend event at the Trevor Rees-Jones Scout Camp Climbing Tower complex 
- that is offered twice a year.  Attendance Friday evening through Sunday 
- develops competency needed to qualify for Scouting America Level I and Le
- vel II Climbing Cer
+DESCRIPTION:REGISTER BY Sun Sep 26\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027Climbing\n\nClimbing\n\nScouting
+  America Climbing Level I & II\nTrevor Rees-Jones Scout Camp\nApril 2-4 /
+  October 1-3\nParticipant type: Older Scouts and adult leaders\nRegistrat
+ ion closes the Sunday prior to each session\n- No Walk-ins -\nScouting Am
+ erica Climbing Level I & II Training is a weekend event at the Trevor Ree
+ s-Jones Scout Camp Climbing Tower complex that is offered twice a year. 
+  Attendance Friday evening through Sunday develops competency needed to q
+ ualify for Scouting America Level I and Level II Climbing Cer
 URL:https://global.scoutingevent.com/571-2027Climbing
 END:VEVENT
 BEGIN:VEVENT
 UID:265457@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271015T230000Z
 DTEND:20271017T150000Z
 SUMMARY:Score-O 2027
 LOCATION:Sid Richardson Scout Ranch\, Runaway Bay\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-ScoreO2
- 7\n\nCamping\, Orienteering\, Programming\, Radio\n\nScore-O Competition\
- nSid Richardson Scout Ranch\nOctober 15-17\, 2027\nGet Ready for an Adven
- ture!\nJoin Scouts BSA\, Venturers\, Sea Scouts\, Explorers\, and adults 
- for an exhilarating day of orienteering at Score-O! Whether you're racing
-  to win or just for fun\, this event has something for everyone. AOL Dens
-  are welcome to attend with a Troop. With challenges for all skill levels
- \, from beginners to advanced\, it's no wonder Score-O is one of our most
-  popular events.\nMeals? We’ve Got You Covered!\nChoose 
+DESCRIPTION:REGISTER BY Mon Oct 11\, 2027 11:59 PM\n\nLonghorn Council\nht
+ tps://global.scoutingevent.com/662-ScoreO27\n\nCamping\, Orienteering\, P
+ rogramming\, Radio\n\nScore-O Competition\nSid Richardson Scout Ranch\nOc
+ tober 15-17\, 2027\nGet Ready for an Adventure!\nJoin Scouts BSA\, Ventur
+ ers\, Sea Scouts\, Explorers\, and adults for an exhilarating day of orie
+ nteering at Score-O! Whether you're racing to win or just for fun\, this 
+ event has something for everyone. AOL Dens are welcome to attend with a T
+ roop. With challenges for all skill levels\, from beginners to advanced\,
+  it's no wonder Score-O is one of our most popular events.\nMeals? We’v
+ e Got You Covered!\nChoose 
 URL:https://global.scoutingevent.com/662-ScoreO27
 END:VEVENT
 BEGIN:VEVENT
 UID:264737@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271016T000000Z
 DTEND:20271017T150000Z
 SUMMARY:2027 WIS Camporee #8
 LOCATION:Camp Wisdom/Billy Sowell Scout Camp/Shirley Sowell Cub World\, Da
  llas\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027W
- isCamporee\n\nSpace Exploration\n\nCamp Wisdom Fall Camporee #8\nCamp Wis
- dom\nNovember 15 -17\, 2027\nHosted by Western Horizon District\nParticip
- ant Type: Scouts BSA\, Venturing Crews\, Sea Scout Ships & Adult Voluntee
- rs\nRegistration closes Sunday\, November 3 at 11:00 p.m.\n- NO WALK-INS 
- -\nIt may be in November but the 2027 Camp Wisdom Camporee #8 will be und
- er the skies of October.\nWhat does this mean for you?  ROCKETS and SPAC
- E-related fun!\nCome out to Camp Wisdom November 15 - 17 for a shoot-over
- -the-moon experience! There is a lot f
+DESCRIPTION:REGISTER BY Sun Oct 3\, 2027 11:00 PM\n\nCircle Ten Council\nh
+ ttps://global.scoutingevent.com/571-2027WisCamporee\n\nSpace Exploration\
+ n\nCamp Wisdom Fall Camporee #8\nCamp Wisdom\nNovember 15 -17\, 2027\nHos
+ ted by Western Horizon District\nParticipant Type: Scouts BSA\, Venturing
+  Crews\, Sea Scout Ships & Adult Volunteers\nRegistration closes Sunday\,
+  November 3 at 11:00 p.m.\n- NO WALK-INS -\nIt may be in November but the
+  2027 Camp Wisdom Camporee #8 will be under the skies of October.\nWhat d
+ oes this mean for you?  ROCKETS and SPACE-related fun!\nCome out to Camp
+  Wisdom November 15 - 17 for a shoot-over-the-moon experience! There is a
+  lot f
 URL:https://global.scoutingevent.com/571-2027WisCamporee
 END:VEVENT
 BEGIN:VEVENT
 UID:271918@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271016T133000Z
 DTEND:20271016T210000Z
 SUMMARY:2027 Horse Program – Oct 16 Veterinary Medicine/Animal Science
@@ -648,7 +655,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271906@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271023T133000Z
 DTEND:20271023T210000Z
 SUMMARY:2027 Horse Program – Oct 23 Horsemanship Merit Badge
@@ -667,26 +674,26 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:262334@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271106T050000Z
 DTEND:20271107T045900Z
 SUMMARY:USA Archery LEVEL 1 – USA Archery LEVEL 1 Practical - Fall
 LOCATION:Worth Ranch\, Palo Pinto\, Texas
-DESCRIPTION:Longhorn Council\nhttps://global.scoutingevent.com/662-113928\
- n\nArchery\, Camping\, Merit Badge Counselor\, Range Officer / Shooting I
- nstructor\n\nLHC USA Archery Level I Instructor Course\nMarch 27th\, 2027
-  &    Nov. 6th\, 2027\nWorth Ranch\, LHC\nThose wishing to run Troop an
- d Venture Unit archery activities and to become an approved Archery Merit
-  Badge Counselor\, will need to complete the USA Archery Level 1 Instruct
- or Certification or above.\nThe class will start at 8:00 am at the Archer
- y Range. The Practical class is a busy\, hands-on 4.5 hours. We will brea
- k for a short lunch and continue BSA Shooting Sports policy\, LHC Archery
-  Policy\, and h
+DESCRIPTION:REGISTER BY Sat Mar 13\, 2027 11:59 PM\n\nLonghorn Council\nht
+ tps://global.scoutingevent.com/662-113928\n\nArchery\, Camping\, Merit Ba
+ dge Counselor\, Range Officer / Shooting Instructor\n\nLHC USA Archery Le
+ vel I Instructor Course\nMarch 27th\, 2027 &    Nov. 6th\, 2027\nWorth 
+ Ranch\, LHC\nThose wishing to run Troop and Venture Unit archery activiti
+ es and to become an approved Archery Merit Badge Counselor\, will need to
+  complete the USA Archery Level 1 Instructor Certification or above.\nThe
+  class will start at 8:00 am at the Archery Range. The Practical class is
+  a busy\, hands-on 4.5 hours. We will break for a short lunch and continu
+ e BSA Shooting Sports policy\, LHC Archery Policy\, and h
 URL:https://global.scoutingevent.com/662-113928
 END:VEVENT
 BEGIN:VEVENT
 UID:271940@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271106T133000Z
 DTEND:20271106T210000Z
 SUMMARY:2027 Horse Program – Nov 6 Veterinary Medicine/Animal Science
@@ -705,25 +712,25 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271533@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271113T140000Z
 DTEND:20271113T230000Z
 SUMMARY:2027 Law MBU
 LOCATION:UNT Dallas College of Law\, Dallas\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027L
- awMBU\n\nLaw\n\nLaw Merit Badge University\nUNT Dallas College of Law\n19
- 01 Main Street\, Dallas\, TX 75201\nNovember 13\, 2027\nRegistration clos
- es November 8 at 11:00 p.m.\n- NO WALK-INS -\nCheck in: 8:30 A.M.\nProgra
- m begins: 9.00 A.M.\nCheck out: 4:00 P.M.\nRegistration Deadline: Novembe
- r 8 at 11:00 p.m.\nThis is the deadline to register. We cannot accommod
- ate any late additions/substitutions or walk-ins.\nCost\n$TBD. Box lunch 
- and patch included in your fee.\nCancellations: All cancellations must fo
- llow the\nCancellation &
+DESCRIPTION:REGISTER BY Mon Nov 8\, 2027 11:59 PM\n\nCircle Ten Council\nh
+ ttps://global.scoutingevent.com/571-2027LawMBU\n\nLaw\n\nLaw Merit Badge 
+ University\nUNT Dallas College of Law\n1901 Main Street\, Dallas\, TX 752
+ 01\nNovember 13\, 2027\nRegistration closes November 8 at 11:00 p.m.\n- N
+ O WALK-INS -\nCheck in: 8:30 A.M.\nProgram begins: 9.00 A.M.\nCheck out: 
+ 4:00 P.M.\nRegistration Deadline: November 8 at 11:00 p.m.\nThis is the
+  deadline to register. We cannot accommodate any late additions/substitut
+ ions or walk-ins.\nCost\n$TBD. Box lunch and patch included in your fee.\
+ nCancellations: All cancellations must follow the\nCancellation &
 URL:https://global.scoutingevent.com/571-2027LawMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:271908@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271113T143000Z
 DTEND:20271113T220000Z
 SUMMARY:2027 Horse Program – Nov 13 Beyond the Badge
@@ -742,29 +749,30 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:264949@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271119T200000Z
 DTEND:20271122T160000Z
 SUMMARY:2027 Campsgiving
 LOCATION:Camp Constantin/Jack D. Furst Aquatic Base\, Graford\, Texas
-DESCRIPTION:Circle Ten Council\nhttps://global.scoutingevent.com/571-2027C
- ampsgiving\n\nArchery\, Art\, Astronomy\, Athletics\, Aviation\, Chess\, 
- Citizenship in the Community\, Collections\, Cooking\, Fire Safety\, Game
-  Design\, Geocaching\, Leatherwork\, Pioneering\, Pottery\, Programming\,
-  Rifle Shooting\, Salesmanship\, Sculpture\, Shotgun Shooting\, Weather\,
-  Wilderness Survival\, Wood Carving\n\n2027 Campsgiving\nTBD\nNovember 19
-  - 23\, 2027\nJoin us at our annual "Campsgiving" at Camp Constantin!\nSc
- outs will work on merit badges\, enjoy evening programming\, and meals ar
- e provided!\nLocation: Camp Constantin\, 3003 Park Rd 36\, Graford\, TX 
- 76449\nRegistration closes: November 15 at 11:00 p.m.\nThis is the deadl
- ine to add registrations\, make changes\, and complete payment. There are
-  no late additions and walk-ins cannot be accommodated.\nRegistration\nRe
- gistration is by unit only and requires a minim
+DESCRIPTION:REGISTER BY Mon Nov 15\, 2027 11:59 PM\n\nCircle Ten Council\n
+ https://global.scoutingevent.com/571-2027Campsgiving\n\nArchery\, Art\, A
+ stronomy\, Athletics\, Aviation\, Chess\, Citizenship in the Community\, 
+ Collections\, Cooking\, Fire Safety\, Game Design\, Geocaching\, Leatherw
+ ork\, Pioneering\, Pottery\, Programming\, Rifle Shooting\, Salesmanship\
+ , Sculpture\, Shotgun Shooting\, Weather\, Wilderness Survival\, Wood Car
+ ving\n\n2027 Campsgiving\nTBD\nNovember 19 - 23\, 2027\nJoin us at our an
+ nual "Campsgiving" at Camp Constantin!\nScouts will work on merit badges\
+ , enjoy evening programming\, and meals are provided!\nLocation: Camp Con
+ stantin\, 3003 Park Rd 36\, Graford\, TX 76449\nRegistration closes: Nov
+ ember 15 at 11:00 p.m.\nThis is the deadline to add registrations\, make
+  changes\, and complete payment. There are no late additions and walk-ins
+  cannot be accommodated.\nRegistration\nRegistration is by unit only and 
+ requires a minim
 URL:https://global.scoutingevent.com/571-2027Campsgiving
 END:VEVENT
 BEGIN:VEVENT
 UID:271911@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271120T143000Z
 DTEND:20271120T220000Z
 SUMMARY:2027 Horse Program – Nov 20 Horsemanship Merit Badge

@@ -7,21 +7,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:280800@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20261211T230000Z
 DTEND:20261212T190000Z
 SUMMARY:OA Lock-In & Lodge Leadership Development 2026 – Lodge Leadershi
  p Development 2025
 LOCATION:First United Methodist Church of Shelton\, Shelton\, Connecticut
-DESCRIPTION:Housatonic Council\nhttps://global.scoutingevent.com/069-12446
- 3\n\nLaw\n\nOrder of the Arrow\, the National Honor Society of the Boy Sc
- outs of America. The purpose of the Order of the Arrow is to recognize th
- ose who best exemplify the Scout Oath and Law in their daily lives and th
- rough that recognition cause others to conduct themselves in a way that w
- arrants similar recognition\; to promote camping\, to develop leaders\, a
- nd to crystallize the Scout habit of helpfulness into a life purpose of l
- eadership in cheerful service to others.\nOn (December 11th - 12th at the
-  First
+DESCRIPTION:REGISTER BY Fri Dec 11\, 2026 11:59 PM\n\nHousatonic Council\n
+ https://global.scoutingevent.com/069-124463\n\nLaw\n\nOrder of the Arrow\
+ , the National Honor Society of the Boy Scouts of America. The purpose of
+  the Order of the Arrow is to recognize those who best exemplify the Scou
+ t Oath and Law in their daily lives and through that recognition cause ot
+ hers to conduct themselves in a way that warrants similar recognition\; t
+ o promote camping\, to develop leaders\, and to crystallize the Scout hab
+ it of helpfulness into a life purpose of leadership in cheerful service t
+ o others.\nOn (December 11th - 12th at the First
 URL:https://global.scoutingevent.com/069-124463
 END:VEVENT
 END:VCALENDAR

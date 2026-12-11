@@ -127,6 +127,9 @@ def main():
             "desc": desc[:600], "fees": sorted(set(re.findall(r"\$\s?\d[\d,]*(?:\.\d\d)?", desc)))[:6],
             "url": link, "firstSeen": seen[sid], "source": "Submitted by a leader", "submitted": True, **t,
         }
+        dl = parse_dt(col(row, "deadline"), "")
+        if dl and dl[0] <= st:
+            ev["regBy"] = dl[0].strftime("%Y-%m-%dT23:59")
         kind = col(row, "scout event or")
         (public if "public" in kind.lower() else scout).append(ev)
     # don't duplicate something another source already lists on the same day

@@ -7,25 +7,26 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:277464@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270108T230000Z
 DTEND:20270110T200000Z
 SUMMARY:Operation Icicle (Scout Weekend) – Operation Icicle BSA 2027
 LOCATION:Gamehaven Scout Camp\, Rochester\, Minnesota
-DESCRIPTION:Gamehaven Council\nhttps://global.scoutingevent.com/299-opice2
- 7s\n\nCitizenship in the Community\, Citizenship in the Nation\n\nOPERATI
- ON ICICLE 2027 - SCOUTS BSA\nStranger Items: Into the Sideways\nA mysteri
- ous rift has opened between our world and a strange alternate dimension k
- nown as the Sideways—and it’s up to the Scouts to uncover what lies b
- eyond!\nStep into the unknown as a brave explorer. Navigate unusual envir
- onments\, solve mysterious puzzles\, and work together to discover the se
- crets of the Sideways. The clock is ticking\, and the fate of our world m
- ay depend on your courage\, teamwork\, and quick thinking!\nEvent Da
+DESCRIPTION:REGISTER BY Sun Jan 3\, 2027 11:59 PM\n\nGamehaven Council\nht
+ tps://global.scoutingevent.com/299-opice27s\n\nCitizenship in the Communi
+ ty\, Citizenship in the Nation\n\nOPERATION ICICLE 2027 - SCOUTS BSA\nStr
+ anger Items: Into the Sideways\nA mysterious rift has opened between our 
+ world and a strange alternate dimension known as the Sideways—and it’
+ s up to the Scouts to uncover what lies beyond!\nStep into the unknown as
+  a brave explorer. Navigate unusual environments\, solve mysterious puzzl
+ es\, and work together to discover the secrets of the Sideways. The clock
+  is ticking\, and the fate of our world may depend on your courage\, team
+ work\, and quick thinking!\nEvent Da
 URL:https://global.scoutingevent.com/299-opice27s
 END:VEVENT
 BEGIN:VEVENT
 UID:259236@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week One
@@ -43,7 +44,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259237@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Two
@@ -61,7 +62,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259239@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Three
@@ -79,7 +80,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259240@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270718T180000Z
 DTEND:20270724T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Four
@@ -97,7 +98,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259241@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270725T180000Z
 DTEND:20270731T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Five
@@ -115,7 +116,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:263987@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270801T180000Z
 DTEND:20270807T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Six

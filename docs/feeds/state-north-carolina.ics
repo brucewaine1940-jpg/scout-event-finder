@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:273451@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261212T130000Z
 DTEND:20261213T230000Z
 SUMMARY:NRA Basic & Instructor for Muzzleloading Rifle – NRA Muzzle Load
@@ -26,47 +26,47 @@ URL:https://global.scoutingevent.com/070-nramuzzleloading
 END:VEVENT
 BEGIN:VEVENT
 UID:267384@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261227T190000Z
 DTEND:20261230T230000Z
 SUMMARY:Winter Camp 2026 + Dec 27-30\, 2026 – Register
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- wintercamp\n\nRifle Shooting\, Shotgun Shooting\, Sports\, CPR / AED / Fi
- rst Aid\, Cold Weather (OKPIK)\, IOLS\, Leave No Trace\, Wilderness First
-  Aid\n\nWinter Camp 2026 -\nIt's cooler!\nDecember 27 - 30\, 2026\nCherok
- ee Scout Reservation\n3296 Boy Scout Camp Road\, Yanceyville\, NC\nRegist
- ration closes at 11:59 pm on Tuesday\, December 15\, 2026.\nWinter Camp p
- rovides Scouts with an opportunity to earn merit badges\, participate in 
- activities not available during summer camp\, and practice their cold-wea
- ther camping skills.\nFOR EVERYONE\nThese are the required forms for all 
- participants.\n1)\nBSA Medical Form Parts A\, B\, C\nRequires a doctor's 
- signature\nThe phy
+DESCRIPTION:REGISTER BY Tue Dec 15\, 2026 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-wintercamp\n\nRifle Shooting\, 
+ Shotgun Shooting\, Sports\, CPR / AED / First Aid\, Cold Weather (OKPIK)\
+ , IOLS\, Leave No Trace\, Wilderness First Aid\n\nWinter Camp 2026 -\nIt'
+ s cooler!\nDecember 27 - 30\, 2026\nCherokee Scout Reservation\n3296 Boy 
+ Scout Camp Road\, Yanceyville\, NC\nRegistration closes at 11:59 pm on Tu
+ esday\, December 15\, 2026.\nWinter Camp provides Scouts with an opportun
+ ity to earn merit badges\, participate in activities not available during
+  summer camp\, and practice their cold-weather camping skills.\nFOR EVERY
+ ONE\nThese are the required forms for all participants.\n1)\nBSA Medical 
+ Form Parts A\, B\, C\nRequires a doctor's signature\nThe phy
 URL:https://global.scoutingevent.com/070-wintercamp
 END:VEVENT
 BEGIN:VEVENT
 UID:255938@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261228T150000Z
 DTEND:20261228T200000Z
 SUMMARY:Basic Life Support (BLS) and Standard First Aid Interactive 2026 
  – December 28 BLS
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- bls\n\nAquatics (Lifeguard / Water Rescue)\, CPR / AED / First Aid\, Safe
- guarding Youth / YPT\n\nHealth and Safety Training\n2026\nCherokee Scout 
- Reservation\n3296 Boy Scout Camp Road\, Yanceyville\, NC\nFor questions r
- elated to CPR training\, contact Nita Grubbs\, nita.grubbs@scouting.org 
- or 336.378.9166\, Ext. 104.\nClass sizes are limited\, so register early 
- to assure a place in your desired course.\nBasic Life Support (BLS) and F
- irst Aid Interactive training is a two-part program that allows students 
- to do much of their training online prior to coming to class.  The onlin
- e training does not need to
+DESCRIPTION:REGISTER BY Tue Nov 17\, 2026 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-bls\n\nAquatics (Lifeguard / Wa
+ ter Rescue)\, CPR / AED / First Aid\, Safeguarding Youth / YPT\n\nHealth 
+ and Safety Training\n2026\nCherokee Scout Reservation\n3296 Boy Scout Cam
+ p Road\, Yanceyville\, NC\nFor questions related to CPR training\, conta
+ ct Nita Grubbs\, nita.grubbs@scouting.org or 336.378.9166\, Ext. 104.\nCl
+ ass sizes are limited\, so register early to assure a place in your desir
+ ed course.\nBasic Life Support (BLS) and First Aid Interactive training i
+ s a two-part program that allows students to do much of their training on
+ line prior to coming to class.  The online training does not need to
 URL:https://global.scoutingevent.com/070-bls
 END:VEVENT
 BEGIN:VEVENT
 UID:267386@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261228T190000Z
 DTEND:20261230T220000Z
 SUMMARY:National Youth Leadership Training (NYLT) 2026 – Course XV: Week
@@ -85,116 +85,118 @@ URL:https://global.scoutingevent.com/070-nylt
 END:VEVENT
 BEGIN:VEVENT
 UID:255942@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20261229T130000Z
 DTEND:20261229T220000Z
 SUMMARY:Wilderness First Aid (WFA) 2026 – December 29 WFA
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- wfa\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\, Wilderness Firs
- t Aid\n\nWilderness First Aid (WFA)\nCherokee Scout Reservation\n3296 Boy
-  Scout Camp Road\nYanceyville\, NC\nWhat is Wilderness First Aid?\nWilder
- ness first aid\, or “WFA\," is a generic term that commonly refers to a
- ny training course that focuses on prevention\, assessment\, and treatmen
- t for an ill or injured person in a remote environment where definitive c
- are by a physician and/or rapid transport is not readily available. This 
- is defined as being an hour or more away from advanced care.  WFA course
- s are inten
+DESCRIPTION:REGISTER BY Sat Apr 11\, 2026 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-wfa\n\nCPR / AED / First Aid\, 
+ Safeguarding Youth / YPT\, Wilderness First Aid\n\nWilderness First Aid (
+ WFA)\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville\,
+  NC\nWhat is Wilderness First Aid?\nWilderness first aid\, or “WFA\," i
+ s a generic term that commonly refers to any training course that focuses
+  on prevention\, assessment\, and treatment for an ill or injured person 
+ in a remote environment where definitive care by a physician and/or rapid
+  transport is not readily available. This is defined as being an hour or 
+ more away from advanced care.  WFA courses are inten
 URL:https://global.scoutingevent.com/070-wfa
 END:VEVENT
 BEGIN:VEVENT
 UID:276708@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270115T050000Z
 DTEND:20270118T045900Z
 SUMMARY:Polar Bear Winter Camp
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-Po
- larBear2027\n\n\n\nPOLAR BEAR WINTER CAMP 2027\nBrave the cold. Earn badg
- es. Make memories!\nDates:\nJanuary 15 – 17\, 2027\nWhere:\nCamp Boddie
- \nYouth Rate:\n$65 ($75 after Jan. 3rd)\nAdult Rate:\n$25 ($30 after Jan.
-  3rd)\nMerit Badge Lineup:\nThe full list of merit badges and winter acti
- vities will be posted on the council website by October 15th. Spots fill 
- up fast\, so early registration is key!\nContact\nCynthia King:\nPolarBea
- rCamp@gmail.com | 252-947-2290\nWhen & Where\nPolar Power Up!\nCamp Boddi
- e\nFriday 01-15-2027 12:00 AM 
+DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 11:59 PM\n\nEast Carolina Council
+ \nhttps://global.scoutingevent.com/426-PolarBear2027\n\n\n\nPOLAR BEAR WI
+ NTER CAMP 2027\nBrave the cold. Earn badges. Make memories!\nDates:\nJanu
+ ary 15 – 17\, 2027\nWhere:\nCamp Boddie\nYouth Rate:\n$65 ($75 after Ja
+ n. 3rd)\nAdult Rate:\n$25 ($30 after Jan. 3rd)\nMerit Badge Lineup:\nThe 
+ full list of merit badges and winter activities will be posted on the cou
+ ncil website by October 15th. Spots fill up fast\, so early registration 
+ is key!\nContact\nCynthia King:\nPolarBearCamp@gmail.com | 252-947-2290\n
+ When & Where\nPolar Power Up!\nCamp Boddie\nFriday 01-15-2027 12:00 AM 
 URL:https://global.scoutingevent.com/426-PolarBear2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261892@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270115T220000Z
 DTEND:20270118T003000Z
 SUMMARY:2027 Winter Blast
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Wint
- erBlast27\n\n\n\nGet ready for an unforgettable weekend of cold-weather a
- dventure! Camp Durant is gearing up for another epic experience\, packed 
- with challenging merit badge classes\, the famous Polar Bear Splash\, and
-  plenty of camaraderie around the campfire. Whether Scouts are working on
-  a new badge or braving the icy plunge\, there’s no shortage of stories
-  waiting to be made at Durant this winter.\nSee you at Camp Durant for a 
- weekend of fun\, learning\, and adventure!\nWhen & Where\nSave the Date\n
- Camp Durant\nFriday
+DESCRIPTION:REGISTER BY Sun Jan 3\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-WinterBlast27\n\n\n\nGet ready for a
+ n unforgettable weekend of cold-weather adventure! Camp Durant is gearing
+  up for another epic experience\, packed with challenging merit badge cla
+ sses\, the famous Polar Bear Splash\, and plenty of camaraderie around th
+ e campfire. Whether Scouts are working on a new badge or braving the icy 
+ plunge\, there’s no shortage of stories waiting to be made at Durant th
+ is winter.\nSee you at Camp Durant for a weekend of fun\, learning\, and 
+ adventure!\nWhen & Where\nSave the Date\nCamp Durant\nFriday
 URL:https://global.scoutingevent.com/421-WinterBlast27
 END:VEVENT
 BEGIN:VEVENT
 UID:278644@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270116T000000Z
 DTEND:20270117T170000Z
 SUMMARY:Wilderness First Aid Training (Winter 2027)
 LOCATION:Camp Reeves\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-WFAW
- inter\n\nCPR / AED / First Aid\, Wilderness First Aid\n\nThis is an 18 ho
- ur course starting promptly at 7:00pm on Friday and ending around Noon on
-  Sunday\, Minimum age is 14 years\,\nThis course is designed for outdoor
-  enthusiasts\, adventurers\, and anyone who enjoys spending time in remot
- e or rugged environments. This hands-on\, comprehensive course provides e
- ssential skills and knowledge to respond effectively to medical emergenci
- es when professional help is not immediately available.\nThroughout the c
- ourse\, participants will learn how to assess and manag
+DESCRIPTION:REGISTER BY Sun Jan 3\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-WFAWinter\n\nCPR / AED / First Aid\,
+  Wilderness First Aid\n\nThis is an 18 hour course starting promptly at 7
+ :00pm on Friday and ending around Noon on Sunday\, Minimum age is 14 yea
+ rs\,\nThis course is designed for outdoor enthusiasts\, adventurers\, and
+  anyone who enjoys spending time in remote or rugged environments. This h
+ ands-on\, comprehensive course provides essential skills and knowledge to
+  respond effectively to medical emergencies when professional help is not
+  immediately available.\nThroughout the course\, participants will learn 
+ how to assess and manag
 URL:https://global.scoutingevent.com/421-WFAWinter
 END:VEVENT
 BEGIN:VEVENT
 UID:278101@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270116T133000Z
 DTEND:20270116T214500Z
 SUMMARY:Polar Cub Day Camp + January 16\, 2027
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- polarcubday\n\nCold Weather (OKPIK)\, Leave No Trace\n\nPolar Cub Day Cam
- p\nA Cold Weather Camping Experience for Cub Scouts and Families\nSATURDA
- Y\, JANUARY 16\, 2027\nCherokee Scout Reservation\n3896 Boy Scout Camp Ro
- ad\nYanceyville\,  NC\nThe registration deadline is 11:59 pm on Tuesday\
- , January 12.\nREQUIRED PAPERWORK\nThese are the required forms for all p
- articipants.\n1)\nBSA Medical Form Parts A & B\nDoes not require a doctor
- 's signature\n2)\nPre-event Medical Screening Form\nMust be completed the
-  day you arrive in camp\nIf you are unwell\, please do not attend\n
+DESCRIPTION:REGISTER BY Tue Jan 12\, 2027 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-polarcubday\n\nCold Weather (OK
+ PIK)\, Leave No Trace\n\nPolar Cub Day Camp\nA Cold Weather Camping Exper
+ ience for Cub Scouts and Families\nSATURDAY\, JANUARY 16\, 2027\nCherokee
+  Scout Reservation\n3896 Boy Scout Camp Road\nYanceyville\,  NC\nThe reg
+ istration deadline is 11:59 pm on Tuesday\, January 12.\nREQUIRED PAPERWO
+ RK\nThese are the required forms for all participants.\n1)\nBSA Medical F
+ orm Parts A & B\nDoes not require a doctor's signature\n2)\nPre-event Med
+ ical Screening Form\nMust be completed the day you arrive in camp\nIf you
+  are unwell\, please do not attend\n
 URL:https://global.scoutingevent.com/070-polarcubday
 END:VEVENT
 BEGIN:VEVENT
 UID:263542@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270116T140000Z
 DTEND:20270118T220000Z
 SUMMARY:NYLT 2027
 LOCATION:Camp Bowers\, White Oak\, North Carolina
-DESCRIPTION:Cape Fear Council\nhttps://global.scoutingevent.com/425-NYLT\n
- \nNYLT\n\nWhat is NYLT? The training of youth leaders in the Unit is impo
- rtant in helping individual Scouts\, Venturers\, and the Unit grow. The B
- oy Scouts of America has developed a six-day training experience\, the Na
- tional Youth Leadership Training Course (NYLT) that has proven valuable i
- n the training of youth leaders. The course will stress the skills of lea
- dership that will make youth leaders more effective in their Unit leaders
- hip positions. Perhaps more importantly\, the Scout or Venturer will be e
- xpo
+DESCRIPTION:REGISTER BY Mon Jan 11\, 2027 11:59 PM\n\nCape Fear Council\nh
+ ttps://global.scoutingevent.com/425-NYLT\n\nNYLT\n\nWhat is NYLT? The tra
+ ining of youth leaders in the Unit is important in helping individual Sco
+ uts\, Venturers\, and the Unit grow. The Boy Scouts of America has develo
+ ped a six-day training experience\, the National Youth Leadership Trainin
+ g Course (NYLT) that has proven valuable in the training of youth leaders
+ . The course will stress the skills of leadership that will make youth le
+ aders more effective in their Unit leadership positions. Perhaps more imp
+ ortantly\, the Scout or Venturer will be expo
 URL:https://global.scoutingevent.com/425-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:267387@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270116T180000Z
 DTEND:20270118T210000Z
 SUMMARY:National Youth Leadership Training (NYLT) 2026 – Course XV: Week
@@ -213,189 +215,193 @@ URL:https://global.scoutingevent.com/070-nylt
 END:VEVENT
 BEGIN:VEVENT
 UID:279079@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270121T233000Z
 DTEND:20270122T013000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1236
- 22\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Jan 10\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-123622\n\nCPR / AED / First Aid\, S
+ afeguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course c
+ ombines 8 hours of online instruction with 2 hours of hands-on practice t
+ o equip participants with essential life-saving skills. The online portio
+ n covers key concepts in emergency response\, CPR techniques\, and the us
+ e of an Automated External Defibrillator (AED)\, while the hands-on sessi
+ on provides practical experience to ensure confidence in real-life situat
+ ions. Ideal for individuals seeking certification\, this course prepares 
+ you to respond effecti
 URL:https://global.scoutingevent.com/421-123622
 END:VEVENT
 BEGIN:VEVENT
 UID:268786@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270123T140000Z
 DTEND:20270123T210000Z
 SUMMARY:Fundamentals of Training  Part 2 - Sponsored by North Star Distric
  t – Craft of Training
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1181
- 62\n\n\n\nFundamentals of Training Part 2 - CRAFT OF TRAINING\nRefine yo
- ur presentation abilities and master experiential learning.\nAs the secon
- d vital part of the train-the-trainer continuum\, this course provides an
-  interactive forum for developing trainers to actively practice\nand poli
- sh their abilities.\nThrough direct presentation practice alongside struc
- tured peer and expert faculty feedback loops\, you will hone the craft of
-  instruction. This session directly supplements the training development 
- sessio
+DESCRIPTION:REGISTER BY Sat Jan 16\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-118162\n\n\n\nFundamentals of Train
+ ing Part 2 - CRAFT OF TRAINING\nRefine your presentation abilities and m
+ aster experiential learning.\nAs the second vital part of the train-the-t
+ rainer continuum\, this course provides an interactive forum for developi
+ ng trainers to actively practice\nand polish their abilities.\nThrough di
+ rect presentation practice alongside structured peer and expert faculty f
+ eedback loops\, you will hone the craft of instruction. This session dire
+ ctly supplements the training development sessio
 URL:https://global.scoutingevent.com/421-118162
 END:VEVENT
 BEGIN:VEVENT
 UID:273384@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270130T050000Z
 DTEND:20270131T045900Z
 SUMMARY:Buccaneer District Cub Fun Day
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-BD
- CFD26\n\n\n\nBuccaneer District Cub Fun Day: Tiny Toons Adventure!\nThat
- ’s all\, folks! Join the Tiny Toons for an action-packed day of classic
-  cartoon fun while practicing your Scouting skills! Cub Scouts will enjoy
-  a full lineup of hands-on station activities including animal identifica
- tion\, shooting sports\, woodworking\, outdoor cooking\, and much more.\n
- Date:\nSaturday\, January 30\, 2027\nLocation:\nCamp Boddie\, 419 Boy Sco
- ut Rd.\, Blunts Creek\, NC\nRegistration & Pricing Structure\nEarly Bird 
- Rate (On or before Dec
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-BDCFD26\n\n\n\nBuccaneer District
+  Cub Fun Day: Tiny Toons Adventure!\nThat’s all\, folks! Join the Tiny 
+ Toons for an action-packed day of classic cartoon fun while practicing yo
+ ur Scouting skills! Cub Scouts will enjoy a full lineup of hands-on stati
+ on activities including animal identification\, shooting sports\, woodwor
+ king\, outdoor cooking\, and much more.\nDate:\nSaturday\, January 30\, 2
+ 027\nLocation:\nCamp Boddie\, 419 Boy Scout Rd.\, Blunts Creek\, NC\nRegi
+ stration & Pricing Structure\nEarly Bird Rate (On or before Dec
 URL:https://global.scoutingevent.com/426-BDCFD26
 END:VEVENT
 BEGIN:VEVENT
 UID:271484@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270212T130000Z
 DTEND:20270214T220000Z
 SUMMARY:Tuscarora Council Wood Badge 15-424-27 – Weekend One
 LOCATION:Camp Tuscarora\, Four Oaks\, North Carolina
-DESCRIPTION:Tuscarora Council\nhttps://global.scoutingevent.com/424-woodba
- dge\n\nBALOO\, IOLS\, Wood Badge\n\nWOOD BADGE\n15-424-27\n"Lead Brave" "
- Lead True" "Lead Connected"?\nAre You Ready to be part of a over 100 year
- -old world-wide legacy?\nAre YOU ready to learn new leadership skills?\nA
- re YOU ready to uncover information on how to become a better leader for 
- your Scouts\, family\, community and work?\nAre YOU ready to have fun and
-  discover the leader you didn’t know you could be?\nAre YOU ready to se
- e how Baden Powell’s spirit is as important today as it was when he ori
- ginally developed the Wood Badge progr
+DESCRIPTION:REGISTER BY Fri Jan 15\, 2027 5:00 PM\n\nTuscarora Council\nht
+ tps://global.scoutingevent.com/424-woodbadge\n\nBALOO\, IOLS\, Wood Badge
+ \n\nWOOD BADGE\n15-424-27\n"Lead Brave" "Lead True" "Lead Connected"?\nAr
+ e You Ready to be part of a over 100 year-old world-wide legacy?\nAre YOU
+  ready to learn new leadership skills?\nAre YOU ready to uncover informat
+ ion on how to become a better leader for your Scouts\, family\, community
+  and work?\nAre YOU ready to have fun and discover the leader you didn’
+ t know you could be?\nAre YOU ready to see how Baden Powell’s spirit is
+  as important today as it was when he originally developed the Wood Badge
+  progr
 URL:https://global.scoutingevent.com/424-woodbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:279076@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270218T233000Z
 DTEND:20270219T013000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1236
- 19\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Feb 7\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-123619\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-123619
 END:VEVENT
 BEGIN:VEVENT
 UID:246239@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270220T130000Z
 DTEND:20270220T213000Z
 SUMMARY:Trainers EDGE (Train the Trainer Series\, part 2)
 LOCATION:Westminster Presbyterian Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1070
- 21\n\nNYLT\, Wood Badge\n\nTrained leaders provide better programs for th
- e young men and women they serve in their units.  The purpose of the Tra
- iner's EDGE course is to provide and develop the platform skills of a tra
- iner.  It is meant to supplement the practice offered trhough Wood Badge
-  and NYLT (National Youth Leadership Training) staff development\, with a
-  focus on the participant\, while raising the level of skill a trainer br
- ings to the staff experience.  This course is inteded to "train the trai
- ner" in behaviors and
+DESCRIPTION:REGISTER BY Wed Feb 17\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-107021\n\nNYLT\, Wood Badge\n\nTrai
+ ned leaders provide better programs for the young men and women they serv
+ e in their units.  The purpose of the Trainer's EDGE course is to provid
+ e and develop the platform skills of a trainer.  It is meant to suppleme
+ nt the practice offered trhough Wood Badge and NYLT (National Youth Leade
+ rship Training) staff development\, with a focus on the participant\, whi
+ le raising the level of skill a trainer brings to the staff experience. 
+  This course is inteded to "train the trainer" in behaviors and
 URL:https://global.scoutingevent.com/421-107021
 END:VEVENT
 BEGIN:VEVENT
 UID:266350@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270226T050000Z
 DTEND:20270301T045900Z
 SUMMARY:Coastal Shores District Winter Camporee
 LOCATION:Camp Albemarle\, Newport\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-Wi
- nterCamporee27\n\n\n\nCalling all Troops\, Crews\, Ships\, Posts in the C
- oastal Shores District any of those units that like the winter adventure 
- \, maybe well see the northern lights!!!!!\nThis weekend is filled with f
- un events at our great Camp Albemarle (formerly Camp Sam Hatcher). Activ
- ities will include 1st aid\, knots\, shelters\, fire building\, sling sho
- t shoot\, pioneering project\, and conservation project. Plus Klondike Sl
- ed Show and display before the events.\nWhen & Where\nRegister Now\nCamp 
- Albemarle\nFriday 02-26-202
+DESCRIPTION:REGISTER BY Wed Feb 24\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-WinterCamporee27\n\n\n\nCalling a
+ ll Troops\, Crews\, Ships\, Posts in the Coastal Shores District any of t
+ hose units that like the winter adventure \, maybe well see the northern 
+ lights!!!!!\nThis weekend is filled with fun events at our great Camp Al
+ bemarle (formerly Camp Sam Hatcher). Activities will include 1st aid\, kn
+ ots\, shelters\, fire building\, sling shot shoot\, pioneering project\, 
+ and conservation project. Plus Klondike Sled Show and display before the 
+ events.\nWhen & Where\nRegister Now\nCamp Albemarle\nFriday 02-26-202
 URL:https://global.scoutingevent.com/426-WinterCamporee27
 END:VEVENT
 BEGIN:VEVENT
 UID:266735@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270305T223000Z
 DTEND:20270307T000000Z
 SUMMARY:IOLS Sponsored by North Star District
 LOCATION:North Raleigh United Methodist Church\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1170
- 78\n\nIOLS\n\nIOLS\nSponsored by North Star District\nIntroduction to Out
- door Leader Skills (IOLS) is a hands-on course that provides Scouters wit
- h the confidence to take youth outdoors\, by utilizing the patrol method 
- of a Scout-led troop and teaching many of the practical outdoor skills on
- e needs to lead Scouts in the out of-doors. In addition\, the teaching me
- thods\, activities\, and games model the variety of teaching used in effe
- ctive and engaging Scouting programs.\nMarch 5-6\, 2027\nHeld at North Ra
- leigh United
+DESCRIPTION:REGISTER BY Fri Feb 19\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-117078\n\nIOLS\n\nIOLS\nSponsored b
+ y North Star District\nIntroduction to Outdoor Leader Skills (IOLS) is a 
+ hands-on course that provides Scouters with the confidence to take youth 
+ outdoors\, by utilizing the patrol method of a Scout-led troop and teachi
+ ng many of the practical outdoor skills one needs to lead Scouts in the o
+ ut of-doors. In addition\, the teaching methods\, activities\, and games 
+ model the variety of teaching used in effective and engaging Scouting pro
+ grams.\nMarch 5-6\, 2027\nHeld at North Raleigh United
 URL:https://global.scoutingevent.com/421-117078
 END:VEVENT
 BEGIN:VEVENT
 UID:232695@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270306T140000Z
 DTEND:20270306T170000Z
 SUMMARY:Cub Scout Open Program Spring – Morning
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1000
- 95\n\n\n\nCub Open Program & Shooting Sports Electives\nActivities\n: 3 S
- pecial Elective Adventures Archery\, BB Guns\, and Slingshots along with 
- Climbing\nProgram\n: AM Session 9 AM to 12 Noon / PM Session 1 PM to 4 PM
- \nCost\n: $20 Per Scout  (Registration is limited to 48 per session)\nSc
- outs\n: Lion Scouts do not shoot BB Guns. They will have an alternate act
- ivity. Tigers\, Bears\, Wolves Webelos & AOL Scouts will participate in A
- rchery\, BB’s and Slingshots.\nRequired\n: Please wear proper footwear 
- - closed toe shoe
+DESCRIPTION:REGISTER BY Tue Mar 2\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-100095\n\n\n\nCub Open Program & Sho
+ oting Sports Electives\nActivities\n: 3 Special Elective Adventures Arche
+ ry\, BB Guns\, and Slingshots along with Climbing\nProgram\n: AM Session 
+ 9 AM to 12 Noon / PM Session 1 PM to 4 PM\nCost\n: $20 Per Scout  (Regis
+ tration is limited to 48 per session)\nScouts\n: Lion Scouts do not shoot
+  BB Guns. They will have an alternate activity. Tigers\, Bears\, Wolves W
+ ebelos & AOL Scouts will participate in Archery\, BB’s and Slingshots.\
+ nRequired\n: Please wear proper footwear - closed toe shoe
 URL:https://global.scoutingevent.com/421-100095
 END:VEVENT
 BEGIN:VEVENT
 UID:259317@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270313T120000Z
 DTEND:20270313T220000Z
 SUMMARY:Carolina Commissioner College 2027
 LOCATION:Campbell University - Lundy-Fetterman Building\, Buies Creek\, No
  rth Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-ccc2
- 027\n\nCommissioner / University of Scouting\n\nCAROLINA COMMISSIONER COL
- LEGE\nHosted by Occoneechee\, Tuscarora\, and Cape Fear Councils\nSaturda
- y\, March 13\, 2027\nCommissioner College is Supplemental training that i
- s designed to enhance the basic skills needed for Commissioner Service. 
- Commissioner College is set up just like a tradional college where you c
- an earn a degree in Commissioner Science starting with Bachelors and con
- nuing with Masters\, and Doctorate degrees.\nWho should attend?\nYou! AL
- L Unit Leaders\, Commissioners\, or anyone who is int
+DESCRIPTION:REGISTER BY Sun Feb 28\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-ccc2027\n\nCommissioner / Universit
+ y of Scouting\n\nCAROLINA COMMISSIONER COLLEGE\nHosted by Occoneechee\, T
+ uscarora\, and Cape Fear Councils\nSaturday\, March 13\, 2027\nCommission
+ er College is Supplemental training that is designed to enhance the basi
+ c skills needed for Commissioner Service. Commissioner College is set up
+  just like a tradional college where you can earn a degree in Commissione
+ r Science starting with Bachelors and connuing with Masters\, and Docto
+ rate degrees.\nWho should attend?\nYou! ALL Unit Leaders\, Commissioners\
+ , or anyone who is int
 URL:https://global.scoutingevent.com/421-ccc2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271485@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270313T130000Z
 DTEND:20270314T210000Z
 SUMMARY:Tuscarora Council Wood Badge 15-424-27 – Weekend Two
@@ -413,61 +419,63 @@ URL:https://global.scoutingevent.com/424-woodbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:276254@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270314T163000Z
 DTEND:20270314T210000Z
 SUMMARY:Bike Rodeo - North Star District – Bike Rodeo
 LOCATION:Lake Crabtree County Park\, Morrisville\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1220
- 71\n\n\n\nJoin us for a bike rodeo!\nLake Crabtree County Park on March 1
- 4.\nThis event is for all Cub Scouts of all ages and levels. We are partn
- ering with the Wake County Public Health Safe Routes to School\, Oaks and
-  Spokes\, and Wake County Parks and Rec for this fantastic event.\nAll sc
- outs who attend will earn the bike adventure for their level.\nAOLs will 
- need to attend 12:30pm to 5pm as their adventure take more time to comple
- te.\nAll other Cub ranks and guests will be 1:30pm to 4:30pm.\nCost inclu
- des a t
+DESCRIPTION:REGISTER BY Sun Feb 21\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-122071\n\n\n\nJoin us for a bike ro
+ deo!\nLake Crabtree County Park on March 14.\nThis event is for all Cub S
+ couts of all ages and levels. We are partnering with the Wake County Publ
+ ic Health Safe Routes to School\, Oaks and Spokes\, and Wake County Parks
+  and Rec for this fantastic event.\nAll scouts who attend will earn the b
+ ike adventure for their level.\nAOLs will need to attend 12:30pm to 5pm a
+ s their adventure take more time to complete.\nAll other Cub ranks and gu
+ ests will be 1:30pm to 4:30pm.\nCost includes a t
 URL:https://global.scoutingevent.com/421-122071
 END:VEVENT
 BEGIN:VEVENT
 UID:281044@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270318T223000Z
 DTEND:20270319T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1245
- 97\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Mar 7\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124597\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124597
 END:VEVENT
 BEGIN:VEVENT
 UID:278647@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270319T230000Z
 DTEND:20270321T160000Z
 SUMMARY:Wilderness First Aid Training (Mar)
 LOCATION:Camp Reeves\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1233
- 77\n\nCPR / AED / First Aid\, Wilderness First Aid\n\nThis is an 18 hour 
- course starting promptly at 7:00pm on Friday and ending around Noon on Su
- nday\, Minimum age is 14 years\,\nThis course is designed for outdoor en
- thusiasts\, adventurers\, and anyone who enjoys spending time in remote o
- r rugged environments. This hands-on\, comprehensive course provides esse
- ntial skills and knowledge to respond effectively to medical emergencies 
- when professional help is not immediately available.\nThroughout the cour
- se\, participants will learn how to assess and manag
+DESCRIPTION:REGISTER BY Sun Feb 28\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-123377\n\nCPR / AED / First Aid\, W
+ ilderness First Aid\n\nThis is an 18 hour course starting promptly at 7:0
+ 0pm on Friday and ending around Noon on Sunday\, Minimum age is 14 years
+ \,\nThis course is designed for outdoor enthusiasts\, adventurers\, and a
+ nyone who enjoys spending time in remote or rugged environments. This han
+ ds-on\, comprehensive course provides essential skills and knowledge to r
+ espond effectively to medical emergencies when professional help is not i
+ mmediately available.\nThroughout the course\, participants will learn ho
+ w to assess and manag
 URL:https://global.scoutingevent.com/421-123377
 END:VEVENT
 BEGIN:VEVENT
 UID:232684@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270409T040000Z
 DTEND:20270412T035900Z
 SUMMARY:Leave No Trace (LNT) Training
@@ -485,501 +493,514 @@ URL:https://global.scoutingevent.com/421-100088
 END:VEVENT
 BEGIN:VEVENT
 UID:281058@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270415T223000Z
 DTEND:20270416T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 08\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Apr 4\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124608\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124608
 END:VEVENT
 BEGIN:VEVENT
 UID:278481@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270423T210000Z
 DTEND:20270425T140000Z
 SUMMARY:Spring Cuboree – Weekend Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Spri
- ngCuboree27\n\n\n\nThe Spring "Grand Prix" Cuboree is an exciting racing-
- themed activity for Cub Scouts and their family.\nThis is a premier exper
- ience that combines outdoor fun\, Scouting activities\, crafts\, campfire
- s\, games\, and fishing in a safe and family-friendly setting. Scouts enj
- oy a variety of traditional camp programs\, seasonal activities\, and opp
- ortunities to create lasting memories with friends and family while exper
- iencing the beauty of Camp Durant in the spring.\nHighlights include:\nRa
- nge and Target Act
+DESCRIPTION:REGISTER BY Sun Apr 11\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-SpringCuboree27\n\n\n\nThe Spring "
+ Grand Prix" Cuboree is an exciting racing-themed activity for Cub Scouts 
+ and their family.\nThis is a premier experience that combines outdoor fun
+ \, Scouting activities\, crafts\, campfires\, games\, and fishing in a sa
+ fe and family-friendly setting. Scouts enjoy a variety of traditional cam
+ p programs\, seasonal activities\, and opportunities to create lasting me
+ mories with friends and family while experiencing the beauty of Camp Dura
+ nt in the spring.\nHighlights include:\nRange and Target Act
 URL:https://global.scoutingevent.com/421-SpringCuboree27
 END:VEVENT
 BEGIN:VEVENT
 UID:232113@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270423T213000Z
 DTEND:20270425T140000Z
 SUMMARY:Council Spring Cuboree 2027 – Council Spring Cuboree
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nOcconeechee Council\nhttps://g
- lobal.scoutingevent.com/421-99780\n\n\n\nCome hang out "Down on the Farm"
-  at Camp Durant and learn all about the great Agricultual Community our s
- tate has to offer!\nAlong with some camp favorites like BBs\, Sling Shot\
- , Fishing\, Climbing\, and Campfire!\nIt will be a weekend full of fun!\n
- When & Where\nSave the Date\nCouncil Spring Cuboree\nCamp Durant\nFriday 
- 04-23-2027 5:30 PM ET to\nSunday 04-25-2027 10:00 AM ET\nMore Information
- \nMap of Event\nCoords: 35.3421553\, -79.5534724\n4637 Old Carthage Rd.\n
- Carthage\, North Carolina 28327\nPhone: 910-948-23
+DESCRIPTION:REGISTER BY Sun Apr 4\, 2027 11:59 PM\n\nNOTE: No longer liste
+ d on scoutingevent.com - registration may be closed. Confirm with the org
+ anizer.\n\nOcconeechee Council\nhttps://global.scoutingevent.com/421-9978
+ 0\n\n\n\nCome hang out "Down on the Farm" at Camp Durant and learn all ab
+ out the great Agricultual Community our state has to offer!\nAlong with s
+ ome camp favorites like BBs\, Sling Shot\, Fishing\, Climbing\, and Campf
+ ire!\nIt will be a weekend full of fun!\nWhen & Where\nSave the Date\nCou
+ ncil Spring Cuboree\nCamp Durant\nFriday 04-23-2027 5:30 PM ET to\nSunday
+  04-25-2027 10:00 AM ET\nMore Information\nMap of Event\nCoords: 35.34215
+ 53\, -79.5534724\n4637 Old Carthage Rd.\nCarthage\, North Carolina 28327\
+ nPhone: 910-948-23
 URL:https://global.scoutingevent.com/421-99780
 END:VEVENT
 BEGIN:VEVENT
 UID:278482@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270424T120000Z
 DTEND:20270425T010000Z
 SUMMARY:Spring Cuboree – Saturday Only Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Spri
- ngCuboree27\n\n\n\nThe Spring "Grand Prix" Cuboree is an exciting racing-
- themed activity for Cub Scouts and their family.\nThis is a premier exper
- ience that combines outdoor fun\, Scouting activities\, crafts\, campfire
- s\, games\, and fishing in a safe and family-friendly setting. Scouts enj
- oy a variety of traditional camp programs\, seasonal activities\, and opp
- ortunities to create lasting memories with friends and family while exper
- iencing the beauty of Camp Durant in the spring.\nHighlights include:\nRa
- nge and Target Act
+DESCRIPTION:REGISTER BY Sun Apr 11\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-SpringCuboree27\n\n\n\nThe Spring "
+ Grand Prix" Cuboree is an exciting racing-themed activity for Cub Scouts 
+ and their family.\nThis is a premier experience that combines outdoor fun
+ \, Scouting activities\, crafts\, campfires\, games\, and fishing in a sa
+ fe and family-friendly setting. Scouts enjoy a variety of traditional cam
+ p programs\, seasonal activities\, and opportunities to create lasting me
+ mories with friends and family while experiencing the beauty of Camp Dura
+ nt in the spring.\nHighlights include:\nRange and Target Act
 URL:https://global.scoutingevent.com/421-SpringCuboree27
 END:VEVENT
 BEGIN:VEVENT
 UID:268789@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270430T220000Z
 DTEND:20270501T233000Z
 SUMMARY:BALOO Hosted by North Star District
 LOCATION:Open Door Baptist Church \, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1181
- 63\n\nBALOO\n\nBasic Adult Leader Outdoor Orientation (BALOO) hosted by N
- orth Star District\nHeld\nApril 30 - May 1\, 2027\nat\nOpen Door Baptist 
- Church in Raleigh\n\, BALOO can help prepare any adult leader to guide th
- eir pack to safe & fun outdoor activities with an emphasis on the Cub Sco
- ut program requirements and safety guidelines.\nThere is a prerequisite o
- nline learning course that you must take prior to arriving for BALOO trai
- ning.\nThis 35 minute course can be accessed here:\nhttps://training.scou
- ting.org/learn
+DESCRIPTION:REGISTER BY Fri Apr 16\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-118163\n\nBALOO\n\nBasic Adult Lead
+ er Outdoor Orientation (BALOO) hosted by North Star District\nHeld\nApril
+  30 - May 1\, 2027\nat\nOpen Door Baptist Church in Raleigh\n\, BALOO can
+  help prepare any adult leader to guide their pack to safe & fun outdoor 
+ activities with an emphasis on the Cub Scout program requirements and saf
+ ety guidelines.\nThere is a prerequisite online learning course that you 
+ must take prior to arriving for BALOO training.\nThis 35 minute course ca
+ n be accessed here:\nhttps://training.scouting.org/learn
 URL:https://global.scoutingevent.com/421-118163
 END:VEVENT
 BEGIN:VEVENT
 UID:278651@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270501T130000Z
 DTEND:20270501T213000Z
 SUMMARY:Wilderness First Aid Training (Blended) [May]
 LOCATION:Aldersgate United Methodist Church - Family Life Center\, Durham\
  , North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1233
- 79\n\nCPR / AED / First Aid\, Wilderness First Aid\n\nThis is a blended c
- ourse which includes online sessions and an 8-hour evaluation session on-
- site. ALL parts must be successfully completed.\nThis course is designed 
- for outdoor enthusiasts\, adventurers\, and anyone who enjoys spending ti
- me in remote or rugged environments. This is a blended learning course wh
- ich includes an online portion as well as a hands-on evaluation.  You wi
- ll learn essential skills and knowledge to respond effectively to medical
-  emergencies when professional help is not imme
+DESCRIPTION:REGISTER BY Mon Apr 19\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-123379\n\nCPR / AED / First Aid\, W
+ ilderness First Aid\n\nThis is a blended course which includes online ses
+ sions and an 8-hour evaluation session on-site. ALL parts must be success
+ fully completed.\nThis course is designed for outdoor enthusiasts\, adven
+ turers\, and anyone who enjoys spending time in remote or rugged environm
+ ents. This is a blended learning course which includes an online portion 
+ as well as a hands-on evaluation.  You will learn essential skills and k
+ nowledge to respond effectively to medical emergencies when professional 
+ help is not imme
 URL:https://global.scoutingevent.com/421-123379
 END:VEVENT
 BEGIN:VEVENT
 UID:281045@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270520T223000Z
 DTEND:20270521T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1245
- 98\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun May 9\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124598\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124598
 END:VEVENT
 BEGIN:VEVENT
 UID:261855@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270617T170000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Adventure Cuboree 2027 – Cub Scout Summer Cuboree
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-CubS
- ummerCamp27\n\n\n\nGet ready for an unforgettable family adventure!\nAt C
- amp Durant’s Summer Adventure Camp\, Cub Scouts\, Webelos\, Arrow of Li
- ght Scouts\, and their families can enjoy exciting outdoor activities\, a
- quatic activities\, nature exploration\, target sports\, crafts\, and cam
- pfire programs in a welcoming Scouting environment. Make lasting memories
- \, try new adventures\, and experience the magic of camp together while b
- uilding friendships and confidence along the way. Join us for a summer ex
- perience your family w
+DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-CubSummerCamp27\n\n\n\nGet ready for
+  an unforgettable family adventure!\nAt Camp Durant’s Summer Adventure 
+ Camp\, Cub Scouts\, Webelos\, Arrow of Light Scouts\, and their families 
+ can enjoy exciting outdoor activities\, aquatic activities\, nature explo
+ ration\, target sports\, crafts\, and campfire programs in a welcoming Sc
+ outing environment. Make lasting memories\, try new adventures\, and expe
+ rience the magic of camp together while building friendships and confiden
+ ce along the way. Join us for a summer experience your family w
 URL:https://global.scoutingevent.com/421-CubSummerCamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:281061@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270617T223000Z
 DTEND:20270618T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 11\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124611\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124611
 END:VEVENT
 BEGIN:VEVENT
 UID:261789@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T170000Z
 DTEND:20270626T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 1 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Camp
- Durant27\n\nClimbing\n\nCamp Durant provides Scouts with a safe\, fun\, a
- nd challenging outdoor experience designed to build leadership\, confiden
- ce\, and lifelong friendships. Campers can choose from a wide range of pr
- ogram opportunities\, including merit badge classes\, aquatics\, climbing
- \, shooting sports\, ATV programs\, first-year camper\, STEM activities\,
-  outdoor skills\, rank advancement\, and specialized programs for both ne
- w and experienced Scouts. Through hands-on adventures\, patrol-based acti
- vities\, and unique camp-wide
+DESCRIPTION:REGISTER BY Sun Jun 13\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-CampDurant27\n\nClimbing\n\nCamp Du
+ rant provides Scouts with a safe\, fun\, and challenging outdoor experien
+ ce designed to build leadership\, confidence\, and lifelong friendships. 
+ Campers can choose from a wide range of program opportunities\, including
+  merit badge classes\, aquatics\, climbing\, shooting sports\, ATV progra
+ ms\, first-year camper\, STEM activities\, outdoor skills\, rank advancem
+ ent\, and specialized programs for both new and experienced Scouts. Throu
+ gh hands-on adventures\, patrol-based activities\, and unique camp-wide
 URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:267297@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 1 (June 20
   - 26)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 11:59 PM\n\nOld North State Counc
+ il\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summer
+  Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville\
+ , NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3:
+  July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 25
+  - 31\n*If the week you plan to attend camp is marked FULL\, please email
+  bud.harrelson@scouting.org sharing your situation with us before looking
+  elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Campsi
+ te Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:263603@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Camp Boddie Summer Camp 2027 – Week 1
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-ca
- mpboddie27\n\n\n\nSummer Camp at Camp Boddie\nEast Carolina Council | Sum
- mer 2027 4 Weekly Sessions (Sunday – Saturday): June 20 – July 17\, 2
- 027\nWeek 1: June 20 – June 26\, 2027\nWeek 2: June 27 – July 3\, 202
- 7\nWeek 3: July 4 – July 10\, 2027\nWeek 4: July 11 – July 17\, 2027\
- nGet ready for a week of high-energy adventure\, troop pride\, and nonsto
- p fun at Camp Boddie as the East Carolina Council presents Camp Boddie Sp
- irit Week for Summer 2027! Every single week from June 20 through July 17
-  transforms camp into a celebrat
+DESCRIPTION:REGISTER BY Mon May 31\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-campboddie27\n\n\n\nSummer Camp a
+ t Camp Boddie\nEast Carolina Council | Summer 2027 4 Weekly Sessions (Sun
+ day – Saturday): June 20 – July 17\, 2027\nWeek 1: June 20 – June 2
+ 6\, 2027\nWeek 2: June 27 – July 3\, 2027\nWeek 3: July 4 – July 10\,
+  2027\nWeek 4: July 11 – July 17\, 2027\nGet ready for a week of high-e
+ nergy adventure\, troop pride\, and nonstop fun at Camp Boddie as the Eas
+ t Carolina Council presents Camp Boddie Spirit Week for Summer 2027! Ever
+ y single week from June 20 through July 17 transforms camp into a celebra
+ t
 URL:https://global.scoutingevent.com/426-campboddie27
 END:VEVENT
 BEGIN:VEVENT
 UID:261790@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T170000Z
 DTEND:20270703T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 2 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Camp
- Durant27\n\nClimbing\n\nCamp Durant provides Scouts with a safe\, fun\, a
- nd challenging outdoor experience designed to build leadership\, confiden
- ce\, and lifelong friendships. Campers can choose from a wide range of pr
- ogram opportunities\, including merit badge classes\, aquatics\, climbing
- \, shooting sports\, ATV programs\, first-year camper\, STEM activities\,
-  outdoor skills\, rank advancement\, and specialized programs for both ne
- w and experienced Scouts. Through hands-on adventures\, patrol-based acti
- vities\, and unique camp-wide
+DESCRIPTION:REGISTER BY Sun Jun 20\, 2027 12:00 AM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-CampDurant27\n\nClimbing\n\nCamp Du
+ rant provides Scouts with a safe\, fun\, and challenging outdoor experien
+ ce designed to build leadership\, confidence\, and lifelong friendships. 
+ Campers can choose from a wide range of program opportunities\, including
+  merit badge classes\, aquatics\, climbing\, shooting sports\, ATV progra
+ ms\, first-year camper\, STEM activities\, outdoor skills\, rank advancem
+ ent\, and specialized programs for both new and experienced Scouts. Throu
+ gh hands-on adventures\, patrol-based activities\, and unique camp-wide
 URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:267298@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 2 (June 27
   - July 3)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Sun Jun 13\, 2027 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summe
+ r Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville
+ \, NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3
+ : July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 2
+ 5 - 31\n*If the week you plan to attend camp is marked FULL\, please emai
+ l bud.harrelson@scouting.org sharing your situation with us before lookin
+ g elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Camps
+ ite Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:263604@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:Camp Boddie Summer Camp 2027 – Week 2
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-ca
- mpboddie27\n\n\n\nSummer Camp at Camp Boddie\nEast Carolina Council | Sum
- mer 2027 4 Weekly Sessions (Sunday – Saturday): June 20 – July 17\, 2
- 027\nWeek 1: June 20 – June 26\, 2027\nWeek 2: June 27 – July 3\, 202
- 7\nWeek 3: July 4 – July 10\, 2027\nWeek 4: July 11 – July 17\, 2027\
- nGet ready for a week of high-energy adventure\, troop pride\, and nonsto
- p fun at Camp Boddie as the East Carolina Council presents Camp Boddie Sp
- irit Week for Summer 2027! Every single week from June 20 through July 17
-  transforms camp into a celebrat
+DESCRIPTION:REGISTER BY Mon May 31\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-campboddie27\n\n\n\nSummer Camp a
+ t Camp Boddie\nEast Carolina Council | Summer 2027 4 Weekly Sessions (Sun
+ day – Saturday): June 20 – July 17\, 2027\nWeek 1: June 20 – June 2
+ 6\, 2027\nWeek 2: June 27 – July 3\, 2027\nWeek 3: July 4 – July 10\,
+  2027\nWeek 4: July 11 – July 17\, 2027\nGet ready for a week of high-e
+ nergy adventure\, troop pride\, and nonstop fun at Camp Boddie as the Eas
+ t Carolina Council presents Camp Boddie Spirit Week for Summer 2027! Ever
+ y single week from June 20 through July 17 transforms camp into a celebra
+ t
 URL:https://global.scoutingevent.com/426-campboddie27
 END:VEVENT
 BEGIN:VEVENT
 UID:261791@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270704T160000Z
 DTEND:20270710T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 3 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Camp
- Durant27\n\nClimbing\n\nCamp Durant provides Scouts with a safe\, fun\, a
- nd challenging outdoor experience designed to build leadership\, confiden
- ce\, and lifelong friendships. Campers can choose from a wide range of pr
- ogram opportunities\, including merit badge classes\, aquatics\, climbing
- \, shooting sports\, ATV programs\, first-year camper\, STEM activities\,
-  outdoor skills\, rank advancement\, and specialized programs for both ne
- w and experienced Scouts. Through hands-on adventures\, patrol-based acti
- vities\, and unique camp-wide
+DESCRIPTION:REGISTER BY Sun Jun 27\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-CampDurant27\n\nClimbing\n\nCamp Du
+ rant provides Scouts with a safe\, fun\, and challenging outdoor experien
+ ce designed to build leadership\, confidence\, and lifelong friendships. 
+ Campers can choose from a wide range of program opportunities\, including
+  merit badge classes\, aquatics\, climbing\, shooting sports\, ATV progra
+ ms\, first-year camper\, STEM activities\, outdoor skills\, rank advancem
+ ent\, and specialized programs for both new and experienced Scouts. Throu
+ gh hands-on adventures\, patrol-based activities\, and unique camp-wide
 URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:267299@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270704T170000Z
 DTEND:20270710T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 3 (July 4 
  - 10)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Fri Jun 25\, 2027 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summe
+ r Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville
+ \, NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3
+ : July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 2
+ 5 - 31\n*If the week you plan to attend camp is marked FULL\, please emai
+ l bud.harrelson@scouting.org sharing your situation with us before lookin
+ g elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Camps
+ ite Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:263605@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270704T180000Z
 DTEND:20270710T140000Z
 SUMMARY:Camp Boddie Summer Camp 2027 – Week 3
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-ca
- mpboddie27\n\n\n\nSummer Camp at Camp Boddie\nEast Carolina Council | Sum
- mer 2027 4 Weekly Sessions (Sunday – Saturday): June 20 – July 17\, 2
- 027\nWeek 1: June 20 – June 26\, 2027\nWeek 2: June 27 – July 3\, 202
- 7\nWeek 3: July 4 – July 10\, 2027\nWeek 4: July 11 – July 17\, 2027\
- nGet ready for a week of high-energy adventure\, troop pride\, and nonsto
- p fun at Camp Boddie as the East Carolina Council presents Camp Boddie Sp
- irit Week for Summer 2027! Every single week from June 20 through July 17
-  transforms camp into a celebrat
+DESCRIPTION:REGISTER BY Mon May 31\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-campboddie27\n\n\n\nSummer Camp a
+ t Camp Boddie\nEast Carolina Council | Summer 2027 4 Weekly Sessions (Sun
+ day – Saturday): June 20 – July 17\, 2027\nWeek 1: June 20 – June 2
+ 6\, 2027\nWeek 2: June 27 – July 3\, 2027\nWeek 3: July 4 – July 10\,
+  2027\nWeek 4: July 11 – July 17\, 2027\nGet ready for a week of high-e
+ nergy adventure\, troop pride\, and nonstop fun at Camp Boddie as the Eas
+ t Carolina Council presents Camp Boddie Spirit Week for Summer 2027! Ever
+ y single week from June 20 through July 17 transforms camp into a celebra
+ t
 URL:https://global.scoutingevent.com/426-campboddie27
 END:VEVENT
 BEGIN:VEVENT
 UID:261792@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T160000Z
 DTEND:20270717T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 4 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Camp
- Durant27\n\nClimbing\n\nCamp Durant provides Scouts with a safe\, fun\, a
- nd challenging outdoor experience designed to build leadership\, confiden
- ce\, and lifelong friendships. Campers can choose from a wide range of pr
- ogram opportunities\, including merit badge classes\, aquatics\, climbing
- \, shooting sports\, ATV programs\, first-year camper\, STEM activities\,
-  outdoor skills\, rank advancement\, and specialized programs for both ne
- w and experienced Scouts. Through hands-on adventures\, patrol-based acti
- vities\, and unique camp-wide
+DESCRIPTION:REGISTER BY Sun Jul 4\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-CampDurant27\n\nClimbing\n\nCamp Dur
+ ant provides Scouts with a safe\, fun\, and challenging outdoor experienc
+ e designed to build leadership\, confidence\, and lifelong friendships. C
+ ampers can choose from a wide range of program opportunities\, including 
+ merit badge classes\, aquatics\, climbing\, shooting sports\, ATV program
+ s\, first-year camper\, STEM activities\, outdoor skills\, rank advanceme
+ nt\, and specialized programs for both new and experienced Scouts. Throug
+ h hands-on adventures\, patrol-based activities\, and unique camp-wide
 URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:267300@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 4 (July 11
   - 17)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Sun Jun 27\, 2027 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summe
+ r Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville
+ \, NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3
+ : July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 2
+ 5 - 31\n*If the week you plan to attend camp is marked FULL\, please emai
+ l bud.harrelson@scouting.org sharing your situation with us before lookin
+ g elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Camps
+ ite Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268515@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:Camp Boddie Summer Camp 2027 – Week 4
 LOCATION:Camp Boddie\, Blounts Creek\, North Carolina
-DESCRIPTION:East Carolina Council\nhttps://global.scoutingevent.com/426-ca
- mpboddie27\n\n\n\nSummer Camp at Camp Boddie\nEast Carolina Council | Sum
- mer 2027 4 Weekly Sessions (Sunday – Saturday): June 20 – July 17\, 2
- 027\nWeek 1: June 20 – June 26\, 2027\nWeek 2: June 27 – July 3\, 202
- 7\nWeek 3: July 4 – July 10\, 2027\nWeek 4: July 11 – July 17\, 2027\
- nGet ready for a week of high-energy adventure\, troop pride\, and nonsto
- p fun at Camp Boddie as the East Carolina Council presents Camp Boddie Sp
- irit Week for Summer 2027! Every single week from June 20 through July 17
-  transforms camp into a celebrat
+DESCRIPTION:REGISTER BY Mon May 31\, 2027 11:59 PM\n\nEast Carolina Counci
+ l\nhttps://global.scoutingevent.com/426-campboddie27\n\n\n\nSummer Camp a
+ t Camp Boddie\nEast Carolina Council | Summer 2027 4 Weekly Sessions (Sun
+ day – Saturday): June 20 – July 17\, 2027\nWeek 1: June 20 – June 2
+ 6\, 2027\nWeek 2: June 27 – July 3\, 2027\nWeek 3: July 4 – July 10\,
+  2027\nWeek 4: July 11 – July 17\, 2027\nGet ready for a week of high-e
+ nergy adventure\, troop pride\, and nonstop fun at Camp Boddie as the Eas
+ t Carolina Council presents Camp Boddie Spirit Week for Summer 2027! Ever
+ y single week from June 20 through July 17 transforms camp into a celebra
+ t
 URL:https://global.scoutingevent.com/426-campboddie27
 END:VEVENT
 BEGIN:VEVENT
 UID:281050@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270715T223000Z
 DTEND:20270716T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 02\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Jul 4\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124602\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124602
 END:VEVENT
 BEGIN:VEVENT
 UID:267301@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 5 (July 18
   - 24)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Sun Jul 4\, 2027 11:59 PM\n\nOld North State Counc
+ il\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summer
+  Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville\
+ , NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3:
+  July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 25
+  - 31\n*If the week you plan to attend camp is marked FULL\, please email
+  bud.harrelson@scouting.org sharing your situation with us before looking
+  elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Campsi
+ te Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267302@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270725T170000Z
 DTEND:20270731T140000Z
 SUMMARY:Summer Camp at Cherokee Scout Reservation 2027 – Week 6 (July 25
   - 31)
 LOCATION:Cherokee Scout Reservation\, Yanceyville\, North Carolina
-DESCRIPTION:Old North State Council\nhttps://global.scoutingevent.com/070-
- csrsummer2027\n\n\n\n2027 Summer Camp\nCherokee Scout Reservation\n3296 B
- oy Scout Camp Road\nYanceyville\, NC\n2027 Dates\nWeek 1: June 20 - 26\nW
- eek 2: June 27 - July 3\nWeek 3: July 4 - 10\nWeek 4: July 11 - 17\nWeek 
- 5: July 18 - 24\nWeek 6: July 25 - 31\n*If the week you plan to attend ca
- mp is marked FULL\, please email bud.harrelson@scouting.org sharing your 
- situation with us before looking elsewhere.\nSummer Camp 2027 Campsite Re
- servation Chart\nView the Campsite Reservation Chart to see which campsit
- es are available by week.
+DESCRIPTION:REGISTER BY Sun Jul 11\, 2027 11:59 PM\n\nOld North State Coun
+ cil\nhttps://global.scoutingevent.com/070-csrsummer2027\n\n\n\n2027 Summe
+ r Camp\nCherokee Scout Reservation\n3296 Boy Scout Camp Road\nYanceyville
+ \, NC\n2027 Dates\nWeek 1: June 20 - 26\nWeek 2: June 27 - July 3\nWeek 3
+ : July 4 - 10\nWeek 4: July 11 - 17\nWeek 5: July 18 - 24\nWeek 6: July 2
+ 5 - 31\n*If the week you plan to attend camp is marked FULL\, please emai
+ l bud.harrelson@scouting.org sharing your situation with us before lookin
+ g elsewhere.\nSummer Camp 2027 Campsite Reservation Chart\nView the Camps
+ ite Reservation Chart to see which campsites are available by week.
 URL:https://global.scoutingevent.com/070-csrsummer2027
 END:VEVENT
 BEGIN:VEVENT
 UID:281062@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270819T223000Z
 DTEND:20270820T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 12\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Aug 8\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124612\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124612
 END:VEVENT
 BEGIN:VEVENT
 UID:274479@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270910T110000Z
 DTEND:20270912T220000Z
 SUMMARY:Wood Badge - 15-421-27 – Weekend 1
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Wood
- Badge1542127\n\nWood Badge\n\nAdapt\, Build\, Connect.\nAt Wood Badge we 
- want you to:\nAdapt your leadership to serve today's youth.\nBuild pract
- ical skills and dynamic programs.\nConnect with a network of passionate 
- scouters.\nIt's as easy as A B C - Adapt for today\, Build for tomorrow\,
-  Connect for life.\nThe Occoneechee Council Wood Badge training is a five
- -day course held over two weekends at Camp Durant.\nYou must attend both 
- weekends to successfully complete the course.\nThis year's Wood Badge cou
- rse will be held Sept. 10-12\, 202
+DESCRIPTION:REGISTER BY Thu Sep 9\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-WoodBadge1542127\n\nWood Badge\n\nAd
+ apt\, Build\, Connect.\nAt Wood Badge we want you to:\nAdapt your leaders
+ hip to serve today's youth.\nBuild practical skills and dynamic programs
+ .\nConnect with a network of passionate scouters.\nIt's as easy as A B C
+  - Adapt for today\, Build for tomorrow\, Connect for life.\nThe Occoneec
+ hee Council Wood Badge training is a five-day course held over two weeken
+ ds at Camp Durant.\nYou must attend both weekends to successfully complet
+ e the course.\nThis year's Wood Badge course will be held Sept. 10-12\, 2
+ 02
 URL:https://global.scoutingevent.com/421-WoodBadge1542127
 END:VEVENT
 BEGIN:VEVENT
 UID:281051@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20270916T223000Z
 DTEND:20270917T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 03\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Sep 5\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124603\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124603
 END:VEVENT
 BEGIN:VEVENT
 UID:274480@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271002T110000Z
 DTEND:20271003T220000Z
 SUMMARY:Wood Badge - 15-421-27 – Weekend 2
@@ -997,60 +1018,63 @@ URL:https://global.scoutingevent.com/421-WoodBadge1542127
 END:VEVENT
 BEGIN:VEVENT
 UID:278654@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271002T130000Z
 DTEND:20271002T213000Z
 SUMMARY:Wilderness First Aid Training (Blended) [Oct]
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1233
- 82\n\nCPR / AED / First Aid\, Wilderness First Aid\n\nThis is a blended c
- ourse which includes online sessions and an 8-hour evaluation session on-
- site. ALL parts must be successfully completed.\nThis course is designed 
- for outdoor enthusiasts\, adventurers\, and anyone who enjoys spending ti
- me in remote or rugged environments. This is a blended learning course wh
- ich includes an online portion as well as a hands-on evaluation.  You wi
- ll learn essential skills and knowledge to respond effectively to medical
-  emergencies when professional help is not imme
+DESCRIPTION:REGISTER BY Sun Sep 19\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-123382\n\nCPR / AED / First Aid\, W
+ ilderness First Aid\n\nThis is a blended course which includes online ses
+ sions and an 8-hour evaluation session on-site. ALL parts must be success
+ fully completed.\nThis course is designed for outdoor enthusiasts\, adven
+ turers\, and anyone who enjoys spending time in remote or rugged environm
+ ents. This is a blended learning course which includes an online portion 
+ as well as a hands-on evaluation.  You will learn essential skills and k
+ nowledge to respond effectively to medical emergencies when professional 
+ help is not imme
 URL:https://global.scoutingevent.com/421-123382
 END:VEVENT
 BEGIN:VEVENT
 UID:272368@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271008T210000Z
 DTEND:20271010T140000Z
 SUMMARY:2027 Eno River / Sandhills Fall Camporee
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1201
- 10\n\n\n\nSave the Date!\nEno River and Sandhills Distrcts are joining fo
- rces for a scout camporee at Camp Durant!\nWhen & Where\nSave the Date\nC
- amp Durant\nFriday 10-08-2027 5:00 PM ET to\nSunday 10-10-2027 10:00 AM E
- T\nLimit One Registration Per Unit\nMore Information\nMap of Event\nCoord
- s: 35.3421553\, -79.5534724\n4637 Old Carthage Rd.\nCarthage\, North Caro
- lina 28327\nPhone: 910-948-2382\nRegistration Closes:\n&nbsp10-08-2027 12
- :00 AM\nContact\nAttachments\nMedical Form AB
+DESCRIPTION:REGISTER BY Fri Oct 8\, 2027 12:00 AM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-120110\n\n\n\nSave the Date!\nEno Ri
+ ver and Sandhills Distrcts are joining forces for a scout camporee at Cam
+ p Durant!\nWhen & Where\nSave the Date\nCamp Durant\nFriday 10-08-2027 5:
+ 00 PM ET to\nSunday 10-10-2027 10:00 AM ET\nLimit One Registration Per Un
+ it\nMore Information\nMap of Event\nCoords: 35.3421553\, -79.5534724\n463
+ 7 Old Carthage Rd.\nCarthage\, North Carolina 28327\nPhone: 910-948-2382\
+ nRegistration Closes:\n&nbsp10-08-2027 12:00 AM\nContact\nAttachments\nMe
+ dical Form AB
 URL:https://global.scoutingevent.com/421-120110
 END:VEVENT
 BEGIN:VEVENT
 UID:281063@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271021T223000Z
 DTEND:20271022T003000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 13\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Oct 10\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-124613\n\nCPR / AED / First Aid\, S
+ afeguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course c
+ ombines 8 hours of online instruction with 2 hours of hands-on practice t
+ o equip participants with essential life-saving skills. The online portio
+ n covers key concepts in emergency response\, CPR techniques\, and the us
+ e of an Automated External Defibrillator (AED)\, while the hands-on sessi
+ on provides practical experience to ensure confidence in real-life situat
+ ions. Ideal for individuals seeking certification\, this course prepares 
+ you to respond effecti
 URL:https://global.scoutingevent.com/421-124613
 END:VEVENT
 BEGIN:VEVENT
 UID:232685@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271022T040000Z
 DTEND:20271025T035900Z
 SUMMARY:Leave No Trace (LNT) Training
@@ -1068,43 +1092,43 @@ URL:https://global.scoutingevent.com/421-100089
 END:VEVENT
 BEGIN:VEVENT
 UID:273647@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271022T200000Z
 DTEND:20271024T143000Z
 SUMMARY:Cub Scout Spookoree 2027 – Weekend Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Sppo
- koree27\n\n\n\nThe Spook-O-Ree is a premier fall camping adventure for Cu
- b Scouts and their families.\nThis exciting Halloween-themed weekend comb
- ines outdoor fun\, Scouting activities\, costumes\, campfires\, games\, a
- nd just the right amount of spooky excitement in a safe and family-friend
- ly setting. Scouts will enjoy a variety of traditional camp programs\, se
- asonal activities\, and opportunities to create lasting memories with fri
- ends and family while experiencing the beauty of Camp Durant in the fall.
- \nHighlights 
+DESCRIPTION:REGISTER BY Sun Oct 10\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-Sppokoree27\n\n\n\nThe Spook-O-Ree 
+ is a premier fall camping adventure for Cub Scouts and their families.\nT
+ his exciting Halloween-themed weekend combines outdoor fun\, Scouting act
+ ivities\, costumes\, campfires\, games\, and just the right amount of spo
+ oky excitement in a safe and family-friendly setting. Scouts will enjoy a
+  variety of traditional camp programs\, seasonal activities\, and opportu
+ nities to create lasting memories with friends and family while experienc
+ ing the beauty of Camp Durant in the fall.\nHighlights 
 URL:https://global.scoutingevent.com/421-Sppokoree27
 END:VEVENT
 BEGIN:VEVENT
 UID:273648@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271023T120000Z
 DTEND:20271024T010000Z
 SUMMARY:Cub Scout Spookoree 2027 – Saturday Only Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Sppo
- koree27\n\n\n\nThe Spook-O-Ree is a premier fall camping adventure for Cu
- b Scouts and their families.\nThis exciting Halloween-themed weekend comb
- ines outdoor fun\, Scouting activities\, costumes\, campfires\, games\, a
- nd just the right amount of spooky excitement in a safe and family-friend
- ly setting. Scouts will enjoy a variety of traditional camp programs\, se
- asonal activities\, and opportunities to create lasting memories with fri
- ends and family while experiencing the beauty of Camp Durant in the fall.
- \nHighlights 
+DESCRIPTION:REGISTER BY Sun Oct 10\, 2027 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-Sppokoree27\n\n\n\nThe Spook-O-Ree 
+ is a premier fall camping adventure for Cub Scouts and their families.\nT
+ his exciting Halloween-themed weekend combines outdoor fun\, Scouting act
+ ivities\, costumes\, campfires\, games\, and just the right amount of spo
+ oky excitement in a safe and family-friendly setting. Scouts will enjoy a
+  variety of traditional camp programs\, seasonal activities\, and opportu
+ nities to create lasting memories with friends and family while experienc
+ ing the beauty of Camp Durant in the fall.\nHighlights 
 URL:https://global.scoutingevent.com/421-Sppokoree27
 END:VEVENT
 BEGIN:VEVENT
 UID:232115@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271106T120000Z
 DTEND:20271106T200000Z
 SUMMARY:University of Scouting
@@ -1120,115 +1144,117 @@ URL:https://global.scoutingevent.com/421-99782
 END:VEVENT
 BEGIN:VEVENT
 UID:232689@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271113T140000Z
 DTEND:20271113T170000Z
 SUMMARY:Cub Scout Open Program Fall – Morning
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1000
- 93\n\n\n\nProgram\n: AM Session 9 AM to 12 Noon / PM Session 1 PM to 4 PM
- \nCost\n: $20 Per Scout  (Registration is limited to 48 per session)\nRe
- quired\n: Please wear proper footwear - closed toe shoes are required. Ac
- tivity uniform is dress for the day. Please wear weather appropriate gear
- .\nContact\nWhen & Where\nSave the Date\nMorning\nCamp Durant\nSaturday 1
- 1-13-2027\n9:00 AM ET to 12:00 PM ET\nMore Information\nMap of Session\nC
- oords: 35.3421553\, -79.5534724\n4637 Old Carthage Rd.\nCarthage\, North 
- Carolina 28327\nPhon
+DESCRIPTION:REGISTER BY Tue Nov 9\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-100093\n\n\n\nProgram\n: AM Session 
+ 9 AM to 12 Noon / PM Session 1 PM to 4 PM\nCost\n: $20 Per Scout  (Regis
+ tration is limited to 48 per session)\nRequired\n: Please wear proper foo
+ twear - closed toe shoes are required. Activity uniform is dress for the 
+ day. Please wear weather appropriate gear.\nContact\nWhen & Where\nSave t
+ he Date\nMorning\nCamp Durant\nSaturday 11-13-2027\n9:00 AM ET to 12:00 P
+ M ET\nMore Information\nMap of Session\nCoords: 35.3421553\, -79.5534724\
+ n4637 Old Carthage Rd.\nCarthage\, North Carolina 28327\nPhon
 URL:https://global.scoutingevent.com/421-100093
 END:VEVENT
 BEGIN:VEVENT
 UID:281052@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271118T233000Z
 DTEND:20271119T013000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Occoneechee Council Service Center\, Raleigh\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 04\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Nov 7\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124604\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124604
 END:VEVENT
 BEGIN:VEVENT
 UID:281064@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20271216T233000Z
 DTEND:20271217T013000Z
 SUMMARY:First Aid\, CPR\, AED – Blended Learning
 LOCATION:Aldersgate United Methodist Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1246
- 14\n\nCPR / AED / First Aid\, Safeguarding Youth / YPT\n\nThis hybrid Fir
- st Aid\, CPR\, and AED course combines 8 hours of online instruction with
-  2 hours of hands-on practice to equip participants with essential life-s
- aving skills. The online portion covers key concepts in emergency respons
- e\, CPR techniques\, and the use of an Automated External Defibrillator (
- AED)\, while the hands-on session provides practical experience to ensure
-  confidence in real-life situations. Ideal for individuals seeking certif
- ication\, this course prepares you to respond effecti
+DESCRIPTION:REGISTER BY Sun Dec 5\, 2027 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-124614\n\nCPR / AED / First Aid\, Sa
+ feguarding Youth / YPT\n\nThis hybrid First Aid\, CPR\, and AED course co
+ mbines 8 hours of online instruction with 2 hours of hands-on practice to
+  equip participants with essential life-saving skills. The online portion
+  covers key concepts in emergency response\, CPR techniques\, and the use
+  of an Automated External Defibrillator (AED)\, while the hands-on sessio
+ n provides practical experience to ensure confidence in real-life situati
+ ons. Ideal for individuals seeking certification\, this course prepares y
+ ou to respond effecti
 URL:https://global.scoutingevent.com/421-124614
 END:VEVENT
 BEGIN:VEVENT
 UID:261893@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280114T140000Z
 DTEND:20280116T170000Z
 SUMMARY:2028 Winter Blast
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1144
- 62\n\n\n\nGet ready for an unforgettable weekend of cold-weather adventur
- e! Camp Durant is gearing up for another epic experience\, packed with ch
- allenging merit badge classes\, the famous Polar Bear Splash\, and plenty
-  of camaraderie around the campfire. Whether Scouts are working on a new 
- badge or braving the icy plunge\, there’s no shortage of stories waitin
- g to be made at Durant this winter.\nSee you at Camp Durant for a weekend
-  of fun\, learning\, and adventure!\nWhen & Where\nSave the Date\nCamp Du
- rant\nFriday
+DESCRIPTION:REGISTER BY Wed Jan 12\, 2028 12:00 AM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-114462\n\n\n\nGet ready for an unfo
+ rgettable weekend of cold-weather adventure! Camp Durant is gearing up fo
+ r another epic experience\, packed with challenging merit badge classes\,
+  the famous Polar Bear Splash\, and plenty of camaraderie around the camp
+ fire. Whether Scouts are working on a new badge or braving the icy plunge
+ \, there’s no shortage of stories waiting to be made at Durant this win
+ ter.\nSee you at Camp Durant for a weekend of fun\, learning\, and advent
+ ure!\nWhen & Where\nSave the Date\nCamp Durant\nFriday
 URL:https://global.scoutingevent.com/421-114462
 END:VEVENT
 BEGIN:VEVENT
 UID:246241@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280219T130000Z
 DTEND:20280219T213000Z
 SUMMARY:Trainers EDGE (Train the Trainer Series\, part 2)
 LOCATION:Westminster Presbyterian Church\, Durham\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1070
- 22\n\nNYLT\, Wood Badge\n\nTrained leaders provide better programs for th
- e young men and women they serve in their units.  The purpose of the Tra
- iner's EDGE course is to provide and develop the platform skills of a tra
- iner.  It is meant to supplement the practice offered trhough Wood Badge
-  and NYLT (National Youth Leadership Training) staff development\, with a
-  focus on the participant\, while raising the level of skill a trainer br
- ings to the staff experience.  This course is inteded to "train the trai
- ner" in behaviors and
+DESCRIPTION:REGISTER BY Wed Feb 16\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-107022\n\nNYLT\, Wood Badge\n\nTrai
+ ned leaders provide better programs for the young men and women they serv
+ e in their units.  The purpose of the Trainer's EDGE course is to provid
+ e and develop the platform skills of a trainer.  It is meant to suppleme
+ nt the practice offered trhough Wood Badge and NYLT (National Youth Leade
+ rship Training) staff development\, with a focus on the participant\, whi
+ le raising the level of skill a trainer brings to the staff experience. 
+  This course is inteded to "train the trainer" in behaviors and
 URL:https://global.scoutingevent.com/421-107022
 END:VEVENT
 BEGIN:VEVENT
 UID:261839@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280304T140000Z
 DTEND:20280304T170000Z
 SUMMARY:Cub Scout Open Program Spring – Morning
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1144
- 25\n\n\n\nCub Open Program & Shooting Sports Electives\nActivities\n: 3 S
- pecial Elective Adventures Archery\, BB Guns\, and Slingshots along with 
- Climbing\nProgram\n: AM Session 9 AM to 12 Noon / PM Session 1 PM to 4 PM
- \nCost\n: $20 Per Scout  (Registration is limited to 48 per session)\nSc
- outs\n: Lion Scouts do not shoot BB Guns. They will have an alternate act
- ivity. Tigers\, Bears\, Wolves Webelos & AOL Scouts will participate in A
- rchery\, BB’s and Slingshots.\nRequired\n: Please wear proper footwear 
- - closed toe shoe
+DESCRIPTION:REGISTER BY Tue Feb 29\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-114425\n\n\n\nCub Open Program & Sh
+ ooting Sports Electives\nActivities\n: 3 Special Elective Adventures Arch
+ ery\, BB Guns\, and Slingshots along with Climbing\nProgram\n: AM Session
+  9 AM to 12 Noon / PM Session 1 PM to 4 PM\nCost\n: $20 Per Scout  (Regi
+ stration is limited to 48 per session)\nScouts\n: Lion Scouts do not shoo
+ t BB Guns. They will have an alternate activity. Tigers\, Bears\, Wolves 
+ Webelos & AOL Scouts will participate in Archery\, BB’s and Slingshots.
+ \nRequired\n: Please wear proper footwear - closed toe shoe
 URL:https://global.scoutingevent.com/421-114425
 END:VEVENT
 BEGIN:VEVENT
 UID:261848@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280407T040000Z
 DTEND:20280410T035900Z
 SUMMARY:Leave No Trace (LNT) Training
@@ -1246,114 +1272,115 @@ URL:https://global.scoutingevent.com/421-114428
 END:VEVENT
 BEGIN:VEVENT
 UID:261853@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280421T213000Z
 DTEND:20280423T140000Z
 SUMMARY:Council Spring Cuboree 2028 – Council Spring Cuboree
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1144
- 33\n\n\n\nCub Scout Spring Cuboree is fun for the whole family.  Check b
- ack for details.\nWhen & Where\nSave the Date\nCouncil Spring Cuboree\nCa
- mp Durant\nFriday 04-21-2028 5:30 PM ET to\nSunday 04-23-2028 10:00 AM ET
- \nMore Information\nMap of Event\nCoords: 35.3421553\, -79.5534724\n4637 
- Old Carthage Rd.\nCarthage\, North Carolina 28327\nPhone: 910-948-2382\nR
- egistration Closes:\n&nbsp04-02-2028 11:59 PM\nContact
+DESCRIPTION:REGISTER BY Sun Apr 2\, 2028 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-114433\n\n\n\nCub Scout Spring Cubor
+ ee is fun for the whole family.  Check back for details.\nWhen & Where\n
+ Save the Date\nCouncil Spring Cuboree\nCamp Durant\nFriday 04-21-2028 5:3
+ 0 PM ET to\nSunday 04-23-2028 10:00 AM ET\nMore Information\nMap of Event
+ \nCoords: 35.3421553\, -79.5534724\n4637 Old Carthage Rd.\nCarthage\, Nor
+ th Carolina 28327\nPhone: 910-948-2382\nRegistration Closes:\n&nbsp04-02-
+ 2028 11:59 PM\nContact
 URL:https://global.scoutingevent.com/421-114433
 END:VEVENT
 BEGIN:VEVENT
 UID:261797@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280618T170000Z
 DTEND:20280624T130000Z
 SUMMARY:Summer Camp 2028 at Camp Durant – Week 1 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1143
- 93\n\n\n\nSummer Camp at Camp Durant offers an unforgettable outdoor expe
- rience where campers build confidence\, friendships\, and lifelong memori
- es. Nestled in nature\, campers enjoy hands-on adventures like swimming\,
-  hiking\, crafts\, and team-building activities in a safe\, supportive en
- vironment. Guided by caring staff\, each week inspires fun\, personal gro
- wth\, and a deeper connection to the outdoors.\nCheck back for more infor
- mation.\nwww.CampDurant.com\nContact\nWhen & Where\nSave the Date\nWeek 1
-  - Scouts BSA\nC
+DESCRIPTION:REGISTER BY Sun Jun 11\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-114393\n\n\n\nSummer Camp at Camp D
+ urant offers an unforgettable outdoor experience where campers build conf
+ idence\, friendships\, and lifelong memories. Nestled in nature\, campers
+  enjoy hands-on adventures like swimming\, hiking\, crafts\, and team-bui
+ lding activities in a safe\, supportive environment. Guided by caring sta
+ ff\, each week inspires fun\, personal growth\, and a deeper connection t
+ o the outdoors.\nCheck back for more information.\nwww.CampDurant.com\nCo
+ ntact\nWhen & Where\nSave the Date\nWeek 1 - Scouts BSA\nC
 URL:https://global.scoutingevent.com/421-114393
 END:VEVENT
 BEGIN:VEVENT
 UID:261798@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280625T170000Z
 DTEND:20280701T130000Z
 SUMMARY:Summer Camp 2028 at Camp Durant – Week 2 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1143
- 93\n\n\n\nSummer Camp at Camp Durant offers an unforgettable outdoor expe
- rience where campers build confidence\, friendships\, and lifelong memori
- es. Nestled in nature\, campers enjoy hands-on adventures like swimming\,
-  hiking\, crafts\, and team-building activities in a safe\, supportive en
- vironment. Guided by caring staff\, each week inspires fun\, personal gro
- wth\, and a deeper connection to the outdoors.\nCheck back for more infor
- mation.\nwww.CampDurant.com\nContact\nWhen & Where\nSave the Date\nWeek 1
-  - Scouts BSA\nC
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-114393\n\n\n\nSummer Camp at Camp D
+ urant offers an unforgettable outdoor experience where campers build conf
+ idence\, friendships\, and lifelong memories. Nestled in nature\, campers
+  enjoy hands-on adventures like swimming\, hiking\, crafts\, and team-bui
+ lding activities in a safe\, supportive environment. Guided by caring sta
+ ff\, each week inspires fun\, personal growth\, and a deeper connection t
+ o the outdoors.\nCheck back for more information.\nwww.CampDurant.com\nCo
+ ntact\nWhen & Where\nSave the Date\nWeek 1 - Scouts BSA\nC
 URL:https://global.scoutingevent.com/421-114393
 END:VEVENT
 BEGIN:VEVENT
 UID:261799@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280702T160000Z
 DTEND:20280708T130000Z
 SUMMARY:Summer Camp 2028 at Camp Durant – Week 3 - Scouts BSA & Venturin
  g
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1143
- 93\n\n\n\nSummer Camp at Camp Durant offers an unforgettable outdoor expe
- rience where campers build confidence\, friendships\, and lifelong memori
- es. Nestled in nature\, campers enjoy hands-on adventures like swimming\,
-  hiking\, crafts\, and team-building activities in a safe\, supportive en
- vironment. Guided by caring staff\, each week inspires fun\, personal gro
- wth\, and a deeper connection to the outdoors.\nCheck back for more infor
- mation.\nwww.CampDurant.com\nContact\nWhen & Where\nSave the Date\nWeek 1
-  - Scouts BSA\nC
+DESCRIPTION:REGISTER BY Sun Jun 25\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-114393\n\n\n\nSummer Camp at Camp D
+ urant offers an unforgettable outdoor experience where campers build conf
+ idence\, friendships\, and lifelong memories. Nestled in nature\, campers
+  enjoy hands-on adventures like swimming\, hiking\, crafts\, and team-bui
+ lding activities in a safe\, supportive environment. Guided by caring sta
+ ff\, each week inspires fun\, personal growth\, and a deeper connection t
+ o the outdoors.\nCheck back for more information.\nwww.CampDurant.com\nCo
+ ntact\nWhen & Where\nSave the Date\nWeek 1 - Scouts BSA\nC
 URL:https://global.scoutingevent.com/421-114393
 END:VEVENT
 BEGIN:VEVENT
 UID:261800@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280709T160000Z
 DTEND:20280715T130000Z
 SUMMARY:Summer Camp 2028 at Camp Durant – Week 4 - Scouts BSA
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1143
- 93\n\n\n\nSummer Camp at Camp Durant offers an unforgettable outdoor expe
- rience where campers build confidence\, friendships\, and lifelong memori
- es. Nestled in nature\, campers enjoy hands-on adventures like swimming\,
-  hiking\, crafts\, and team-building activities in a safe\, supportive en
- vironment. Guided by caring staff\, each week inspires fun\, personal gro
- wth\, and a deeper connection to the outdoors.\nCheck back for more infor
- mation.\nwww.CampDurant.com\nContact\nWhen & Where\nSave the Date\nWeek 1
-  - Scouts BSA\nC
+DESCRIPTION:REGISTER BY Sun Jul 2\, 2028 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-114393\n\n\n\nSummer Camp at Camp Du
+ rant offers an unforgettable outdoor experience where campers build confi
+ dence\, friendships\, and lifelong memories. Nestled in nature\, campers 
+ enjoy hands-on adventures like swimming\, hiking\, crafts\, and team-buil
+ ding activities in a safe\, supportive environment. Guided by caring staf
+ f\, each week inspires fun\, personal growth\, and a deeper connection to
+  the outdoors.\nCheck back for more information.\nwww.CampDurant.com\nCon
+ tact\nWhen & Where\nSave the Date\nWeek 1 - Scouts BSA\nC
 URL:https://global.scoutingevent.com/421-114393
 END:VEVENT
 BEGIN:VEVENT
 UID:261862@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280908T110000Z
 DTEND:20280910T220000Z
 SUMMARY:Wood Badge 2028 – Weekend 1
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1144
- 40\n\nWood Badge\n\nThe Occoneechee Council Wood Badge training is a five
- -day course held over two weekends at Camp Durant.\nYou must attend both 
- weekends to successfully complete the course.\nAre you an adult who wants
-  to lead the way\, inspire youth\, and finally understand why Scouting do
- es things the way it does?\nThen you need Wood Badge!\nWhat’s Wood Badg
- e?\nOnly the ultimate adult leadership adventure in Scouting! It’s 5 da
- ys of hands-on team-building\, communication\, and leadership training th
- at’ll level up your sk
+DESCRIPTION:REGISTER BY Thu Sep 7\, 2028 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-114440\n\nWood Badge\n\nThe Occoneec
+ hee Council Wood Badge training is a five-day course held over two weeken
+ ds at Camp Durant.\nYou must attend both weekends to successfully complet
+ e the course.\nAre you an adult who wants to lead the way\, inspire youth
+ \, and finally understand why Scouting does things the way it does?\nThen
+  you need Wood Badge!\nWhat’s Wood Badge?\nOnly the ultimate adult lead
+ ership adventure in Scouting! It’s 5 days of hands-on team-building\, c
+ ommunication\, and leadership training that’ll level up your sk
 URL:https://global.scoutingevent.com/421-114440
 END:VEVENT
 BEGIN:VEVENT
 UID:261863@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20280930T110000Z
 DTEND:20281001T220000Z
 SUMMARY:Wood Badge 2028 – Weekend 2
@@ -1371,7 +1398,7 @@ URL:https://global.scoutingevent.com/421-114440
 END:VEVENT
 BEGIN:VEVENT
 UID:261849@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20281020T040000Z
 DTEND:20281023T035900Z
 SUMMARY:Leave No Trace (LNT) Training
@@ -1389,43 +1416,43 @@ URL:https://global.scoutingevent.com/421-114429
 END:VEVENT
 BEGIN:VEVENT
 UID:273650@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20281027T200000Z
 DTEND:20281029T143000Z
 SUMMARY:Cub Scout Spookoree 2028 – Weekend Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Spoo
- koree28\n\n\n\nThe Spook-O-Ree is a premier fall camping adventure for Cu
- b Scouts and their families.\nThis exciting Halloween-themed weekend comb
- ines outdoor fun\, Scouting activities\, costumes\, campfires\, games\, a
- nd just the right amount of spooky excitement in a safe and family-friend
- ly setting. Scouts will enjoy a variety of traditional camp programs\, se
- asonal activities\, and opportunities to create lasting memories with fri
- ends and family while experiencing the beauty of Camp Durant in the fall.
- \nHighlights 
+DESCRIPTION:REGISTER BY Sun Oct 15\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-Spookoree28\n\n\n\nThe Spook-O-Ree 
+ is a premier fall camping adventure for Cub Scouts and their families.\nT
+ his exciting Halloween-themed weekend combines outdoor fun\, Scouting act
+ ivities\, costumes\, campfires\, games\, and just the right amount of spo
+ oky excitement in a safe and family-friendly setting. Scouts will enjoy a
+  variety of traditional camp programs\, seasonal activities\, and opportu
+ nities to create lasting memories with friends and family while experienc
+ ing the beauty of Camp Durant in the fall.\nHighlights 
 URL:https://global.scoutingevent.com/421-Spookoree28
 END:VEVENT
 BEGIN:VEVENT
 UID:273651@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20281028T120000Z
 DTEND:20281029T010000Z
 SUMMARY:Cub Scout Spookoree 2028 – Saturday Only Registration
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-Spoo
- koree28\n\n\n\nThe Spook-O-Ree is a premier fall camping adventure for Cu
- b Scouts and their families.\nThis exciting Halloween-themed weekend comb
- ines outdoor fun\, Scouting activities\, costumes\, campfires\, games\, a
- nd just the right amount of spooky excitement in a safe and family-friend
- ly setting. Scouts will enjoy a variety of traditional camp programs\, se
- asonal activities\, and opportunities to create lasting memories with fri
- ends and family while experiencing the beauty of Camp Durant in the fall.
- \nHighlights 
+DESCRIPTION:REGISTER BY Sun Oct 15\, 2028 11:59 PM\n\nOcconeechee Council\
+ nhttps://global.scoutingevent.com/421-Spookoree28\n\n\n\nThe Spook-O-Ree 
+ is a premier fall camping adventure for Cub Scouts and their families.\nT
+ his exciting Halloween-themed weekend combines outdoor fun\, Scouting act
+ ivities\, costumes\, campfires\, games\, and just the right amount of spo
+ oky excitement in a safe and family-friendly setting. Scouts will enjoy a
+  variety of traditional camp programs\, seasonal activities\, and opportu
+ nities to create lasting memories with friends and family while experienc
+ ing the beauty of Camp Durant in the fall.\nHighlights 
 URL:https://global.scoutingevent.com/421-Spookoree28
 END:VEVENT
 BEGIN:VEVENT
 UID:261875@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20281104T120000Z
 DTEND:20281104T200000Z
 SUMMARY:University of Scouting
@@ -1441,20 +1468,20 @@ URL:https://global.scoutingevent.com/421-114445
 END:VEVENT
 BEGIN:VEVENT
 UID:261842@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060031Z
 DTSTART:20281111T140000Z
 DTEND:20281111T170000Z
 SUMMARY:Cub Scout Open Program Fall – Morning
 LOCATION:Camp Durant\, Carthage\, North Carolina
-DESCRIPTION:Occoneechee Council\nhttps://global.scoutingevent.com/421-1144
- 26\n\n\n\nProgram\n: AM Session 9 AM to 12 Noon / PM Session 1 PM to 4 PM
- \nCost\n: $20 Per Scout  (Registration is limited to 48 per session)\nRe
- quired\n: Please wear proper footwear - closed toe shoes are required. Ac
- tivity uniform is dress for the day. Please wear weather appropriate gear
- .\nContact\nWhen & Where\nSave the Date\nMorning\nCamp Durant\nSaturday 1
- 1-11-2028\n9:00 AM ET to 12:00 PM ET\nMore Information\nMap of Session\nC
- oords: 35.3421553\, -79.5534724\n4637 Old Carthage Rd.\nCarthage\, North 
- Carolina 28327\nPhon
+DESCRIPTION:REGISTER BY Tue Nov 7\, 2028 11:59 PM\n\nOcconeechee Council\n
+ https://global.scoutingevent.com/421-114426\n\n\n\nProgram\n: AM Session 
+ 9 AM to 12 Noon / PM Session 1 PM to 4 PM\nCost\n: $20 Per Scout  (Regis
+ tration is limited to 48 per session)\nRequired\n: Please wear proper foo
+ twear - closed toe shoes are required. Activity uniform is dress for the 
+ day. Please wear weather appropriate gear.\nContact\nWhen & Where\nSave t
+ he Date\nMorning\nCamp Durant\nSaturday 11-11-2028\n9:00 AM ET to 12:00 P
+ M ET\nMore Information\nMap of Session\nCoords: 35.3421553\, -79.5534724\
+ n4637 Old Carthage Rd.\nCarthage\, North Carolina 28327\nPhon
 URL:https://global.scoutingevent.com/421-114426
 END:VEVENT
 END:VCALENDAR

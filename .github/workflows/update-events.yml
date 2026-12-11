@@ -65,6 +65,9 @@ jobs:
       - name: Public programs for the weekend pages
         run: python scraper/providers.py --public || echo "public programs skipped"
 
+      - name: Registration deadlines
+        run: python scraper/deadlines.py || echo "deadlines skipped"
+
       - name: This weekend list
         run: python scraper/build_weekend.py || echo "weekend skipped"
 

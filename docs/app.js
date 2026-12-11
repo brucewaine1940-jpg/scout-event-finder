@@ -27,7 +27,7 @@
   const S = {  // filter state
     q: "", zip: "", radius: "150", state: "", from: "", to: "", preset: "all",
     programs: [], badges: [], anyBadge: false, topics: [], trainings: [], council: "",
-    hideLong: true, hideFund: true, hideAdmin: true, includeOnline: true, newOnly: false, sort: "date", view: "events",
+    hideLong: true, hideFund: true, hideAdmin: true, includeOnline: true, newOnly: false, regSoon: false, openOnly: false, sort: "date", view: "events",
   };
 
   /* ---------- helpers ---------- */
@@ -50,10 +50,24 @@
     const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLng / 2) ** 2;
     return 2 * R * Math.asin(Math.sqrt(h));
   }
+  /* registration deadline: "regBy" is local time at the event, e.g. "2026-12-16T23:59" */
+  const SOON = 14;  // days: within this, the card shouts
+  function reg(e) {
+    if (!e.regBy) return null;
+    const d = new Date(e.regBy), now = new Date();
+    if (isNaN(d)) return null;
+    const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date(now).setHours(0, 0, 0, 0)) / DAY);
+    const day = d.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
+    const t = d.getHours() === 23 && d.getMinutes() === 59 ? "" : " at " + d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    if (d < now) return { state: "closed", tag: `Registration closed ${day}`, line: `Registration closed ${day}${t}. Contact the organizer about late spots.` };
+    const left = days === 0 ? "today is the last day!" : days === 1 ? "1 day left!" : `${days} days left`;
+    if (days <= SOON) return { state: "soon", tag: days === 0 ? "Register TODAY" : `Register by ${day} · ${left}`, line: `Register by ${day}${t}. ${days === 0 ? "Today is the last day!" : days === 1 ? "Only 1 day left!" : days + " days left."}` };
+    return { state: "open", tag: `Register by ${day}`, line: "" };
+  }
   const stateOf = (loc) => { const p = (loc || "").split(",").map((x) => x.trim()).filter(Boolean); return p.length > 1 ? p[p.length - 1] : ""; };
 
   /* ---------- URL <-> state ---------- */
-  const LISTS = ["programs", "badges", "topics", "trainings"], BOOLS = ["anyBadge", "hideLong", "hideFund", "hideAdmin", "includeOnline", "newOnly"];
+  const LISTS = ["programs", "badges", "topics", "trainings"], BOOLS = ["anyBadge", "hideLong", "hideFund", "hideAdmin", "includeOnline", "newOnly", "regSoon", "openOnly"];
   function toHash() {
     const p = new URLSearchParams();
     for (const [k, v] of Object.entries(S)) {
@@ -161,6 +175,7 @@
     if (S.hideAdmin && e.topics.includes("Meetings & Admin") && !S.topics.includes("Meetings & Admin")) return false;
     if (S.newOnly && (e.firstSeen <= FIRST_RUN || (now - Date.parse(e.firstSeen)) > 7 * DAY)) return false;
     if (S.council && e.council !== S.council) return false;
+    if (S.regSoon || S.openOnly) { const r = reg(e); if (S.regSoon && (!r || r.state !== "soon")) return false; if (S.openOnly && r && r.state === "closed") return false; }
     // Online events can be joined from anywhere, so distance and state don't apply to them.
     const anywhere = e.online && S.includeOnline;
     if (S.state && !anywhere && stateOf(e.location) !== S.state) return false;
@@ -204,13 +219,16 @@
       g.seen = g.items.reduce((m, x) => (x.firstSeen > m ? x.firstSeen : m), "");
     }
     const byDate = (a, b) => ts(a.first.startUtc) - ts(b.first.startUtc);
-    list.sort(S.sort === "dist" && origin ? (a, b) => a.d - b.d || byDate(a, b)
+    const regKey = (g) => { const r = g.items.map((x) => x.regBy && Date.parse(x.regBy) >= now ? Date.parse(x.regBy) : Infinity); return Math.min(...r); };
+    list.sort(S.sort === "deadline" ? (a, b) => regKey(a) - regKey(b) || byDate(a, b)
+      : S.sort === "dist" && origin ? (a, b) => a.d - b.d || byDate(a, b)
       : S.sort === "new" ? (a, b) => b.seen.localeCompare(a.seen) || byDate(a, b) : byDate);
     render(list, hits.length);
   }
 
   /* ---------- quick picks ---------- */
   const QUICK = [
+    ["⏰ Register soon", { regSoon: true }],
     ["Merit badges", { anyBadge: true }],
     ["Summer camp", { topics: ["Summer Camp / Resident Camp"] }],
     ["High adventure", { topics: ["High Adventure"] }],
@@ -226,9 +244,9 @@
     box.hidden = false;
     box.replaceChildren(...QUICK.map(([label, f]) => {
       const on = (f.anyBadge ? S.anyBadge : true) && same(S.topics, f.topics || []) && same(S.trainings, f.trainings || []) &&
-        (f.anyBadge || !S.anyBadge);
+        (f.anyBadge || !S.anyBadge) && !!f.regSoon === S.regSoon;
       return el("button", { type: "button", class: on ? "on" : "", onclick: () => {
-        Object.assign(S, { anyBadge: false, topics: [], trainings: [], badges: [] });
+        Object.assign(S, { anyBadge: false, topics: [], trainings: [], badges: [], regSoon: false });
         if (!on) Object.assign(S, JSON.parse(JSON.stringify(f)));
         shown = PAGE; update();
       } }, label);
@@ -322,7 +340,9 @@
     const now = Date.now(), isNew = e.firstSeen > FIRST_RUN && now - Date.parse(e.firstSeen) <= 7 * DAY;
     const allBadges = [...new Set(g.items.flatMap((x) => x.badges))];
     const allTrain = [...new Set(g.items.flatMap((x) => x.trainings))];
+    const r = reg(e);
     const tags = [
+      r ? el("span", { class: "tag reg " + r.state, text: r.tag }) : null,
       isNew ? el("span", { class: "tag new", text: "New" }) : null,
       e.delisted ? el("span", { class: "tag closed", text: "Registration may be closed" }) : null,
       e.online ? el("span", { class: "tag online", text: "Online" }) : null,
@@ -355,12 +375,13 @@
             text: e.approx ? `~${Math.round(g.d)} mi (council area)` : `${Math.round(g.d)} mi` }) : null,
           e.fees && e.fees.length ? el("span", { text: e.fees.length > 1 ? `${e.fees[0]}–${e.fees[e.fees.length - 1]}` : e.fees[0] }) : null),
         el("div", { class: "tags" }, tags),
+        r && r.line ? el("p", { class: "reg-line " + r.state, text: (r.state === "soon" ? "⏰ " : "") + r.line }) : null,
         e.delisted ? el("p", { class: "ev-note", text: e.status }) : null,
         e.provider ? el("p", { class: "ev-note", text: "From the provider's published schedule - confirm the date on their page before you go." }) :
         desc ? el("p", { class: "desc", text: desc.length > 260 ? desc.slice(0, 260) + "…" : desc }) : null,
         sessions,
         el("div", { class: "actions" },
-          el("a", { href: e.url, target: "_blank", rel: "noopener", text: "Details & register" }),
+          el("a", { href: e.url, target: "_blank", rel: "noopener", text: r && r.state === "soon" ? "Register now" : "Details & register" }),
           el("button", { type: "button", onclick: () => downloadIcs(g.items) }, "Add to calendar"),
           e.lat != null ? el("a", { href: `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`, target: "_blank", rel: "noopener", text: "Map" }) : null)));
   }
@@ -373,7 +394,15 @@
       lines.push("BEGIN:VEVENT", `UID:${e.id}@scout-event-finder`, `DTSTAMP:${dt(new Date().toISOString().slice(0, 16) + "Z")}`,
         `DTSTART:${dt(e.startUtc)}`, `DTEND:${dt(e.endUtc || e.startUtc)}`,
         `SUMMARY:${esc(e.title + (e.session ? " – " + e.session : ""))}`,
-        `LOCATION:${esc(e.location)}`, `DESCRIPTION:${esc(e.council + "\n" + e.url)}`, `URL:${e.url}`, "END:VEVENT");
+        `LOCATION:${esc(e.location)}`, `DESCRIPTION:${esc((e.regBy ? "Register by " + new Date(e.regBy).toLocaleString() + "\n" : "") + e.council + "\n" + e.url)}`, `URL:${e.url}`, "END:VEVENT");
+    }
+    const first = items.find((x) => x.regBy && new Date(x.regBy) > new Date());
+    if (first) {  // a reminder on the deadline day itself, so it isn't missed
+      const d = first.regBy.slice(0, 10).replace(/-/g, ""), n = new Date(first.regBy.slice(0, 10) + "T12:00"); n.setDate(n.getDate() + 1);
+      lines.push("BEGIN:VEVENT", `UID:reg-${first.id}@scout-event-finder`, `DTSTAMP:${dt(new Date().toISOString().slice(0, 16) + "Z")}`,
+        `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${iso(n).replace(/-/g, "")}`,
+        `SUMMARY:${esc("REGISTRATION DEADLINE: " + first.title)}`, `DESCRIPTION:${esc("Last day to register. " + first.url)}`, `URL:${first.url}`,
+        "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc("Register today: " + first.title)}`, "TRIGGER:-PT15H", "END:VALARM", "END:VEVENT");
     }
     lines.push("END:VCALENDAR");
     const a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" })), download: "scout-event.ics" });
@@ -400,7 +429,7 @@
     on("more", "click", () => { shown += PAGE; update(); });
     on("reset", "click", () => {
       Object.assign(S, { q: "", radius: "150", state: "", from: "", to: "", preset: "all", programs: [], badges: [], anyBadge: false,
-        topics: [], trainings: [], council: "", hideLong: true, hideFund: true, hideAdmin: true, includeOnline: true, newOnly: false, sort: "date" });
+        topics: [], trainings: [], council: "", hideLong: true, hideFund: true, hideAdmin: true, includeOnline: true, newOnly: false, regSoon: false, openOnly: false, sort: "date" });
       shown = PAGE; update();
     });
     window.addEventListener("hashchange", async () => { fromHash(); await setOrigin(); shown = PAGE; update(); });

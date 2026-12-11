@@ -7,26 +7,27 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:275263@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270417T220000Z
 DTEND:20270418T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE & Climbing F
  oundation Training
 LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
-DESCRIPTION:Mid-Iowa Council\nhttps://global.scoutingevent.com/177-Challen
- getraining\n\nClimbing\, Climbing Instructor\n\nBecome a COPE/Climbing Fa
- cilitator in your local BSA Councils!\nMid-Iowa - Hawkeye Area - Northeas
- t Iowa - Winnebago - Blackhawk - Mitigwa - Howard H Cherry - CS Klaus - I
- ngawanis - Canyon - Lowden\n3 Training Modules:\nCOPE & Climbing Founatio
- n Training\nFunndamentals of COPE & Climbing\nInitiative Games\nSfety Mea
- sures\nLife Safety Systems\nEmergency Procedures\nClimbing Tower & Zip Li
- ne Operations\nApril 17-18\, 2027 at Mitigwa Scout Reservation\nCOPE Ins
- tructor Training\nPrerequisite: COPE & Climbing Fou
+DESCRIPTION:REGISTER BY Tue Apr 13\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-Challengetraining\n\nClimbing\, Climbi
+ ng Instructor\n\nBecome a COPE/Climbing Facilitator in your local BSA Cou
+ ncils!\nMid-Iowa - Hawkeye Area - Northeast Iowa - Winnebago - Blackhawk 
+ - Mitigwa - Howard H Cherry - CS Klaus - Ingawanis - Canyon - Lowden\n3 T
+ raining Modules:\nCOPE & Climbing Founation Training\nFunndamentals of CO
+ PE & Climbing\nInitiative Games\nSfety Measures\nLife Safety Systems\nEme
+ rgency Procedures\nClimbing Tower & Zip Line Operations\nApril 17-18\, 20
+ 27 at Mitigwa Scout Reservation\nCOPE Instructor Training\nPrerequisite:
+  COPE & Climbing Fou
 URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:275265@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20270430T220000Z
 DTEND:20270502T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE Instructor T
@@ -45,21 +46,22 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:275266@scout-event-finder
-DTSTAMP:20261211T035027Z
+DTSTAMP:20261211T060030Z
 DTSTART:20271001T220000Z
 DTEND:20271002T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – Natural Rock Clim
  bing Instructor Training
 LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
-DESCRIPTION:Mid-Iowa Council\nhttps://global.scoutingevent.com/177-Challen
- getraining\n\nClimbing\, Climbing Instructor\n\nBecome a COPE/Climbing Fa
- cilitator in your local BSA Councils!\nMid-Iowa - Hawkeye Area - Northeas
- t Iowa - Winnebago - Blackhawk - Mitigwa - Howard H Cherry - CS Klaus - I
- ngawanis - Canyon - Lowden\n3 Training Modules:\nCOPE & Climbing Founatio
- n Training\nFunndamentals of COPE & Climbing\nInitiative Games\nSfety Mea
- sures\nLife Safety Systems\nEmergency Procedures\nClimbing Tower & Zip Li
- ne Operations\nApril 17-18\, 2027 at Mitigwa Scout Reservation\nCOPE Ins
- tructor Training\nPrerequisite: COPE & Climbing Fou
+DESCRIPTION:REGISTER BY Tue Sep 28\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-Challengetraining\n\nClimbing\, Climbi
+ ng Instructor\n\nBecome a COPE/Climbing Facilitator in your local BSA Cou
+ ncils!\nMid-Iowa - Hawkeye Area - Northeast Iowa - Winnebago - Blackhawk 
+ - Mitigwa - Howard H Cherry - CS Klaus - Ingawanis - Canyon - Lowden\n3 T
+ raining Modules:\nCOPE & Climbing Founation Training\nFunndamentals of CO
+ PE & Climbing\nInitiative Games\nSfety Measures\nLife Safety Systems\nEme
+ rgency Procedures\nClimbing Tower & Zip Line Operations\nApril 17-18\, 20
+ 27 at Mitigwa Scout Reservation\nCOPE Instructor Training\nPrerequisite:
+  COPE & Climbing Fou
 URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 END:VCALENDAR

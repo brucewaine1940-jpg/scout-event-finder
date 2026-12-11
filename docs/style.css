@@ -162,3 +162,12 @@ button.link { background: none; border: 0; color: var(--accent); cursor: pointer
 .zipf input { width: 76px; padding: 5px 8px; }
 .zipf button { font: inherit; font-size: 13px; border: 1px solid var(--green); background: var(--green); color: #fff; border-radius: 7px; padding: 5px 12px; cursor: pointer; }
 .tag.closed { background: var(--badge); color: var(--badge-ink); font-weight: 600; }
+
+/* registration deadlines */
+.tag.reg.open { background: var(--train); color: var(--train-ink); font-weight: 600; }
+.tag.reg.soon { background: #c4361b; color: #fff; font-weight: 700; }
+.tag.reg.closed { background: transparent; color: var(--muted); border: 1px solid currentColor; text-decoration: line-through; }
+.reg-line { margin: 6px 0 2px; font-size: 14px; font-weight: 700; }
+.reg-line.soon { color: #b2321a; }
+.reg-line.closed { color: var(--muted); font-weight: 600; }
+@media (prefers-color-scheme: dark) { .reg-line.soon { color: #ff9c7a; } }

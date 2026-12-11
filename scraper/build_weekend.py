@@ -62,6 +62,7 @@ def slim(e, kind):
         "topics": [t for t in e.get("topics", []) if t not in ("Online / Virtual",)][:4],
         "council": e.get("council", ""), "url": e.get("url", ""), "fees": e.get("fees", [])[:2],
         "trailbook": e.get("trailbook", ""), "delisted": e.get("delisted", ""), "status": e.get("status", ""),
+        **({"regBy": e["regBy"]} if e.get("regBy") else {}),
     }
 
 

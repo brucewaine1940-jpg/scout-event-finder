@@ -78,8 +78,20 @@
     return esc(e.location || e.council) + mi;
   }
 
+  // registration deadline ("regBy" = local time at the event)
+  function regTag(e) {
+    if (!e.regBy) return "";
+    const d = new Date(e.regBy), now = new Date();
+    if (isNaN(d)) return "";
+    const day = d.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
+    if (d < now) return `<span class="tag reg closed">Registration closed ${esc(day)}</span>`;
+    const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date(now).setHours(0, 0, 0, 0)) / 86400000);
+    if (days <= 14) return `<span class="tag reg soon">${days === 0 ? "Register TODAY" : `Register by ${esc(day)} · ${days === 1 ? "1 day left!" : days + " days left"}`}</span>`;
+    return `<span class="tag reg open">Register by ${esc(day)}</span>`;
+  }
+
   function card(e) {
-    const tags = [...(e.badges || []).map((b) => `<span class="tag b">${esc(b)}</span>`),
+    const tags = [regTag(e), ...(e.badges || []).map((b) => `<span class="tag b">${esc(b)}</span>`),
       ...(e.fees || []).filter((f) => f === "Free").map(() => `<span class="tag">Free</span>`),
       e.online ? `<span class="tag online">Online</span>` : ""].join("");
     return `<article class="wk-card">
