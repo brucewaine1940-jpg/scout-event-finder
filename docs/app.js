@@ -382,32 +382,70 @@
         sessions,
         el("div", { class: "actions" },
           el("a", { href: e.url, target: "_blank", rel: "noopener", text: r && r.state === "soon" ? "Register now" : "Details & register" }),
-          el("button", { type: "button", onclick: () => downloadIcs(g.items) }, "Add to calendar"),
+          calMenu(g.items),
           e.lat != null ? el("a", { href: `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`, target: "_blank", rel: "noopener", text: "Map" }) : null)));
   }
 
+  /* ---------- add to calendar: Google Calendar link + .ics file (Apple Calendar / iCal, Outlook) ---------- */
+  const gdt = (u) => u.replace(/[-:]/g, "").replace("Z", "00Z");          // "2026-12-19T15:40Z" -> "20261219T154000Z"
+  const gday = (d) => d.replace(/-/g, "");                               // "2026-12-16" -> "20261216"
+  const nextDay = (d) => { const n = new Date(d + "T12:00"); n.setDate(n.getDate() + 1); return iso(n); };
+  const evDetails = (e) => (e.regBy ? "REGISTER BY " + new Date(e.regBy).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + "\n\n" : "") +
+    `${e.council}\nDetails & registration: ${e.url}`;
+  function googleLink(e) {
+    const q = new URLSearchParams({ action: "TEMPLATE", text: e.title + (e.session ? " – " + e.session : ""),
+      dates: `${gdt(e.startUtc)}/${gdt(e.endUtc || e.startUtc)}`, details: evDetails(e), location: e.location || "" });
+    return "https://calendar.google.com/calendar/render?" + q;
+  }
+  function googleDeadline(e) {
+    const d = e.regBy.slice(0, 10);
+    const q = new URLSearchParams({ action: "TEMPLATE", text: "REGISTRATION DEADLINE: " + e.title, dates: `${gday(d)}/${gday(nextDay(d))}`,
+      details: `Last day to register${e.regBy.slice(11) !== "23:59" ? " (closes " + new Date(e.regBy).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + ")" : ""}.\n${e.url}` });
+    return "https://calendar.google.com/calendar/render?" + q;
+  }
+  function calMenu(items) {
+    const e = items.find((x) => Date.parse(x.endUtc ? x.endUtc.replace("Z", ":00Z") : 0) > Date.now()) || items[0];
+    const open = e.regBy && new Date(e.regBy) > new Date();
+    const link = (href, text) => el("a", { href, target: "_blank", rel: "noopener", text });
+    return el("details", { class: "cal" }, el("summary", {}, "Add to calendar"),
+      el("div", { class: "cal-menu" },
+        link(googleLink(e), "Google Calendar"),
+        el("button", { type: "button", onclick: () => downloadIcs(items) }, "Apple / iCal / Outlook (.ics)"),
+        open ? link(googleDeadline(e), "Deadline reminder (Google)") : null,
+        items.length > 1 ? el("small", { text: `Google adds this session; the .ics file adds all ${items.length} sessions.` }) : null,
+        open ? el("small", { text: "The .ics file includes a deadline reminder." }) : null));
+  }
+
   function downloadIcs(items) {
-    const esc = (s) => String(s || "").replace(/[\\,;]/g, (m) => "\\" + m).replace(/\n/g, "\\n");
-    const dt = (s) => s.replace(/[-:]/g, "").replace("Z", "00Z");
-    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Scout Event Finder//EN"];
+    const esc = (s) => String(s || "").replace(/[\\,;]/g, (m) => "\\" + m).replace(/\r?\n/g, "\\n");
+    const fold = (line) => { let out = "", n = 0; for (const ch of line) { const b = new TextEncoder().encode(ch).length; if (n + b > 74) { out += "\r\n "; n = 1; } out += ch; n += b; } return out; };
+    const stamp = gdt(new Date().toISOString().slice(0, 16) + "Z");
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Scout Event Finder//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
     for (const e of items) {
-      lines.push("BEGIN:VEVENT", `UID:${e.id}@scout-event-finder`, `DTSTAMP:${dt(new Date().toISOString().slice(0, 16) + "Z")}`,
-        `DTSTART:${dt(e.startUtc)}`, `DTEND:${dt(e.endUtc || e.startUtc)}`,
+      lines.push("BEGIN:VEVENT", `UID:${e.id}@scout-event-finder`, `DTSTAMP:${stamp}`,
+        `DTSTART:${gdt(e.startUtc)}`, `DTEND:${gdt(e.endUtc || e.startUtc)}`,
         `SUMMARY:${esc(e.title + (e.session ? " – " + e.session : ""))}`,
-        `LOCATION:${esc(e.location)}`, `DESCRIPTION:${esc((e.regBy ? "Register by " + new Date(e.regBy).toLocaleString() + "\n" : "") + e.council + "\n" + e.url)}`, `URL:${e.url}`, "END:VEVENT");
+        `LOCATION:${esc(e.location)}`, `DESCRIPTION:${esc(evDetails(e))}`, `URL:${e.url}`, "END:VEVENT");
     }
     const first = items.find((x) => x.regBy && new Date(x.regBy) > new Date());
-    if (first) {  // a reminder on the deadline day itself, so it isn't missed
-      const d = first.regBy.slice(0, 10).replace(/-/g, ""), n = new Date(first.regBy.slice(0, 10) + "T12:00"); n.setDate(n.getDate() + 1);
-      lines.push("BEGIN:VEVENT", `UID:reg-${first.id}@scout-event-finder`, `DTSTAMP:${dt(new Date().toISOString().slice(0, 16) + "Z")}`,
-        `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${iso(n).replace(/-/g, "")}`,
-        `SUMMARY:${esc("REGISTRATION DEADLINE: " + first.title)}`, `DESCRIPTION:${esc("Last day to register. " + first.url)}`, `URL:${first.url}`,
-        "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc("Register today: " + first.title)}`, "TRIGGER:-PT15H", "END:VALARM", "END:VEVENT");
+    if (first) {  // all-day "REGISTRATION DEADLINE" on the last day, with a pop-up reminder at 9 AM the day before
+      const d = first.regBy.slice(0, 10);
+      lines.push("BEGIN:VEVENT", `UID:reg-${first.id}@scout-event-finder`, `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${gday(d)}`, `DTEND;VALUE=DATE:${gday(nextDay(d))}`, "TRANSP:TRANSPARENT",
+        `SUMMARY:${esc("REGISTRATION DEADLINE: " + first.title)}`, `DESCRIPTION:${esc("Last day to register.\n" + first.url)}`, `URL:${first.url}`,
+        "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc("Registration closes tomorrow: " + first.title)}`, "TRIGGER:-PT15H", "END:VALARM", "END:VEVENT");
     }
     lines.push("END:VCALENDAR");
-    const a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" })), download: "scout-event.ics" });
+    const text = lines.map(fold).join("\r\n") + "\r\n";
+    // iPhone/iPad: opening the file directly shows "Add to Calendar"; elsewhere download it
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+      location.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(text); return;
+    }
+    const a = el("a", { href: URL.createObjectURL(new Blob([text], { type: "text/calendar;charset=utf-8" })),
+      download: (items[0].title.replace(/[^\w ]+/g, "").trim().replace(/\s+/g, "-").slice(0, 40) || "scout-event") + ".ics" });
     document.body.append(a); a.click(); a.remove();
   }
+
 
   /* ---------- wire up ---------- */
   function bind() {
@@ -448,7 +486,10 @@
       const url = base + file;
       const inp = el("input", { type: "text", readonly: "", value: url, "aria-label": name + " feed URL" });
       inp.addEventListener("focus", () => inp.select());
+      const webcal = url.replace(/^https?:/, "webcal:");
       return el("div", { class: "feed" }, el("span", { class: "name", text: name }), inp,
+        el("a", { href: "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal), target: "_blank", rel: "noopener", text: "Google" }),
+        el("a", { href: webcal, text: "Apple / iCal" }),
         el("button", { type: "button", onclick: (e) => { navigator.clipboard?.writeText(url); e.target.textContent = "Copied"; } }, "Copy"));
     };
     const draw = () => {

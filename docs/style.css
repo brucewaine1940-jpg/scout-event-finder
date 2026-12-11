@@ -171,3 +171,13 @@ button.link { background: none; border: 0; color: var(--accent); cursor: pointer
 .reg-line.soon { color: #b2321a; }
 .reg-line.closed { color: var(--muted); font-weight: 600; }
 @media (prefers-color-scheme: dark) { .reg-line.soon { color: #ff9c7a; } }
+
+/* add-to-calendar menu */
+.cal { position: relative; }
+.cal summary { cursor: pointer; color: var(--accent); font-weight: 600; text-decoration: underline; list-style: none; }
+.cal summary::-webkit-details-marker { display: none; }
+.cal-menu { position: absolute; z-index: 5; top: 1.6em; left: 0; min-width: 230px; display: flex; flex-direction: column; gap: 7px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+.cal-menu button { text-align: left; }
+.cal-menu small { color: var(--muted); font-size: 12px; }
+.feed a { font-size: 13px; font-weight: 600; white-space: nowrap; }
