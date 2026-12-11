@@ -6,8 +6,26 @@ X-WR-CALNAME:Scout Events – Kansas Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:265693@scout-event-finder
+DTSTAMP:20261211T035027Z
+DTSTART:20270424T120000Z
+DTEND:20270424T220000Z
+SUMMARY:Kansas State University Merit Badge Conference- Save The Date!!
+LOCATION:Kansas State University\, Manhattan\, Kansas
+DESCRIPTION:Coronado Area Council\nhttps://global.scoutingevent.com/192-KS
+ TATEMBC27\n\nProgramming\, Merit Badge Counselor\n\nKansas State Universi
+ ty Merit Badge Conference (KSU MBC) – 31st Annual\n2027 Kansas State Un
+ iversity Merit Badge Conference\n—a full-day advancement opportunity ho
+ sted at K-State University in Manhattan.\nClasses fill quickly\, so units
+  are encouraged to register early.\nWhen & Where\nDate:\nSaturday\, April
+  24\, 2026\nTime:\n7:00 AM – 5:00 PM (CT)\nLocation:\nKansas State Univ
+ ersity\, 918 N M.L.K Jr Dr\, Manhattan\, KS 66502\nRegistration\nEvent Re
+ gistration Link:\nhttps://scoutingevent.com/192-KSTATEMBC27\nRegist
+URL:https://global.scoutingevent.com/192-KSTATEMBC27
+END:VEVENT
+BEGIN:VEVENT
 UID:277962@scout-event-finder
-DTSTAMP:20261210T011954Z
+DTSTAMP:20261211T035027Z
 DTSTART:20270526T133000Z
 DTEND:20270528T213000Z
 SUMMARY:Konza District Day Camp
@@ -25,7 +43,7 @@ URL:https://global.scoutingevent.com/192-KonzaDayCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277964@scout-event-finder
-DTSTAMP:20261210T011954Z
+DTSTAMP:20261211T035027Z
 DTSTART:20270806T220000Z
 DTEND:20270808T163000Z
 SUMMARY:Kansas Sea Base 2027

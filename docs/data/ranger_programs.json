@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -112,7 +112,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -123,62 +122,15 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "count": 1310,
+   "count": 1309,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Harmony Borax Works Ranger Program",
-   "where": "Meet at Harmony Borax Works Parking Area",
-   "time": "01:00 PM - 01:45 PM",
-   "nextDates": [
-    "2026-12-10"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.480004,
-   "lng": -116.873346,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Harmony Borax Works Ranger Program",
-   "where": "Meet at Harmony Borax Works Parking Area",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-10"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.480004,
-   "lng": -116.873346,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Planetarium Program",
-   "where": "",
-   "time": "10:00 AM - 10:30 AM",
-   "nextDates": [
-    "2026-12-10"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.461796,
-   "lng": -116.866673,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Experience the Night Sky in the middle of the day! Free ticket required– ask at visitor center desk. Must be able to crawl a short distance into the planetarium."
   },
   {
    "park": "Death Valley National Park",
@@ -651,60 +603,6 @@
   {
    "park": "Sequoia & Kings Canyon National Parks",
    "parkCode": "seki",
-   "title": "Forest Feature (Giant Forest Area)",
-   "where": "Meet in front of the Giant Forest Museum",
-   "time": "11:00 AM - 11:30 AM",
-   "nextDates": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21"
-   ],
-   "count": 81,
-   "free": true,
-   "lat": 36.564688,
-   "lng": -118.772683,
-   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
-   "about": "Program Description A brief yet enriching program that highlights a remarkable natural process or cultural story from the Giant Forest. This short talk offers a focused glimpse into what makes the grove extraordinary. Program Details Length: 20 to 30 minute talk Location: Outside the Giant Forest Museum Seating: Limited seating may be available Getting There Drive: The Giant Forest Museum is along"
-  },
-  {
-   "park": "Sequoia & Kings Canyon National Parks",
-   "parkCode": "seki",
-   "title": "Ranger's Choice Talk (Grant Grove Area)",
-   "where": "Inside Kings Canyon Visitor Center",
-   "time": "11:00 AM - 11:30 AM",
-   "nextDates": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21"
-   ],
-   "count": 81,
-   "free": true,
-   "lat": 36.740015,
-   "lng": -118.96342,
-   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
-   "about": "Join a ranger to unearth something you might not have known about the park. Topics change daily!"
-  },
-  {
-   "park": "Sequoia & Kings Canyon National Parks",
-   "parkCode": "seki",
    "title": "Among the Giants Walk or, if snow conditions allow, Guided Snowshoe Hike (Grant Grove Area)",
    "where": "Among the Giants Walk: Meet at the General Grant Tree Trailhead\nGuided Snowshoe Hike: Meet at Kings Canyon Visitor Center",
    "time": "01:00 PM - 02:30 PM",
@@ -728,6 +626,60 @@
    "lng": -118.772683,
    "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
    "about": "IF THERE ARE SEVERAL INCHES OF SNOW, CHECK AT KINGS CANYON VISITOR CENTER TO SEE WHETHER THE SNOWSHOE HIKE IS OCCURING. Join us to discover how life works with its environment to make a mighty ecosystem. Depending on weather conditions, the program may become a snowshoe walk. (Please see note below for details) Among the Giants Walk is an easy 0.5 mile (0.8 km) walk. If there is more than eight in"
+  },
+  {
+   "park": "Sequoia & Kings Canyon National Parks",
+   "parkCode": "seki",
+   "title": "Forest Feature (Giant Forest Area)",
+   "where": "Meet in front of the Giant Forest Museum",
+   "time": "11:00 AM - 11:30 AM",
+   "nextDates": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "count": 80,
+   "free": true,
+   "lat": 36.564688,
+   "lng": -118.772683,
+   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
+   "about": "Program Description A brief yet enriching program that highlights a remarkable natural process or cultural story from the Giant Forest. This short talk offers a focused glimpse into what makes the grove extraordinary. Program Details Length: 20 to 30 minute talk Location: Outside the Giant Forest Museum Seating: Limited seating may be available Getting There Drive: The Giant Forest Museum is along"
+  },
+  {
+   "park": "Sequoia & Kings Canyon National Parks",
+   "parkCode": "seki",
+   "title": "Ranger's Choice Talk (Grant Grove Area)",
+   "where": "Inside Kings Canyon Visitor Center",
+   "time": "11:00 AM - 11:30 AM",
+   "nextDates": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "count": 80,
+   "free": true,
+   "lat": 36.740015,
+   "lng": -118.96342,
+   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
+   "about": "Join a ranger to unearth something you might not have known about the park. Topics change daily!"
   },
   {
    "park": "Sequoia & Kings Canyon National Parks",
