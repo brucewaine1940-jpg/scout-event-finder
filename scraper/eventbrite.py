@@ -20,6 +20,15 @@ from tagging import tag  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "data", "events.json")
 ORGS = os.path.join(ROOT, "data", "eventbrite_organizers.json")
+FOUND = os.path.join(ROOT, "data", "eventbrite_discovered.json")
+# Troops and districts post one-off merit badge days on Eventbrite (e.g. Troop 415's Merit Badge Palooza). Eventbrite has
+# no public search API, so each night we read its public search pages for these words around Southern California, pick
+# out the event numbers, look each one up through the API, and keep the Scouting ones. Their organizers are then
+# followed automatically (added to eventbrite_organizers.json with "auto": true) so their later events are found too.
+DISCOVER_PLACES = ["ca--los-angeles", "ca--van-nuys", "ca--santa-clarita", "ca--pasadena", "ca--long-beach", "ca--torrance",
+                   "ca--ventura", "ca--thousand-oaks", "ca--lancaster", "ca--irvine", "ca--anaheim", "ca--riverside",
+                   "ca--san-bernardino", "ca--san-diego", "ca--santa-barbara", "ca--bakersfield"]
+DISCOVER_WORDS = ["merit-badge", "scouts-bsa", "cub-scouts", "boy-scouts"]
 SEEN = os.path.join(ROOT, "data", "first_seen.json")
 ZIPS = os.path.join(ROOT, "docs", "data", "zips.json")
 HDR = {"User-Agent": "ScoutEventFinder/1.0 (volunteer Scout leader project; nightly, rate-limited)"}
@@ -124,6 +133,40 @@ def sales_end(event_id, token):
         return ""
 
 
+def discover(token, known_ids):
+    """Event numbers from Eventbrite's public search pages, looked up through the API: [(event, organizer dict)]."""
+    ids = set()
+    for place in DISCOVER_PLACES:
+        for word in DISCOVER_WORDS:
+            try:
+                r = requests.get(f"https://www.eventbrite.com/d/{place}/{word}/", headers=HDR, timeout=60)
+                time.sleep(1.0)
+                if r.ok:
+                    ids |= set(re.findall(r"eventbrite\.com/e/(?:[a-z0-9-]*-)?(\d{10,13})\b", r.text))
+                    ids |= set(re.findall(r'"eventbrite_event_id"\s*:\s*"?(\d{10,13})', r.text))
+            except requests.RequestException as ex:
+                print(f"  ! Eventbrite search {place}/{word}: {ex}")
+    out = []
+    for eid in sorted(ids - known_ids):
+        try:
+            r = requests.get(f"{API}/events/{eid}/", params={"expand": "venue,organizer"},
+                             headers={"Authorization": f"Bearer {token}", **HDR}, timeout=60)
+            time.sleep(0.4)
+            if not r.ok:
+                continue
+            e = r.json()
+        except (requests.RequestException, ValueError):
+            continue
+        title = (e.get("name") or {}).get("text") or ""
+        desc = (e.get("description") or {}).get("text") or ""
+        if not scout_related({"name": title, "description": desc}):
+            continue
+        o = e.get("organizer") or {}
+        out.append((e, {"id": str(e.get("organizer_id") or o.get("id") or ""), "name": o.get("name") or "Eventbrite listing"}))
+    print(f"  Eventbrite search pages: {len(ids)} event numbers, {len(out)} new Scouting events")
+    return out
+
+
 def main():
     token = os.environ.get("EVENTBRITE_TOKEN", "").strip()
     if not token:
@@ -138,8 +181,24 @@ def main():
     today = now.strftime("%Y-%m-%d")
     events = [e for e in data["events"] if not e["id"].startswith("eb-")]
     n = 0
-    for org in orgs:
-        for e in api_events(org["id"], token):
+    pairs = [(e, org) for org in orgs for e in api_events(org["id"], token)]
+    found = load(FOUND, {})
+    if os.environ.get("EVENTBRITE_DISCOVER", "1") == "1":
+        for e, org in discover(token, {str(e.get("id")) for e, _ in pairs}):
+            pairs.append((e, org))
+            if org["id"] and org["id"] not in {o["id"] for o in orgs}:
+                orgs.append({"id": org["id"], "name": org["name"], "where": "", "auto": True})
+                found[org["id"]] = {"name": org["name"], "found": today, "first_event": (e.get("name") or {}).get("text", ""),
+                                    "url": e.get("url", "")}
+                print(f"  + now following Eventbrite organizer {org['name']} ({org['id']})")
+        json.dump(orgs, open(ORGS, "w"), indent=1, ensure_ascii=False)
+        json.dump(found, open(FOUND, "w"), indent=1, ensure_ascii=False)
+    done = set()
+    for e, org in pairs:
+        if str(e.get("id")) in done:
+            continue
+        done.add(str(e.get("id")))
+        if e.get("start") and e.get("end"):
             title = re.sub(r"\s+", " ", (e.get("name") or {}).get("text") or "").strip()
             desc = re.sub(r"\s+", " ", (e.get("description") or {}).get("text") or "").strip()
             if not org.get("all_events") and not scout_related({"name": title, "description": desc}):
