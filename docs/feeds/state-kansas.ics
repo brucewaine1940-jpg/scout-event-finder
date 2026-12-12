@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:243095@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270115T230000Z
 DTEND:20270117T180000Z
 SUMMARY:Trappers' Rendezvous 2027 – TRAPPERS REGISTRATION
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/198-105418
 END:VEVENT
 BEGIN:VEVENT
 UID:280545@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270206T143000Z
 DTEND:20270206T180000Z
 SUMMARY:2027 Arctic Blast
@@ -44,26 +44,27 @@ URL:https://global.scoutingevent.com/198-124378
 END:VEVENT
 BEGIN:VEVENT
 UID:265689@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270402T230000Z
 DTEND:20270404T150000Z
 SUMMARY:Konzavous – Frontier Adventure 2027
 LOCATION:Wakefield RVMA Camp\, Wakefield\, Kansas
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nCoronado Area Council\nhttps:/
- /global.scoutingevent.com/192-Konzavous2027\n\n\n\nKonzavous: Frontier Ad
- venture 2027\nMore than a camporee. A destination experience.\nJoin Scout
- s\, leaders\, and families from across Kansas and the surrounding region 
- for\nKonzavous: Frontier Adventure 2027\n\, a one-of-a-kind immersive fro
- ntier experience hosted by the Republican Valley Muzzleloaders Associatio
- n (RVMA) and the Konza District.\nLocated on the historic RVMA grounds we
- st of Wakefield\, Kansas\, Konzavous transforms a typical Scout campout i
- nto a living frontier village where participants s
+DESCRIPTION:REGISTER BY Fri Mar 5\, 2027 11:59 PM\n\nNOTE: No longer liste
+ d on scoutingevent.com - registration may be closed. Confirm with the org
+ anizer.\n\nCoronado Area Council\nhttps://global.scoutingevent.com/192-Ko
+ nzavous2027\n\n\n\nKonzavous: Frontier Adventure 2027\nMore than a campor
+ ee. A destination experience.\nJoin Scouts\, leaders\, and families from 
+ across Kansas and the surrounding region for\nKonzavous: Frontier Adventu
+ re 2027\n\, a one-of-a-kind immersive frontier experience hosted by the R
+ epublican Valley Muzzleloaders Association (RVMA) and the Konza District.
+ \nLocated on the historic RVMA grounds west of Wakefield\, Kansas\, Konza
+ vous transforms a typical Scout campout into a living frontier village wh
+ ere participants s
 URL:https://global.scoutingevent.com/192-Konzavous2027
 END:VEVENT
 BEGIN:VEVENT
 UID:265693@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270424T120000Z
 DTEND:20270424T220000Z
 SUMMARY:Kansas State University Merit Badge Conference- Save The Date!!
@@ -82,7 +83,7 @@ URL:https://global.scoutingevent.com/192-KSTATEMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:277962@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270526T133000Z
 DTEND:20270528T213000Z
 SUMMARY:Konza District Day Camp
@@ -101,7 +102,7 @@ URL:https://global.scoutingevent.com/192-KonzaDayCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272576@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270613T180000Z
 DTEND:20270619T150000Z
 SUMMARY:2027 QSR Scouts BSA/Venturing Resident Summer Camp – Session 1
@@ -119,7 +120,7 @@ URL:https://global.scoutingevent.com/198-SummerCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272577@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270620T180000Z
 DTEND:20270626T150000Z
 SUMMARY:2027 QSR Scouts BSA/Venturing Resident Summer Camp – Session 2
@@ -137,7 +138,7 @@ URL:https://global.scoutingevent.com/198-SummerCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272578@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T180000Z
 DTEND:20270703T150000Z
 SUMMARY:2027 QSR Scouts BSA/Venturing Resident Summer Camp – Session 3
@@ -155,7 +156,7 @@ URL:https://global.scoutingevent.com/198-SummerCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277964@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270806T220000Z
 DTEND:20270808T163000Z
 SUMMARY:Kansas Sea Base 2027

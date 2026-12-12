@@ -7,26 +7,27 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:255726@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270205T220000Z
 DTEND:20270206T230000Z
 SUMMARY:Lincolnway Klondike Derby 27
 LOCATION:Morsches Park\, Columbia City\, Indiana
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nAnthony Wayne Area Council\nht
- tps://global.scoutingevent.com/157-111464\n\nFirst Aid\n\nThe Klondike De
- rby is a day-long competition for Scouts BSA Patrols and Webelos Dens he
- ld in mid-Winter as a challenge to preparation and teamwork.  This year 
- we'll be running one loop\, but with specific activities for Scouts and W
- ebelos.\nKlondike involves challenge stations designed to test the Scout
- s’ knowledge of skills ranging from first aid to problem solving\, and 
- everything in between. But the greater challenge is to dress and prepare 
- for whatever the weather offers.  We’ve held successful
+DESCRIPTION:REGISTER BY Tue Feb 2\, 2027 11:59 PM\n\nNOTE: No longer liste
+ d on scoutingevent.com - registration may be closed. Confirm with the org
+ anizer.\n\nAnthony Wayne Area Council\nhttps://global.scoutingevent.com/1
+ 57-111464\n\nFirst Aid\n\nThe Klondike Derby is a day-long competition fo
+ r Scouts BSA Patrols and Webelos Dens held in mid-Winter as a challenge 
+ to preparation and teamwork.  This year we'll be running one loop\, but 
+ with specific activities for Scouts and Webelos.\nKlondike involves chal
+ lenge stations designed to test the Scouts’ knowledge of skills ranging
+  from first aid to problem solving\, and everything in between. But the g
+ reater challenge is to dress and prepare for whatever the weather offers.
+   We’ve held successful
 URL:https://global.scoutingevent.com/157-111464
 END:VEVENT
 BEGIN:VEVENT
 UID:257463@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270206T130000Z
 DTEND:20270206T203000Z
 SUMMARY:Pioneer Trails Webelos & Arrow of Light Lock-In
@@ -44,7 +45,7 @@ URL:https://global.scoutingevent.com/165-112050
 END:VEVENT
 BEGIN:VEVENT
 UID:255737@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270423T210000Z
 DTEND:20270425T150000Z
 SUMMARY:Spring BALOO/IOLS 2027 – Basic Adult Leader Outdoor Orientation

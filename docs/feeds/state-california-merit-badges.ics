@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bp-067ea509d916@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261212T170000Z
 DTEND:20261212T170000Z
 SUMMARY:Scouts Range Merit Badge at Trask
@@ -25,7 +25,7 @@ URL:https://scoutingevent.com/033-rangemeritbadges
 END:VEVENT
 BEGIN:VEVENT
 UID:248818@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261219T000000Z
 DTEND:20261221T013000Z
 SUMMARY:National Youth Leadership Training (NYLT) Course – Session One
@@ -42,35 +42,13 @@ DESCRIPTION:Greater Los Angeles Area Council\nhttps://global.scoutingevent
 URL:https://global.scoutingevent.com/033-NYLT
 END:VEVENT
 BEGIN:VEVENT
-UID:eb-2005988126486@scout-event-finder
-DTSTAMP:20261211T060030Z
-DTSTART:20261219T154000Z
-DTEND:20261220T010000Z
-SUMMARY:Merit Badge Palooza
-LOCATION:St John Baptist de La Salle Catholic Church\, 16545 Chatsworth St
- \, Granada Hills\, California
-DESCRIPTION:REGISTER BY Wed Dec 16\, 2026 11:59 PM\n\nTroop 415 (Granada H
- ills)\nhttps://www.eventbrite.com/e/2005988126486\n\nCitizenship in the C
- ommunity\, Citizenship in the Nation\, Citizenship in the World\, Communi
- cation\, Cooking\, Fingerprinting\, Law\, Personal Management\, Sustainab
- ility\n\nTroop 415's winter-break merit badge day\, open to Scouts from a
- ny troop. Eagle-required: Citizenship in the Community\, Citizenship in t
- he World\, Citizenship in the Nation\, Communication\, Cooking\, Personal
-  Management\, Sustainability. Electives: Fingerprinting\, Law. Merit badg
- es from $20\; all tickets include lunch. Cooking adds a $20 supply fee. C
- heck-in 7:40 AM\, color guard 8:00 AM\, sessions from 8:20 AM. Wear Class
-  A uniform\; bring blue cards\, a permission slip and a refillable bottle
- . Free park
-URL:https://www.eventbrite.com/e/2005988126486
-END:VEVENT
-BEGIN:VEVENT
 UID:bp-7faf12eef41c@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261227T160000Z
 DTEND:20261227T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
 LOCATION:Trask Scout Reservation\, Monrovia\, California
-DESCRIPTION:REGISTER BY Fri Dec 25\, 2026 11:59 PM\n\nGreater Los Angeles 
+DESCRIPTION:REGISTER BY Sun Dec 27\, 2026 11:59 PM\n\nGreater Los Angeles 
  Area Council\nhttps://scoutingevent.com/033-winter2026\n\nDrafting\n\nEve
  nt Details ****Please note: Drafting merit badge requires 2 half-days\, a
  s well as a Zoom meeting prior to the first day.***** Contact When & Wher
@@ -83,12 +61,12 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-751790d8b120@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261228T160000Z
 DTEND:20261228T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
 LOCATION:Trask Scout Reservation\, Monrovia\, California
-DESCRIPTION:REGISTER BY Fri Dec 25\, 2026 11:59 PM\n\nGreater Los Angeles 
+DESCRIPTION:REGISTER BY Mon Dec 28\, 2026 11:59 PM\n\nGreater Los Angeles 
  Area Council\nhttps://scoutingevent.com/033-winter2026\n\nDrafting\n\nEve
  nt Details ****Please note: Drafting merit badge requires 2 half-days\, a
  s well as a Zoom meeting prior to the first day.***** Contact When & Wher
@@ -101,7 +79,7 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:274098@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261228T164500Z
 DTEND:20261231T000000Z
 SUMMARY:Winter Merit Badge Camp Dec. 2026 - Scouts – Winter Merit Badge 
@@ -123,12 +101,12 @@ URL:https://global.scoutingevent.com/032-wintermeritbadges
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-893193ed3ce0@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261229T160000Z
 DTEND:20261229T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
 LOCATION:Trask Scout Reservation\, Monrovia\, California
-DESCRIPTION:REGISTER BY Fri Dec 25\, 2026 11:59 PM\n\nGreater Los Angeles 
+DESCRIPTION:REGISTER BY Mon Dec 28\, 2026 11:59 PM\n\nGreater Los Angeles 
  Area Council\nhttps://scoutingevent.com/033-winter2026\n\nDrafting\n\nEve
  nt Details ****Please note: Drafting merit badge requires 2 half-days\, a
  s well as a Zoom meeting prior to the first day.***** Contact When & Wher
@@ -141,12 +119,12 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ec8b32ddd98b@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261230T160000Z
 DTEND:20261230T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
 LOCATION:Trask Scout Reservation\, Monrovia\, California
-DESCRIPTION:REGISTER BY Fri Dec 25\, 2026 11:59 PM\n\nGreater Los Angeles 
+DESCRIPTION:REGISTER BY Mon Dec 28\, 2026 11:59 PM\n\nGreater Los Angeles 
  Area Council\nhttps://scoutingevent.com/033-winter2026\n\nDrafting\n\nEve
  nt Details ****Please note: Drafting merit badge requires 2 half-days\, a
  s well as a Zoom meeting prior to the first day.***** Contact When & Wher
@@ -159,7 +137,7 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:248819@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270109T000000Z
 DTEND:20270111T013000Z
 SUMMARY:National Youth Leadership Training (NYLT) Course – Session Two
@@ -177,7 +155,7 @@ URL:https://global.scoutingevent.com/033-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:280791@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270109T154500Z
 DTEND:20270110T010000Z
 SUMMARY:Rifle Merit Badge Make-Up (Partial Blue Card) at Firestone – Rif
@@ -197,7 +175,7 @@ URL:https://global.scoutingevent.com/033-rifleMBmakeupjan27
 END:VEVENT
 BEGIN:VEVENT
 UID:279735@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270116T010000Z
 DTEND:20270116T050000Z
 SUMMARY:CPR/AED & First Aid 2027 – Jan - CPR/AED & First Aid
@@ -216,43 +194,43 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-7b925e7e6096@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270123T170000Z
 DTEND:20270123T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118868\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118868\n\nCooking\n\nEvent Details (Open
+  to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics o
+ f cooking in our Cooking Merit Badge Class. Participants will cook delici
+ ous meals like grilled chicken kabobs\, grilled stacked cheese burgers\, 
+ spaghetti\, pancakes and sausage\, and loaded baked potatoes in the outdo
+ ors at NSB\, as well as practice cooking meals of their choice for their 
+ families at home. Students will also learn about nutrition\, meal plannin
+ g\, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118868
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-126e2476cc4c@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270123T170000Z
 DTEND:20270123T170000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119427\n\
- nFirst Aid\, CPR / AED / First Aid\n\nEvent Details From anaphylaxis\, sp
- rains\, burns to heat strokes and deep lacerations\, participants will le
- arn and practice the proper First Aid procedures for a wide variety of sc
- enarios. Get hands on learning how and when to perform First Aid and CPR\
- , as well as how to keep yourself and others safe in a multitude of envir
- onments. Electronic and sensored CPR mannequins offer a top-notch learnin
- g experience. Practice using training-grade epipens. Each participant wil
- l receive their own CPR trainin
+DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119427\n\nFirst Aid\, CPR / AED / First A
+ id\n\nEvent Details From anaphylaxis\, sprains\, burns to heat strokes an
+ d deep lacerations\, participants will learn and practice the proper Firs
+ t Aid procedures for a wide variety of scenarios. Get hands on learning h
+ ow and when to perform First Aid and CPR\, as well as how to keep yoursel
+ f and others safe in a multitude of environments. Electronic and sensored
+  CPR mannequins offer a top-notch learning experience. Practice using tra
+ ining-grade epipens. Each participant will receive their own CPR trainin
 URL:https://scoutingevent.com/039-119427
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-01-23-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270123T170000Z
 DTEND:20270123T210000Z
 SUMMARY:Railroading Merit Badge Program
@@ -267,7 +245,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:280792@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270130T160000Z
 DTEND:20270130T210000Z
 SUMMARY:Women on Target Gun Safety and Rifle Shooting Clinic for Women at 
@@ -287,115 +265,119 @@ URL:https://global.scoutingevent.com/033-womenontargetjan27
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-77dcc036f180@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270206T000000Z
 DTEND:20270206T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
 LOCATION:Hubert Eaton Scout Reservation\, Cedar Glen\, California
-DESCRIPTION:Greater Los Angeles Area Council\nhttps://scoutingevent.com/03
- 3-wintercamp2027\n\nArchery\, Safeguarding Youth / YPT\n\nEvent Details H
- UBERT EATON SCOUT RESERVATION CUB SCOUT WINTER CAMP AT HUBERT EATON SCOUT
-  RESERVATION: Join us for an exciting Winter Camp at the beautiful Hubert
-  Eaton Scout Reservation\, where Cub Scouts can embrace the magic of the 
- season! This thrilling outdoor adventure offers a perfect blend of fun\, 
- learning\, and friendship\, designed for Scouts of all ages. Campers will
-  participate in a variety of winter-themed activities. Each day is filled
-  with games and challenges that encourage teamwork 
+DESCRIPTION:REGISTER BY Sun Jan 31\, 2027 11:59 PM\n\nGreater Los Angeles 
+ Area Council\nhttps://scoutingevent.com/033-wintercamp2027\n\nArchery\, S
+ afeguarding Youth / YPT\n\nEvent Details HUBERT EATON SCOUT RESERVATION C
+ UB SCOUT WINTER CAMP AT HUBERT EATON SCOUT RESERVATION: Join us for an ex
+ citing Winter Camp at the beautiful Hubert Eaton Scout Reservation\, wher
+ e Cub Scouts can embrace the magic of the season! This thrilling outdoor 
+ adventure offers a perfect blend of fun\, learning\, and friendship\, des
+ igned for Scouts of all ages. Campers will participate in a variety of wi
+ nter-themed activities. Each day is filled with games and challenges that
+  encourage teamwork 
 URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6824b70b2033@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270206T020000Z
 DTEND:20270206T020000Z
 SUMMARY:Wiatava Lodge Annual Trade-O-Ree
 LOCATION:North Hills Church\, Brea\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-TradeoRee
- 2027\n\nAmerican Business\, American Heritage\, Collections\n\nEvent Deta
- ils Please join us on February 5th and 6th for our 2027 Wiatava Lodge Tra
- de o Ree. This is a free event hosted by the lodge for all scouts\, feel 
- free to bring your friends too. All youth will get a $10 coupon to be use
- d during the event. We will have patch trading\, silent and live auctions
-  for all kinds of scouting memorabilia\, and a few merit badge classes to
-  raise money for the lodge. If you like patches\, this is the event to be
-  at! Trade-O-Ree Attendee Patches will be availble for $
+DESCRIPTION:REGISTER BY Sat Feb 6\, 2027 4:00 PM\n\nOrange County Council\
+ nhttps://scoutingevent.com/039-TradeoRee2027\n\nAmerican Business\, Ameri
+ can Heritage\, Collections\n\nEvent Details Please join us on February 5t
+ h and 6th for our 2027 Wiatava Lodge Trade o Ree. This is a free event ho
+ sted by the lodge for all scouts\, feel free to bring your friends too. A
+ ll youth will get a $10 coupon to be used during the event. We will have 
+ patch trading\, silent and live auctions for all kinds of scouting memora
+ bilia\, and a few merit badge classes to raise money for the lodge. If yo
+ u like patches\, this is the event to be at! Trade-O-Ree Attendee Patches
+  will be availble for $
 URL:https://scoutingevent.com/039-TradeoRee2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-19cadd47cc79@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T000000Z
 DTEND:20270213T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
 LOCATION:Hubert Eaton Scout Reservation\, Cedar Glen\, California
-DESCRIPTION:Greater Los Angeles Area Council\nhttps://scoutingevent.com/03
- 3-wintercamp2027\n\nArchery\, Safeguarding Youth / YPT\n\nEvent Details H
- UBERT EATON SCOUT RESERVATION CUB SCOUT WINTER CAMP AT HUBERT EATON SCOUT
-  RESERVATION: Join us for an exciting Winter Camp at the beautiful Hubert
-  Eaton Scout Reservation\, where Cub Scouts can embrace the magic of the 
- season! This thrilling outdoor adventure offers a perfect blend of fun\, 
- learning\, and friendship\, designed for Scouts of all ages. Campers will
-  participate in a variety of winter-themed activities. Each day is filled
-  with games and challenges that encourage teamwork 
+DESCRIPTION:REGISTER BY Sun Feb 7\, 2027 11:59 PM\n\nGreater Los Angeles A
+ rea Council\nhttps://scoutingevent.com/033-wintercamp2027\n\nArchery\, Sa
+ feguarding Youth / YPT\n\nEvent Details HUBERT EATON SCOUT RESERVATION CU
+ B SCOUT WINTER CAMP AT HUBERT EATON SCOUT RESERVATION: Join us for an exc
+ iting Winter Camp at the beautiful Hubert Eaton Scout Reservation\, where
+  Cub Scouts can embrace the magic of the season! This thrilling outdoor a
+ dventure offers a perfect blend of fun\, learning\, and friendship\, desi
+ gned for Scouts of all ages. Campers will participate in a variety of win
+ ter-themed activities. Each day is filled with games and challenges that 
+ encourage teamwork 
 URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ee67d24141bf@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118906\n\
- nCitizenship in the Nation\n\nEvent Details Discover how national decisio
- ns affect you\, your family and the community. Learn about the history an
- d functions of the federal government. Find out how to become an active p
- articipant in the life of the nation and how to voice your opinion to you
- r representatives. A pontoon boat ride will be included to visit a histor
- ical landmark on Balboa Island. Recommended for youth ages 13+. Complete 
- all requirements to receive this Eagle required merit badge. This session
-  runs from 9am to 12
+DESCRIPTION:REGISTER BY Thu Feb 11\, 2027 10:00 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118906\n\nCitizenship in the Nation\n\nE
+ vent Details Discover how national decisions affect you\, your family and
+  the community. Learn about the history and functions of the federal gove
+ rnment. Find out how to become an active participant in the life of the n
+ ation and how to voice your opinion to your representatives. A pontoon bo
+ at ride will be included to visit a historical landmark on Balboa Island.
+  Recommended for youth ages 13+. Complete all requirements to receive thi
+ s Eagle required merit badge. This session runs from 9am to 12
 URL:https://scoutingevent.com/039-118906
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-4ce248af6eab@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119437\n\
- nCommunication\, Public Speaking\n\nEvent Details Learn how to communicat
- e effectively in all situations whether it be a school presentation or fu
- ture job interview\, participate in mock interviews\, prepare a speech\, 
- and learn about different types of careers in Communication. Learn about 
- use of tone\, body language\, and non-verbal means of communication. Part
- icipate in fun\, interactive\, and creative games using speech and writin
- g. Public speaking fears conquered here! This session runs from 9am to 12
- pm every Saturday on February 13
+DESCRIPTION:REGISTER BY Thu Feb 11\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119437\n\nCommunication\, Public Speakin
+ g\n\nEvent Details Learn how to communicate effectively in all situations
+  whether it be a school presentation or future job interview\, participat
+ e in mock interviews\, prepare a speech\, and learn about different types
+  of careers in Communication. Learn about use of tone\, body language\, a
+ nd non-verbal means of communication. Participate in fun\, interactive\, 
+ and creative games using speech and writing. Public speaking fears conque
+ red here! This session runs from 9am to 12pm every Saturday on February 1
+ 3
 URL:https://scoutingevent.com/039-119437
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-19c0777c1206@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118870\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Sun Feb 7\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-118870\n\nCooking\n\nEvent Details (Open 
+ to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics of
+  cooking in our Cooking Merit Badge Class. Participants will cook delicio
+ us meals like grilled chicken kabobs\, grilled stacked cheese burgers\, s
+ paghetti\, pancakes and sausage\, and loaded baked potatoes in the outdoo
+ rs at NSB\, as well as practice cooking meals of their choice for their f
+ amilies at home. Students will also learn about nutrition\, meal planning
+ \, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118870
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2003365681683@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T170000Z
 DTEND:20270213T230000Z
 SUMMARY:Merit Badge Day at the Printing Museum - Sat\, Feb 13\, 2027
@@ -410,61 +392,62 @@ URL:https://www.eventbrite.com/e/merit-badge-day-at-the-printing-museum-sa
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-3c8fc1a5763e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T210000Z
 DTEND:20270213T210000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119278\n\
- nCitizenship in the World\n\nEvent Details Compare the duties\, rights\, 
- and obligations of citizens in the United States to those in other countr
- ies. Learn what types of governments exist\, how international law differ
- s from national law\, and why countries must cooperate to thrive economic
- ally. Study world events in relation to security\, health\, values\, geog
- raphy\, natural resources\, and climate. Recommended for youth ages 13+. 
- Complete all requirements to receive this Eagle required merit badge. Thi
- s session runs from 1pm to 
+DESCRIPTION:REGISTER BY Thu Feb 11\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119278\n\nCitizenship in the World\n\nEv
+ ent Details Compare the duties\, rights\, and obligations of citizens in 
+ the United States to those in other countries. Learn what types of govern
+ ments exist\, how international law differs from national law\, and why c
+ ountries must cooperate to thrive economically. Study world events in rel
+ ation to security\, health\, values\, geography\, natural resources\, and
+  climate. Recommended for youth ages 13+. Complete all requirements to re
+ ceive this Eagle required merit badge. This session runs from 1pm to 
 URL:https://scoutingevent.com/039-119278
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8064ea5fcc21@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270213T210000Z
 DTEND:20270213T210000Z
 SUMMARY:Environmental Science Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119303\n\
- nEnvironmental Science\n\nEvent Details Dissect an owl pellet\, bird watc
- h tour on a harbor boat exploring scenic Newport Bay\, conduct an oil spi
- ll clean up experiment\, and much more in this engaging\, hands on study 
- learning about the Earth's environment and how to protect it. Tour the Ne
- wport Sea Base Aquarium and learn how to be an aquarist taking care of th
- e variety of fish tanks on site and have the opportunity to feed the anim
- als and plants. Get hands on with our live hermit crabs and learn all abo
- ut their tank and o
+DESCRIPTION:REGISTER BY Thu Feb 11\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119303\n\nEnvironmental Science\n\nEvent
+  Details Dissect an owl pellet\, bird watch tour on a harbor boat explori
+ ng scenic Newport Bay\, conduct an oil spill clean up experiment\, and mu
+ ch more in this engaging\, hands on study learning about the Earth's envi
+ ronment and how to protect it. Tour the Newport Sea Base Aquarium and lea
+ rn how to be an aquarist taking care of the variety of fish tanks on site
+  and have the opportunity to feed the animals and plants. Get hands on wi
+ th our live hermit crabs and learn all about their tank and o
 URL:https://scoutingevent.com/039-119303
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-e78a90898290@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270220T000000Z
 DTEND:20270220T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
 LOCATION:Hubert Eaton Scout Reservation\, Cedar Glen\, California
-DESCRIPTION:Greater Los Angeles Area Council\nhttps://scoutingevent.com/03
- 3-wintercamp2027\n\nArchery\, Safeguarding Youth / YPT\n\nEvent Details H
- UBERT EATON SCOUT RESERVATION CUB SCOUT WINTER CAMP AT HUBERT EATON SCOUT
-  RESERVATION: Join us for an exciting Winter Camp at the beautiful Hubert
-  Eaton Scout Reservation\, where Cub Scouts can embrace the magic of the 
- season! This thrilling outdoor adventure offers a perfect blend of fun\, 
- learning\, and friendship\, designed for Scouts of all ages. Campers will
-  participate in a variety of winter-themed activities. Each day is filled
-  with games and challenges that encourage teamwork 
+DESCRIPTION:REGISTER BY Sun Feb 14\, 2027 11:59 PM\n\nGreater Los Angeles 
+ Area Council\nhttps://scoutingevent.com/033-wintercamp2027\n\nArchery\, S
+ afeguarding Youth / YPT\n\nEvent Details HUBERT EATON SCOUT RESERVATION C
+ UB SCOUT WINTER CAMP AT HUBERT EATON SCOUT RESERVATION: Join us for an ex
+ citing Winter Camp at the beautiful Hubert Eaton Scout Reservation\, wher
+ e Cub Scouts can embrace the magic of the season! This thrilling outdoor 
+ adventure offers a perfect blend of fun\, learning\, and friendship\, des
+ igned for Scouts of all ages. Campers will participate in a variety of wi
+ nter-themed activities. Each day is filled with games and challenges that
+  encourage teamwork 
 URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279736@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270220T010000Z
 DTEND:20270220T050000Z
 SUMMARY:CPR/AED & First Aid 2027 – Feb - CPR/AED & First Aid
@@ -483,7 +466,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b9f7e1ae4218@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270227T000000Z
 DTEND:20270227T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -501,7 +484,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267415@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270227T160000Z
 DTEND:20270228T011500Z
 SUMMARY:Fundamentals of Training I & II – Adult
@@ -520,7 +503,7 @@ URL:https://global.scoutingevent.com/047-117456
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-02-27-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270227T170000Z
 DTEND:20270227T210000Z
 SUMMARY:Railroading Merit Badge Program
@@ -535,7 +518,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-a45da12d6acc@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T000000Z
 DTEND:20270306T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -553,97 +536,98 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-cc4ca5e07867@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Canoeing Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118879\n\
- nCanoeing\n\nEvent Details Learn proper technique for canoe paddling and 
- practice different strokes\; play fun on-the-water games with our instruc
- tors such as canoe tag and more! Learn parts of the boat and paddle. Caps
- ized boat? No problem - we'll teach all participants how to right their c
- anoe anytime\, anywhere. Learn all the requirements for the Canoe Merit B
- adge while paddling around beautiful Newport Harbor. Be prepared for a sw
- imming proficiency test on the first day of class. This session runs from
-  9am
+DESCRIPTION:REGISTER BY Fri Mar 5\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-118879\n\nCanoeing\n\nEvent Details Learn
+  proper technique for canoe paddling and practice different strokes\; pla
+ y fun on-the-water games with our instructors such as canoe tag and more!
+  Learn parts of the boat and paddle. Capsized boat? No problem - we'll te
+ ach all participants how to right their canoe anytime\, anywhere. Learn a
+ ll the requirements for the Canoe Merit Badge while paddling around beaut
+ iful Newport Harbor. Be prepared for a swimming proficiency test on the f
+ irst day of class. This session runs from 9am
 URL:https://scoutingevent.com/039-118879
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-a592c6f5d9cc@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119438\n\
- nCommunication\, Public Speaking\n\nEvent Details Learn how to communicat
- e effectively in all situations whether it be a school presentation or fu
- ture job interview\, participate in mock interviews\, prepare a speech\, 
- and learn about different types of careers in Communication. Learn about 
- use of tone\, body language\, and non-verbal means of communication. Part
- icipate in fun\, interactive\, and creative games using speech and writin
- g. Public speaking fears conquered here! This session runs from 9am to 12
- pm every Saturday on March 6th\, 
+DESCRIPTION:REGISTER BY Thu Mar 4\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119438\n\nCommunication\, Public Speaking
+ \n\nEvent Details Learn how to communicate effectively in all situations 
+ whether it be a school presentation or future job interview\, participate
+  in mock interviews\, prepare a speech\, and learn about different types 
+ of careers in Communication. Learn about use of tone\, body language\, an
+ d non-verbal means of communication. Participate in fun\, interactive\, a
+ nd creative games using speech and writing. Public speaking fears conquer
+ ed here! This session runs from 9am to 12pm every Saturday on March 6th\,
+  
 URL:https://scoutingevent.com/039-119438
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-fcd8f55b3404@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118871\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Sun Feb 28\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118871\n\nCooking\n\nEvent Details (Open
+  to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics o
+ f cooking in our Cooking Merit Badge Class. Participants will cook delici
+ ous meals like grilled chicken kabobs\, grilled stacked cheese burgers\, 
+ spaghetti\, pancakes and sausage\, and loaded baked potatoes in the outdo
+ ors at NSB\, as well as practice cooking meals of their choice for their 
+ families at home. Students will also learn about nutrition\, meal plannin
+ g\, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118871
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8a01608dcb52@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119428\n\
- nFirst Aid\, CPR / AED / First Aid\n\nEvent Details From anaphylaxis\, sp
- rains\, burns to heat strokes and deep lacerations\, participants will le
- arn and practice the proper First Aid procedures for a wide variety of sc
- enarios. Get hands on learning how and when to perform First Aid and CPR\
- , as well as how to keep yourself and others safe in a multitude of envir
- onments. Electronic and sensored CPR mannequins offer a top-notch learnin
- g experience. Practice using training-grade epipens. Each participant wil
- l receive their own CPR trainin
+DESCRIPTION:REGISTER BY Fri Mar 5\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119428\n\nFirst Aid\, CPR / AED / First A
+ id\n\nEvent Details From anaphylaxis\, sprains\, burns to heat strokes an
+ d deep lacerations\, participants will learn and practice the proper Firs
+ t Aid procedures for a wide variety of scenarios. Get hands on learning h
+ ow and when to perform First Aid and CPR\, as well as how to keep yoursel
+ f and others safe in a multitude of environments. Electronic and sensored
+  CPR mannequins offer a top-notch learning experience. Practice using tra
+ ining-grade epipens. Each participant will receive their own CPR trainin
 URL:https://scoutingevent.com/039-119428
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-316ce8fefa1b@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270306T210000Z
 DTEND:20270306T210000Z
 SUMMARY:Kayaking Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118881\n\
- nKayaking\n\nEvent Details Learn proper technique for kayak paddling and 
- practice different strokes\; play fun on-the-water games with our instruc
- tors such as kayak basketball and more! Learn parts of the boat and paddl
- e. Capsized boat? No problem - we'll teach all participants how to right 
- their kayak anytime\, anywhere. Learn all the requirements for the Kayaki
- ng Merit Badge while paddling around beautiful Newport Harbor. Be prepare
- d for a swimming proficiency test on the first day of class. This class r
- uns 
+DESCRIPTION:REGISTER BY Thu Mar 4\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-118881\n\nKayaking\n\nEvent Details Learn
+  proper technique for kayak paddling and practice different strokes\; pla
+ y fun on-the-water games with our instructors such as kayak basketball an
+ d more! Learn parts of the boat and paddle. Capsized boat? No problem - w
+ e'll teach all participants how to right their kayak anytime\, anywhere. 
+ Learn all the requirements for the Kayaking Merit Badge while paddling ar
+ ound beautiful Newport Harbor. Be prepared for a swimming proficiency tes
+ t on the first day of class. This class runs 
 URL:https://scoutingevent.com/039-118881
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-4db47dce39b0@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270313T000000Z
 DTEND:20270313T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -661,26 +645,27 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-c78a21ba9740@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270313T160000Z
 DTEND:20270313T160000Z
 SUMMARY:2027 OA - Trade-O-Ree & Merit Badge Day
 LOCATION:Foothill Vineyard Church\, San Dimas\, California
-DESCRIPTION:Greater Los Angeles Area Council\nhttps://scoutingevent.com/03
- 3-OA_TRADEOREE\n\nArt\, Chess\, Collections\, Music\, Nuclear Science\, P
- ets\, Public Speaking\, Scouting Heritage\, NYLT\n\nEvent Details Do you 
- or your Scouts like to look at\, trade or collect Scouting Memorabilia-Pa
- tches\, Pins\, Books\, Neckerchiefs. Slides\, Mugs\, Pictures? Would you 
- like to enjoy an activity that is done at just about all large gatherings
-  of Scouts? Well\, here is your chance! Tuku’ut Lodge\, which is Greate
- r Los Angeles Area Council’s Order of the Arrow Lodge is holding their 
- Annual Memorabilia Show\, Trade-O-Ree and Auction on Friday and Saturday\
- , March 6th and 7th. Come to look at the various displa
+DESCRIPTION:REGISTER BY Thu Mar 11\, 2027 11:59 PM\n\nGreater Los Angeles 
+ Area Council\nhttps://scoutingevent.com/033-OA_TRADEOREE\n\nArt\, Chess\,
+  Collections\, Music\, Nuclear Science\, Pets\, Public Speaking\, Scoutin
+ g Heritage\, NYLT\n\nEvent Details Do you or your Scouts like to look at\
+ , trade or collect Scouting Memorabilia-Patches\, Pins\, Books\, Neckerch
+ iefs. Slides\, Mugs\, Pictures? Would you like to enjoy an activity that 
+ is done at just about all large gatherings of Scouts? Well\, here is your
+  chance! Tuku’ut Lodge\, which is Greater Los Angeles Area Council’s 
+ Order of the Arrow Lodge is holding their Annual Memorabilia Show\, Trade
+ -O-Ree and Auction on Friday and Saturday\, March 6th and 7th. Come to lo
+ ok at the various displa
 URL:https://scoutingevent.com/033-OA_TRADEOREE
 END:VEVENT
 BEGIN:VEVENT
 UID:279737@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270320T000000Z
 DTEND:20270320T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – Mar - CPR/AED & First Aid
@@ -699,43 +684,43 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-12d182f03cd8@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T160000Z
 DTEND:20270327T160000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118907\n\
- nCitizenship in the Nation\n\nEvent Details Discover how national decisio
- ns affect you\, your family and the community. Learn about the history an
- d functions of the federal government. Find out how to become an active p
- articipant in the life of the nation and how to voice your opinion to you
- r representatives. A pontoon boat ride will be included to visit a histor
- ical landmark on Balboa Island. Recommended for youth ages 13+. Complete 
- all requirements to receive this Eagle required merit badge. This session
-  runs from 9am to 12
+DESCRIPTION:REGISTER BY Thu Mar 25\, 2027 10:00 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118907\n\nCitizenship in the Nation\n\nE
+ vent Details Discover how national decisions affect you\, your family and
+  the community. Learn about the history and functions of the federal gove
+ rnment. Find out how to become an active participant in the life of the n
+ ation and how to voice your opinion to your representatives. A pontoon bo
+ at ride will be included to visit a historical landmark on Balboa Island.
+  Recommended for youth ages 13+. Complete all requirements to receive thi
+ s Eagle required merit badge. This session runs from 9am to 12
 URL:https://scoutingevent.com/039-118907
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-1f61b17ba261@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T160000Z
 DTEND:20270327T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118873\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Sun Mar 21\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118873\n\nCooking\n\nEvent Details (Open
+  to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics o
+ f cooking in our Cooking Merit Badge Class. Participants will cook delici
+ ous meals like grilled chicken kabobs\, grilled stacked cheese burgers\, 
+ spaghetti\, pancakes and sausage\, and loaded baked potatoes in the outdo
+ ors at NSB\, as well as practice cooking meals of their choice for their 
+ families at home. Students will also learn about nutrition\, meal plannin
+ g\, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118873
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2003366936436@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T160000Z
 DTEND:20270327T220000Z
 SUMMARY:Merit Badge Day at the Printing Museum - Mar 27\, 2027
@@ -750,7 +735,7 @@ URL:https://www.eventbrite.com/e/merit-badge-day-at-the-printing-museum-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-03-27-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T160000Z
 DTEND:20270327T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -765,151 +750,152 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6da2068be982@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T200000Z
 DTEND:20270327T200000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119279\n\
- nCitizenship in the World\n\nEvent Details Compare the duties\, rights\, 
- and obligations of citizens in the United States to those in other countr
- ies. Learn what types of governments exist\, how international law differ
- s from national law\, and why countries must cooperate to thrive economic
- ally. Study world events in relation to security\, health\, values\, geog
- raphy\, natural resources\, and climate. Recommended for youth ages 13+. 
- Complete all requirements to receive this Eagle required merit badge. Thi
- s session runs from 1pm to 
+DESCRIPTION:REGISTER BY Thu Mar 25\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119279\n\nCitizenship in the World\n\nEv
+ ent Details Compare the duties\, rights\, and obligations of citizens in 
+ the United States to those in other countries. Learn what types of govern
+ ments exist\, how international law differs from national law\, and why c
+ ountries must cooperate to thrive economically. Study world events in rel
+ ation to security\, health\, values\, geography\, natural resources\, and
+  climate. Recommended for youth ages 13+. Complete all requirements to re
+ ceive this Eagle required merit badge. This session runs from 1pm to 
 URL:https://scoutingevent.com/039-119279
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-00fe62994a55@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270327T200000Z
 DTEND:20270327T200000Z
 SUMMARY:Motorboating Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119431\n\
- nMotorboating\n\nEvent Details Drive a variety of motor boats while learn
- ing the boaters' "rules of the road". Practice safely fueling your boat\,
-  driving in a straight line\, making right-angle turns and U-turns\, anch
- oring\, docking and more! There will be 3-4 students max per boat\, with 
- an instructor on each motor boat with the participants to provide careful
-  supervision. This session runs from 1:00 pm to 4:00 pm on Saturday\, Mar
- ch 27th\, April 3rd\, and 10th. Please remember to check the attachments 
- for additional
+DESCRIPTION:REGISTER BY Thu Mar 25\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119431\n\nMotorboating\n\nEvent Details 
+ Drive a variety of motor boats while learning the boaters' "rules of the 
+ road". Practice safely fueling your boat\, driving in a straight line\, m
+ aking right-angle turns and U-turns\, anchoring\, docking and more! There
+  will be 3-4 students max per boat\, with an instructor on each motor boa
+ t with the participants to provide careful supervision. This session runs
+  from 1:00 pm to 4:00 pm on Saturday\, March 27th\, April 3rd\, and 10th.
+  Please remember to check the attachments for additional
 URL:https://scoutingevent.com/039-119431
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8ef736f04d73@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Canoeing Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118880\n\
- nCanoeing\n\nEvent Details Learn proper technique for canoe paddling and 
- practice different strokes\; play fun on-the-water games with our instruc
- tors such as canoe tag and more! Learn parts of the boat and paddle. Caps
- ized boat? No problem - we'll teach all participants how to right their c
- anoe anytime\, anywhere. Learn all the requirements for the Canoe Merit B
- adge while paddling around beautiful Newport Harbor. Be prepared for a sw
- imming proficiency test on the first day of class. This session runs from
-  9am
+DESCRIPTION:REGISTER BY Fri Apr 16\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118880\n\nCanoeing\n\nEvent Details Lear
+ n proper technique for canoe paddling and practice different strokes\; pl
+ ay fun on-the-water games with our instructors such as canoe tag and more
+ ! Learn parts of the boat and paddle. Capsized boat? No problem - we'll t
+ each all participants how to right their canoe anytime\, anywhere. Learn 
+ all the requirements for the Canoe Merit Badge while paddling around beau
+ tiful Newport Harbor. Be prepared for a swimming proficiency test on the 
+ first day of class. This session runs from 9am
 URL:https://scoutingevent.com/039-118880
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-959a3d1bfd57@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119439\n\
- nCommunication\, Public Speaking\n\nEvent Details Learn how to communicat
- e effectively in all situations whether it be a school presentation or fu
- ture job interview\, participate in mock interviews\, prepare a speech\, 
- and learn about different types of careers in Communication. Learn about 
- use of tone\, body language\, and non-verbal means of communication. Part
- icipate in fun\, interactive\, and creative games using speech and writin
- g. Public speaking fears conquered here! This session runs from 9am to 12
- pm every Saturday on April 17th\,
+DESCRIPTION:REGISTER BY Thu Apr 15\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119439\n\nCommunication\, Public Speakin
+ g\n\nEvent Details Learn how to communicate effectively in all situations
+  whether it be a school presentation or future job interview\, participat
+ e in mock interviews\, prepare a speech\, and learn about different types
+  of careers in Communication. Learn about use of tone\, body language\, a
+ nd non-verbal means of communication. Participate in fun\, interactive\, 
+ and creative games using speech and writing. Public speaking fears conque
+ red here! This session runs from 9am to 12pm every Saturday on April 17th
+ \,
 URL:https://scoutingevent.com/039-119439
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-5d69b9691de9@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118876\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Sun Apr 11\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118876\n\nCooking\n\nEvent Details (Open
+  to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics o
+ f cooking in our Cooking Merit Badge Class. Participants will cook delici
+ ous meals like grilled chicken kabobs\, grilled stacked cheese burgers\, 
+ spaghetti\, pancakes and sausage\, and loaded baked potatoes in the outdo
+ ors at NSB\, as well as practice cooking meals of their choice for their 
+ families at home. Students will also learn about nutrition\, meal plannin
+ g\, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118876
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-471e801133cf@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119429\n\
- nFirst Aid\, CPR / AED / First Aid\n\nEvent Details From anaphylaxis\, sp
- rains\, burns to heat strokes and deep lacerations\, participants will le
- arn and practice the proper First Aid procedures for a wide variety of sc
- enarios. Get hands on learning how and when to perform First Aid and CPR\
- , as well as how to keep yourself and others safe in a multitude of envir
- onments. Electronic and sensored CPR mannequins offer a top-notch learnin
- g experience. Practice using training-grade epipens. Each participant wil
- l receive their own CPR trainin
+DESCRIPTION:REGISTER BY Fri Apr 16\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119429\n\nFirst Aid\, CPR / AED / First 
+ Aid\n\nEvent Details From anaphylaxis\, sprains\, burns to heat strokes a
+ nd deep lacerations\, participants will learn and practice the proper Fir
+ st Aid procedures for a wide variety of scenarios. Get hands on learning 
+ how and when to perform First Aid and CPR\, as well as how to keep yourse
+ lf and others safe in a multitude of environments. Electronic and sensore
+ d CPR mannequins offer a top-notch learning experience. Practice using tr
+ aining-grade epipens. Each participant will receive their own CPR trainin
 URL:https://scoutingevent.com/039-119429
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-102af97598f4@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T200000Z
 DTEND:20270417T200000Z
 SUMMARY:Kayaking Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118896\n\
- nKayaking\n\nEvent Details Learn proper technique for kayak paddling and 
- practice different strokes\; play fun on-the-water games with our instruc
- tors such as kayak basketball and more! Learn parts of the boat and paddl
- e. Capsized boat? No problem - we'll teach all participants how to right 
- their kayak anytime\, anywhere. Learn all the requirements for the Kayaki
- ng Merit Badge while paddling around beautiful Newport Harbor. Be prepare
- d for a swimming proficiency test on the first day of class. This class r
- uns 
+DESCRIPTION:REGISTER BY Thu Apr 15\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-118896\n\nKayaking\n\nEvent Details Lear
+ n proper technique for kayak paddling and practice different strokes\; pl
+ ay fun on-the-water games with our instructors such as kayak basketball a
+ nd more! Learn parts of the boat and paddle. Capsized boat? No problem - 
+ we'll teach all participants how to right their kayak anytime\, anywhere.
+  Learn all the requirements for the Kayaking Merit Badge while paddling a
+ round beautiful Newport Harbor. Be prepared for a swimming proficiency te
+ st on the first day of class. This class runs 
 URL:https://scoutingevent.com/039-118896
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-5a1866f5428f@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270417T200000Z
 DTEND:20270417T200000Z
 SUMMARY:Motorboating Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119432\n\
- nMotorboating\n\nEvent Details Drive a variety of motor boats while learn
- ing the boaters' "rules of the road". Practice safely fueling your boat\,
-  driving in a straight line\, making right-angle turns and U-turns\, anch
- oring\, docking and more! There will be 3-4 students max per boat\, with 
- an instructor on each motor boat with the participants to provide careful
-  supervision. This session runs from 1:00 pm to 4:00 pm on Saturday\, Apr
- il 17th\, 24th\, and May 1st. Please remember to check the attachments fo
- r additional d
+DESCRIPTION:REGISTER BY Thu Apr 15\, 2027 11:59 PM\n\nOrange County Counci
+ l\nhttps://scoutingevent.com/039-119432\n\nMotorboating\n\nEvent Details 
+ Drive a variety of motor boats while learning the boaters' "rules of the 
+ road". Practice safely fueling your boat\, driving in a straight line\, m
+ aking right-angle turns and U-turns\, anchoring\, docking and more! There
+  will be 3-4 students max per boat\, with an instructor on each motor boa
+ t with the participants to provide careful supervision. This session runs
+  from 1:00 pm to 4:00 pm on Saturday\, April 17th\, 24th\, and May 1st. P
+ lease remember to check the attachments for additional d
 URL:https://scoutingevent.com/039-119432
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-04-24-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270424T160000Z
 DTEND:20270424T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -924,7 +910,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1222989778349@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270425T160000Z
 DTEND:20270426T010000Z
 SUMMARY:Game Design + Community with the Physics at Disney Parks
@@ -938,7 +924,7 @@ URL:https://www.eventbrite.com/e/game-design-community-with-the-physics-at
 END:VEVENT
 BEGIN:VEVENT
 UID:279738@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270501T000000Z
 DTEND:20270501T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – Apr - CPR/AED & First Aid
@@ -957,115 +943,116 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-193e3c19fa61@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119273\n\
- nCitizenship in the Nation\n\nEvent Details Discover how national decisio
- ns affect you\, your family and the community. Learn about the history an
- d functions of the federal government. Find out how to become an active p
- articipant in the life of the nation and how to voice your opinion to you
- r representatives. A pontoon boat ride will be included to visit a histor
- ical landmark on Balboa Island. Recommended for youth ages 13+. Complete 
- all requirements to receive this Eagle required merit badge. This session
-  runs from 9am to 12
+DESCRIPTION:REGISTER BY Fri May 7\, 2027 10:00 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119273\n\nCitizenship in the Nation\n\nEv
+ ent Details Discover how national decisions affect you\, your family and 
+ the community. Learn about the history and functions of the federal gover
+ nment. Find out how to become an active participant in the life of the na
+ tion and how to voice your opinion to your representatives. A pontoon boa
+ t ride will be included to visit a historical landmark on Balboa Island. 
+ Recommended for youth ages 13+. Complete all requirements to receive this
+  Eagle required merit badge. This session runs from 9am to 12
 URL:https://scoutingevent.com/039-119273
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b90f3bb2f2e5@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119441\n\
- nCommunication\, Public Speaking\n\nEvent Details Learn how to communicat
- e effectively in all situations whether it be a school presentation or fu
- ture job interview\, participate in mock interviews\, prepare a speech\, 
- and learn about different types of careers in Communication. Learn about 
- use of tone\, body language\, and non-verbal means of communication. Part
- icipate in fun\, interactive\, and creative games using speech and writin
- g. Public speaking fears conquered here! This session runs from 9am to 12
- pm every Saturday on May 8th\, 15
+DESCRIPTION:REGISTER BY Thu May 6\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119441\n\nCommunication\, Public Speaking
+ \n\nEvent Details Learn how to communicate effectively in all situations 
+ whether it be a school presentation or future job interview\, participate
+  in mock interviews\, prepare a speech\, and learn about different types 
+ of careers in Communication. Learn about use of tone\, body language\, an
+ d non-verbal means of communication. Participate in fun\, interactive\, a
+ nd creative games using speech and writing. Public speaking fears conquer
+ ed here! This session runs from 9am to 12pm every Saturday on May 8th\, 1
+ 5
 URL:https://scoutingevent.com/039-119441
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b33ef007cbfa@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-118877\n\
- nCooking\n\nEvent Details (Open to all youth\, non-Scouts welcome) Let's 
- get COOKING! Learn the basics of cooking in our Cooking Merit Badge Class
- . Participants will cook delicious meals like grilled chicken kabobs\, gr
- illed stacked cheese burgers\, spaghetti\, pancakes and sausage\, and loa
- ded baked potatoes in the outdoors at NSB\, as well as practice cooking m
- eals of their choice for their families at home. Students will also learn
-  about nutrition\, meal planning\, health and safety\, and careers in coo
- king. No n
+DESCRIPTION:REGISTER BY Sun May 2\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-118877\n\nCooking\n\nEvent Details (Open 
+ to all youth\, non-Scouts welcome) Let's get COOKING! Learn the basics of
+  cooking in our Cooking Merit Badge Class. Participants will cook delicio
+ us meals like grilled chicken kabobs\, grilled stacked cheese burgers\, s
+ paghetti\, pancakes and sausage\, and loaded baked potatoes in the outdoo
+ rs at NSB\, as well as practice cooking meals of their choice for their f
+ amilies at home. Students will also learn about nutrition\, meal planning
+ \, health and safety\, and careers in cooking. No n
 URL:https://scoutingevent.com/039-118877
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6bb9336d5c88@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119430\n\
- nFirst Aid\, CPR / AED / First Aid\n\nEvent Details From anaphylaxis\, sp
- rains\, burns to heat strokes and deep lacerations\, participants will le
- arn and practice the proper First Aid procedures for a wide variety of sc
- enarios. Get hands on learning how and when to perform First Aid and CPR\
- , as well as how to keep yourself and others safe in a multitude of envir
- onments. Electronic and sensored CPR mannequins offer a top-notch learnin
- g experience. Practice using training-grade epipens. Each participant wil
- l receive their own CPR trainin
+DESCRIPTION:REGISTER BY Fri May 7\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119430\n\nFirst Aid\, CPR / AED / First A
+ id\n\nEvent Details From anaphylaxis\, sprains\, burns to heat strokes an
+ d deep lacerations\, participants will learn and practice the proper Firs
+ t Aid procedures for a wide variety of scenarios. Get hands on learning h
+ ow and when to perform First Aid and CPR\, as well as how to keep yoursel
+ f and others safe in a multitude of environments. Electronic and sensored
+  CPR mannequins offer a top-notch learning experience. Practice using tra
+ ining-grade epipens. Each participant will receive their own CPR trainin
 URL:https://scoutingevent.com/039-119430
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-37a6092a34d1@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T200000Z
 DTEND:20270508T200000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119280\n\
- nCitizenship in the World\n\nEvent Details Compare the duties\, rights\, 
- and obligations of citizens in the United States to those in other countr
- ies. Learn what types of governments exist\, how international law differ
- s from national law\, and why countries must cooperate to thrive economic
- ally. Study world events in relation to security\, health\, values\, geog
- raphy\, natural resources\, and climate. Recommended for youth ages 13+. 
- Complete all requirements to receive this Eagle required merit badge. Thi
- s session runs from 1pm to 
+DESCRIPTION:REGISTER BY Thu May 6\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119280\n\nCitizenship in the World\n\nEve
+ nt Details Compare the duties\, rights\, and obligations of citizens in t
+ he United States to those in other countries. Learn what types of governm
+ ents exist\, how international law differs from national law\, and why co
+ untries must cooperate to thrive economically. Study world events in rela
+ tion to security\, health\, values\, geography\, natural resources\, and 
+ climate. Recommended for youth ages 13+. Complete all requirements to rec
+ eive this Eagle required merit badge. This session runs from 1pm to 
 URL:https://scoutingevent.com/039-119280
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ad25b7097a13@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T200000Z
 DTEND:20270508T200000Z
 SUMMARY:Environmental Science Merit Badge PM (Ages 11 to 17)
 LOCATION:Newport Sea Base\, Newport Beach\, California
-DESCRIPTION:Orange County Council\nhttps://scoutingevent.com/039-119425\n\
- nEnvironmental Science\n\nEvent Details Dissect an owl pellet\, bird watc
- h tour on a harbor boat exploring scenic Newport Bay\, conduct an oil spi
- ll clean up experiment\, and much more in this engaging\, hands on study 
- learning about the Earth's environment and how to protect it. Tour the Ne
- wport Sea Base Aquarium and learn how to be an aquarist taking care of th
- e variety of fish tanks on site and have the opportunity to feed the anim
- als and plants. Get hands on with our live hermit crabs and learn all abo
- ut their tank and o
+DESCRIPTION:REGISTER BY Thu May 6\, 2027 11:59 PM\n\nOrange County Council
+ \nhttps://scoutingevent.com/039-119425\n\nEnvironmental Science\n\nEvent 
+ Details Dissect an owl pellet\, bird watch tour on a harbor boat explorin
+ g scenic Newport Bay\, conduct an oil spill clean up experiment\, and muc
+ h more in this engaging\, hands on study learning about the Earth's envir
+ onment and how to protect it. Tour the Newport Sea Base Aquarium and lear
+ n how to be an aquarist taking care of the variety of fish tanks on site 
+ and have the opportunity to feed the animals and plants. Get hands on wit
+ h our live hermit crabs and learn all about their tank and o
 URL:https://scoutingevent.com/039-119425
 END:VEVENT
 BEGIN:VEVENT
 UID:279739@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270522T000000Z
 DTEND:20270522T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – May - CPR/AED & First Aid
@@ -1084,7 +1071,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-05-22-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270522T160000Z
 DTEND:20270522T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -1099,7 +1086,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:279740@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270612T000000Z
 DTEND:20270612T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – June - CPR/AED & First Aid
@@ -1118,7 +1105,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:275820@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270613T200000Z
 DTEND:20270619T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 1
@@ -1137,7 +1124,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:p-international-printing-museum-2027-06-19-326a@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270619T160000Z
 DTEND:20270619T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -1152,7 +1139,7 @@ URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:275821@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270620T200000Z
 DTEND:20270626T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 2
@@ -1171,7 +1158,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:276101@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270620T200000Z
 DTEND:20270623T163000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 1
@@ -1190,7 +1177,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:276102@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270623T200000Z
 DTEND:20270626T170000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 2
@@ -1209,7 +1196,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-06-26-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270626T160000Z
 DTEND:20270626T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -1224,7 +1211,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:268230@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T200000Z
 DTEND:20270703T160000Z
 SUMMARY:2027 Adventure Week Camp Hi-Sierra
@@ -1243,7 +1230,7 @@ URL:https://global.scoutingevent.com/055-Venturing27CHS
 END:VEVENT
 BEGIN:VEVENT
 UID:275822@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T200000Z
 DTEND:20270703T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 3
@@ -1262,7 +1249,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:276106@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T200000Z
 DTEND:20270630T170000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 3
@@ -1281,7 +1268,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:276103@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270630T200000Z
 DTEND:20270703T163000Z
 SUMMARY:CAMP WINTON CUBS 2027 – AOL and Webelos Camp
@@ -1300,7 +1287,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275823@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270704T200000Z
 DTEND:20270710T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 4
@@ -1319,7 +1306,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273327@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270704T200000Z
 DTEND:20270710T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 1
@@ -1338,7 +1325,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275824@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T200000Z
 DTEND:20270717T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 5
@@ -1357,7 +1344,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273328@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T200000Z
 DTEND:20270717T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 2
@@ -1376,7 +1363,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275825@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T200000Z
 DTEND:20270724T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 6
@@ -1395,7 +1382,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273331@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T200000Z
 DTEND:20270724T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 3
@@ -1414,7 +1401,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275826@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270725T200000Z
 DTEND:20270731T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 7
@@ -1433,7 +1420,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:280057@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T163000Z
 DTEND:20270804T193000Z
 SUMMARY:2027 Camp Cherry Valley Cub Scout Resident Camp – Session One
@@ -1452,7 +1439,7 @@ URL:https://global.scoutingevent.com/033-CCVcubcamp
 END:VEVENT
 BEGIN:VEVENT
 UID:280058@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270805T163000Z
 DTEND:20270808T193000Z
 SUMMARY:2027 Camp Cherry Valley Cub Scout Resident Camp – Session Two
@@ -1471,7 +1458,7 @@ URL:https://global.scoutingevent.com/033-CCVcubcamp
 END:VEVENT
 BEGIN:VEVENT
 UID:p-international-printing-museum-2027-08-06-326a@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270806T160000Z
 DTEND:20270806T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -1486,7 +1473,7 @@ URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:278520@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270828T150000Z
 DTEND:20270911T000000Z
 SUMMARY:2027 Yolano District Merit Badge Trail Drive – Merit Badge Trail
@@ -1510,7 +1497,7 @@ URL:https://global.scoutingevent.com/047-123287
 END:VEVENT
 BEGIN:VEVENT
 UID:p-international-printing-museum-2027-09-11-326a@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270911T160000Z
 DTEND:20270911T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -1525,7 +1512,7 @@ URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:277721@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20271009T150000Z
 DTEND:20271009T200000Z
 SUMMARY:Monster Mountain at Camp Terrorquitz 2027 – Tahquitz - Sat. MB C
@@ -1546,29 +1533,29 @@ URL:https://global.scoutingevent.com/032-MonsterMountain2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ce2cc2b9e5f0@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20271023T144500Z
 DTEND:20271023T144500Z
 SUMMARY:Merit Badge Saturday (PX)
 LOCATION:Dry Creek Ranch House\, Rio Linda / Elverta Historical Society\, 
  Rio Linda\, California
-DESCRIPTION:Greater California Council\nhttps://scoutingevent.com/047-1235
- 86\n\nAnimal Science\, Automotive Maintenance\, Chess\, Coin Collecting\,
-  Communication\, Cooking\, Dog Care\, Emergency Preparedness\, Family Lif
- e\, First Aid\, Geocaching\, Health Care Professions\, Personal Fitness\,
-  Personal Management\n\nEvent Details Pioneer Express District Merit Badg
- e Saturday Where : Rio Linda / Elverta Historical Society 6852 Dry Creek 
- Road Rio Linda\, CA 95673 When : October 23\, 2027\, 7:45 am to 4:45 pm I
- n case of inclement weather\, information about cancelation will be sent 
- out 48 hours in advance. Cost : $TBD per youth participant What to bring 
- : Lunch\, snacks\, water\, chair\, merit badge supplies\, blue cards sign
- ed by unit leader for each merit badge. This will be a Class A event\; al
- l attendees are expecte
+DESCRIPTION:REGISTER BY Tue Oct 19\, 2027 11:59 PM\n\nGreater California C
+ ouncil\nhttps://scoutingevent.com/047-123586\n\nAnimal Science\, Automoti
+ ve Maintenance\, Chess\, Coin Collecting\, Communication\, Cooking\, Dog 
+ Care\, Emergency Preparedness\, Family Life\, First Aid\, Geocaching\, He
+ alth Care Professions\, Personal Fitness\, Personal Management\n\nEvent D
+ etails Pioneer Express District Merit Badge Saturday Where : Rio Linda / 
+ Elverta Historical Society 6852 Dry Creek Road Rio Linda\, CA 95673 When 
+ : October 23\, 2027\, 7:45 am to 4:45 pm In case of inclement weather\, i
+ nformation about cancelation will be sent out 48 hours in advance. Cost :
+  $TBD per youth participant What to bring : Lunch\, snacks\, water\, chai
+ r\, merit badge supplies\, blue cards signed by unit leader for each meri
+ t badge. This will be a Class A event\; all attendees are expecte
 URL:https://scoutingevent.com/047-123586
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-10-23-519e@scout-event-finder
-DTSTAMP:20261211T060030Z
+DTSTAMP:20261212T035357Z
 DTSTART:20271023T160000Z
 DTEND:20271023T200000Z
 SUMMARY:Railroading Merit Badge Program

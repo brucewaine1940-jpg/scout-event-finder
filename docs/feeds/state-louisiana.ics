@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scout Event Finder//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Scout Events – Louisiana
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:280287@scout-event-finder
+DTSTAMP:20261212T035357Z
+DTSTART:20270115T230000Z
+DTEND:20270117T170000Z
+SUMMARY:Klondike 2027
+LOCATION:Kinsey Scout Reservation\, Stonewall\, Louisiana
+DESCRIPTION:REGISTER BY Wed Jan 13\, 2027 11:59 PM\n\nNorwela Council\nhtt
+ ps://global.scoutingevent.com/215-Klondike2027\n\n\n\nWhen & Where\nKinse
+ y Scout Reservation\nFriday 01-15-2027 5:00 PM CT to\nSunday 01-17-2027 1
+ 1:00 AM CT\nMore Information\nMap of Event\n$\nView Pricing\nCoords: 32.2
+ 08157\, -93.866266\n3492 Hwy 171\nStonewall\, Louisiana\nRegistration Clo
+ ses:\n&nbsp01-13-2027 11:59 PM\nContact\nAttachments\nHealth Form A-B\nKl
+ ondike Leader Guide 2027
+URL:https://global.scoutingevent.com/215-Klondike2027
+END:VEVENT
+BEGIN:VEVENT
+UID:275272@scout-event-finder
+DTSTAMP:20261212T035357Z
+DTSTART:20270410T130000Z
+DTEND:20270410T210000Z
+SUMMARY:Youth Sporting Clays Classic
+LOCATION:Avondale Scout Reservation\, Clinton\, Louisiana
+DESCRIPTION:REGISTER BY Wed Apr 7\, 2027 11:59 PM\n\nSouth Louisiana Counc
+ il\nhttps://global.scoutingevent.com/211-YSC_27\n\nRange Officer / Shooti
+ ng Instructor\n\nThe South Louisiana Council’s annual Youth Sporting Cl
+ ays Classic will be held on Saturday\, April 10\, 2027.\nThe Avondale Sco
+ ut Reservation will host the event again this year\, but we have a new co
+ urse location. Perkins Lodge is this year’s choice of location\, which 
+ means an all-new course design. This event is open to all registered Scou
+ ts\, BSA\, Venturers\, and Explorers. The course will consist of multiple
+  sporting clay shooting stations set throughout the Camp Tigator/Perkins 
+ Lodge area. NRA-ce
+URL:https://global.scoutingevent.com/211-YSC_27
+END:VEVENT
+BEGIN:VEVENT
+UID:281574@scout-event-finder
+DTSTAMP:20261212T035357Z
+DTSTART:20270613T190000Z
+DTEND:20270619T140000Z
+SUMMARY:2027 Summer Camp – Summer Camp Week 1
+LOCATION:Kinsey Scout Reservation\, Stonewall\, Louisiana
+DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 11:59 PM\n\nNorwela Council\nhttp
+ s://global.scoutingevent.com/215-2027SummerCamp\n\n\n\nContact\nWhen & Wh
+ ere\nSave the Date\nSummer Camp Week 1\nKinsey Scout Reservation\nSunday 
+ 06-13-2027 2:00 PM CT to\nSaturday 06-19-2027 9:00 AM CT\nMore Informatio
+ n\nMap of Session\nCoords: 32.208157\, -93.866266\n3492 Hwy 171\nStonewal
+ l\, Louisiana\nRegistration Closes:\n&nbsp06-06-2027 11:59 PM\nSave the D
+ ate\nSummer Camp Week 2\nKinsey Scout Reservation\nSunday 06-20-2027 2:00
+  PM CT to\nSaturday 06-26-2027 9:00 AM CT\nMore Information\nMap of Sessi
+ on\nCoords: 32.208157\, -93.866266\n3492 Hwy 171\nStonewall\, Louisiana
+URL:https://global.scoutingevent.com/215-2027SummerCamp
+END:VEVENT
+BEGIN:VEVENT
+UID:281575@scout-event-finder
+DTSTAMP:20261212T035357Z
+DTSTART:20270620T190000Z
+DTEND:20270626T140000Z
+SUMMARY:2027 Summer Camp – Summer Camp Week 2
+LOCATION:Kinsey Scout Reservation\, Stonewall\, Louisiana
+DESCRIPTION:REGISTER BY Sun Jun 13\, 2027 11:59 PM\n\nNorwela Council\nhtt
+ ps://global.scoutingevent.com/215-2027SummerCamp\n\n\n\nContact\nWhen & W
+ here\nSave the Date\nSummer Camp Week 1\nKinsey Scout Reservation\nSunday
+  06-13-2027 2:00 PM CT to\nSaturday 06-19-2027 9:00 AM CT\nMore Informati
+ on\nMap of Session\nCoords: 32.208157\, -93.866266\n3492 Hwy 171\nStonewa
+ ll\, Louisiana\nRegistration Closes:\n&nbsp06-06-2027 11:59 PM\nSave the 
+ Date\nSummer Camp Week 2\nKinsey Scout Reservation\nSunday 06-20-2027 2:0
+ 0 PM CT to\nSaturday 06-26-2027 9:00 AM CT\nMore Information\nMap of Sess
+ ion\nCoords: 32.208157\, -93.866266\n3492 Hwy 171\nStonewall\, Louisiana
+URL:https://global.scoutingevent.com/215-2027SummerCamp
+END:VEVENT
+END:VCALENDAR

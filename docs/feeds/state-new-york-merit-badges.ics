@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:281036@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261228T140000Z
 DTEND:20261228T170000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Mon
@@ -29,7 +29,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:281039@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261229T140000Z
 DTEND:20261229T210000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Tue
@@ -51,7 +51,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:281041@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20261230T140000Z
 DTEND:20261230T170000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Wed
@@ -73,7 +73,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:277194@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270131T140000Z
 DTEND:20270131T190000Z
 SUMMARY:Willard Mountain Scout Day
@@ -91,7 +91,7 @@ URL:https://global.scoutingevent.com/364-122569
 END:VEVENT
 BEGIN:VEVENT
 UID:265808@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270206T000000Z
 DTEND:20270207T170000Z
 SUMMARY:Welding Merit Badge
@@ -109,7 +109,7 @@ URL:https://global.scoutingevent.com/373-WMBf27
 END:VEVENT
 BEGIN:VEVENT
 UID:266830@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270227T140000Z
 DTEND:20270227T200000Z
 SUMMARY:Basic First Aid (FA) and CPR/AED Course – Basic First Aid and CP
@@ -129,7 +129,7 @@ URL:https://global.scoutingevent.com/397-117141
 END:VEVENT
 BEGIN:VEVENT
 UID:279474@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270304T230000Z
 DTEND:20270305T013000Z
 SUMMARY:Certified Angling Instructor Training
@@ -149,7 +149,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:279475@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270311T230000Z
 DTEND:20270312T013000Z
 SUMMARY:Certified Angling Instructor Training
@@ -169,7 +169,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:279985@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270313T123000Z
 DTEND:20270313T220000Z
 SUMMARY:STEM Academy
@@ -187,7 +187,7 @@ URL:https://global.scoutingevent.com/375-124028
 END:VEVENT
 BEGIN:VEVENT
 UID:279476@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270318T220000Z
 DTEND:20270319T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -207,7 +207,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:279478@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270325T220000Z
 DTEND:20270326T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -227,7 +227,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:279479@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270401T220000Z
 DTEND:20270402T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -247,7 +247,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:265818@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270402T230000Z
 DTEND:20270404T160000Z
 SUMMARY:Metal Working Merit Badge
@@ -265,7 +265,7 @@ URL:https://global.scoutingevent.com/373-mwmba27
 END:VEVENT
 BEGIN:VEVENT
 UID:279480@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270415T220000Z
 DTEND:20270416T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -285,7 +285,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:281002@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270508T160000Z
 DTEND:20270508T183000Z
 SUMMARY:Environmental Science Merit Badge @ The Rosamond Gifford Zoo – E
@@ -305,7 +305,7 @@ URL:https://global.scoutingevent.com/373-EnvironmentalScience
 END:VEVENT
 BEGIN:VEVENT
 UID:279986@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270604T220000Z
 DTEND:20270606T150000Z
 SUMMARY:STEM NOVA Camporee
@@ -323,26 +323,27 @@ URL:https://global.scoutingevent.com/375-124029
 END:VEVENT
 BEGIN:VEVENT
 UID:215563@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270612T113000Z
 DTEND:20270612T160000Z
 SUMMARY:Ranger's Fishing Derby 2027 – Fishing Derby
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-90941\n\nCamping\, Fishing\, Fly Fishing\n\n
- DRAFT EVENT INFO--Will be updated prior to registration opening\nCome on 
- out to Camp Tuscarora for a day of Fishing!\nCast your line and earn adva
- ncement at the same time!\nThe Ranger's Fishing Derby is the perfect oppo
- rtunity for the whole family to spend the morning outdoors with your fish
- ing poles!\nCub Scout Registration Includes: Breakfast\, Optional Friday 
- Night Camping\, and a lovely morning of fishing\nScouts BSA Registration 
- Includes: Breakfast\, Optional Friday Night Camping\, and a lovely morn
+DESCRIPTION:REGISTER BY Fri Jun 11\, 2027 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-90
+ 941\n\nCamping\, Fishing\, Fly Fishing\n\nDRAFT EVENT INFO--Will be updat
+ ed prior to registration opening\nCome on out to Camp Tuscarora for a day
+  of Fishing!\nCast your line and earn advancement at the same time!\nThe 
+ Ranger's Fishing Derby is the perfect opportunity for the whole family to
+  spend the morning outdoors with your fishing poles!\nCub Scout Registrat
+ ion Includes: Breakfast\, Optional Friday Night Camping\, and a lovely mo
+ rning of fishing\nScouts BSA Registration Includes: Breakfast\, Optional 
+ Friday Night Camping\, and a lovely morn
 URL:https://global.scoutingevent.com/368-90941
 END:VEVENT
 BEGIN:VEVENT
 UID:267762@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T150000Z
 DTEND:20270717T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – CIT Program
@@ -362,7 +363,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274665@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270627T170000Z
 DTEND:20270702T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Bridge Camp
@@ -381,7 +382,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:274647@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270628T040000Z
 DTEND:20270703T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 1
@@ -400,7 +401,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:276935@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270704T170000Z
 DTEND:20270711T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 1
@@ -418,7 +419,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267755@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270704T170000Z
 DTEND:20270710T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 1
@@ -438,7 +439,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274648@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270705T040000Z
 DTEND:20270710T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 2
@@ -457,7 +458,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:276936@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T170000Z
 DTEND:20270718T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 2
@@ -475,7 +476,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274630@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 1
@@ -493,7 +494,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274668@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Counselor in Training Camp (CI
@@ -513,7 +514,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:269805@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 1
@@ -531,7 +532,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267756@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 2
@@ -551,7 +552,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274649@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270712T040000Z
 DTEND:20270717T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 3
@@ -570,7 +571,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:276937@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T170000Z
 DTEND:20270725T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 3
@@ -588,7 +589,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274637@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 2
@@ -606,7 +607,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274612@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 2
@@ -624,7 +625,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:273643@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270718T170000Z
 DTEND:20270724T150000Z
 SUMMARY:Camp Wakpominee Scouts BSA Resident Camp 2027 – Scouts BSA Resid
@@ -643,7 +644,7 @@ URL:https://global.scoutingevent.com/364-WakRes27
 END:VEVENT
 BEGIN:VEVENT
 UID:274650@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270719T040000Z
 DTEND:20270724T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 4
@@ -662,7 +663,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:276938@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270725T170000Z
 DTEND:20270801T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 4
@@ -680,7 +681,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274638@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270725T170000Z
 DTEND:20270731T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 3
@@ -698,7 +699,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274613@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270725T170000Z
 DTEND:20270731T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 3
@@ -716,7 +717,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:246861@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270725T170000Z
 DTEND:20270731T160000Z
 SUMMARY:Birchbark - Adirondack Week 1 – Adirondack Week 1 Team 1
@@ -735,7 +736,7 @@ URL:https://global.scoutingevent.com/375-107345
 END:VEVENT
 BEGIN:VEVENT
 UID:274651@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270726T040000Z
 DTEND:20270731T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 5
@@ -754,7 +755,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:246828@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270731T170000Z
 DTEND:20270807T160000Z
 SUMMARY:Birchbark - Adirondack Week 2 – Adirondack Week 1 Team 2
@@ -773,7 +774,7 @@ URL:https://global.scoutingevent.com/375-107337
 END:VEVENT
 BEGIN:VEVENT
 UID:276939@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T170000Z
 DTEND:20270808T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 5
@@ -791,7 +792,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274639@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 4
@@ -809,7 +810,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274614@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 4
@@ -827,7 +828,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:246827@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T170000Z
 DTEND:20270807T160000Z
 SUMMARY:Birchbark - Adirondack Week 2 – Adirondack Week 2 Team 1
@@ -846,7 +847,7 @@ URL:https://global.scoutingevent.com/375-107337
 END:VEVENT
 BEGIN:VEVENT
 UID:267757@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 5 (STEM Week)
@@ -866,7 +867,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278737@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270801T171500Z
 DTEND:20270805T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Tusky Trades & Te
@@ -885,7 +886,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274652@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270802T040000Z
 DTEND:20270807T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 6
@@ -904,7 +905,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:274666@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270808T170000Z
 DTEND:20270813T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Fishing Camp
@@ -923,7 +924,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:274653@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270809T040000Z
 DTEND:20270814T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 7
@@ -942,7 +943,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:274664@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270815T170000Z
 DTEND:20270820T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Aquatics Camp
@@ -961,7 +962,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:274654@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270816T040000Z
 DTEND:20270821T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 8
@@ -980,7 +981,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:274655@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270823T040000Z
 DTEND:20270828T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 9
@@ -998,7 +999,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:271382@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20270911T110000Z
 DTEND:20270911T180000Z
 SUMMARY:Eagle's Flight Field Archery Classic Tournament – Participants
@@ -1017,7 +1018,7 @@ URL:https://global.scoutingevent.com/397-FieldArcheryTournament2027
 END:VEVENT
 BEGIN:VEVENT
 UID:265816@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20271008T230000Z
 DTEND:20271010T160000Z
 SUMMARY:Welding Merit Badge
@@ -1035,7 +1036,7 @@ URL:https://global.scoutingevent.com/373-116622
 END:VEVENT
 BEGIN:VEVENT
 UID:265820@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20271204T000000Z
 DTEND:20271205T170000Z
 SUMMARY:Metal Working Merit Badge
@@ -1053,121 +1054,122 @@ URL:https://global.scoutingevent.com/373-mwmbo27
 END:VEVENT
 BEGIN:VEVENT
 UID:255144@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280610T113000Z
 DTEND:20280610T160000Z
 SUMMARY:Ranger's Fishing Derby 2028 – Fishing Derby
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111121\n\nCamping\, Fishing\, Fly Fishing\n\
- nDRAFT EVENT INFO--Will be updated prior to registration opening\nCome on
-  out to Camp Tuscarora for a day of Fishing!\nCast your line and earn adv
- ancement at the same time!\nThe Ranger's Fishing Derby is the perfect opp
- ortunity for the whole family to spend the morning outdoors with your fis
- hing poles!\nCub Scout Registration Includes: Breakfast\, Optional Friday
-  Night Camping\, and a lovely morning of fishing\nScouts BSA Registration
-  Includes: Breakfast\, Optional Friday Night Camping\, and a lovely morn
+DESCRIPTION:REGISTER BY Fri Jun 9\, 2028 11:59 PM\n\nNOTE: No longer liste
+ d on scoutingevent.com - registration may be closed. Confirm with the org
+ anizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-111
+ 121\n\nCamping\, Fishing\, Fly Fishing\n\nDRAFT EVENT INFO--Will be updat
+ ed prior to registration opening\nCome on out to Camp Tuscarora for a day
+  of Fishing!\nCast your line and earn advancement at the same time!\nThe 
+ Ranger's Fishing Derby is the perfect opportunity for the whole family to
+  spend the morning outdoors with your fishing poles!\nCub Scout Registrat
+ ion Includes: Breakfast\, Optional Friday Night Camping\, and a lovely mo
+ rning of fishing\nScouts BSA Registration Includes: Breakfast\, Optional 
+ Friday Night Camping\, and a lovely morn
 URL:https://global.scoutingevent.com/368-111121
 END:VEVENT
 BEGIN:VEVENT
 UID:255157@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280702T170000Z
 DTEND:20280708T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 1
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111125\n\nCrime Prevention\, Fingerprinting\
- , Law\n\nDRAFT EVENT INFO--Will be updated prior to registration opening\
- nTuscarora Scout Reservation\nis the perfect destination for Scouts look
- ing for a memorable summer camp experience. Nestled in the foothills of t
- he Catskill Mountains on the New York/Pennsylvania border\, our 900-acre 
- camp features everything from thrilling aquatic activities on the 35-acre
-  Summit Lake to hands-on learning opportunities in Nature\, Handicraft\, 
- Scoutcraft\, Shooting Sports\, Music & Arts and more. With top-notch amen
- ities 
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-11
+ 1125\n\nCrime Prevention\, Fingerprinting\, Law\n\nDRAFT EVENT INFO--Will
+  be updated prior to registration opening\nTuscarora Scout Reservation\ni
+ s the perfect destination for Scouts looking for a memorable summer camp
+  experience. Nestled in the foothills of the Catskill Mountains on the Ne
+ w York/Pennsylvania border\, our 900-acre camp features everything from t
+ hrilling aquatic activities on the 35-acre Summit Lake to hands-on learni
+ ng opportunities in Nature\, Handicraft\, Scoutcraft\, Shooting Sports\, 
+ Music & Arts and more. With top-notch amenities 
 URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:255156@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280709T170000Z
 DTEND:20280715T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 2
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111125\n\nCrime Prevention\, Fingerprinting\
- , Law\n\nDRAFT EVENT INFO--Will be updated prior to registration opening\
- nTuscarora Scout Reservation\nis the perfect destination for Scouts look
- ing for a memorable summer camp experience. Nestled in the foothills of t
- he Catskill Mountains on the New York/Pennsylvania border\, our 900-acre 
- camp features everything from thrilling aquatic activities on the 35-acre
-  Summit Lake to hands-on learning opportunities in Nature\, Handicraft\, 
- Scoutcraft\, Shooting Sports\, Music & Arts and more. With top-notch amen
- ities 
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-11
+ 1125\n\nCrime Prevention\, Fingerprinting\, Law\n\nDRAFT EVENT INFO--Will
+  be updated prior to registration opening\nTuscarora Scout Reservation\ni
+ s the perfect destination for Scouts looking for a memorable summer camp
+  experience. Nestled in the foothills of the Catskill Mountains on the Ne
+ w York/Pennsylvania border\, our 900-acre camp features everything from t
+ hrilling aquatic activities on the 35-acre Summit Lake to hands-on learni
+ ng opportunities in Nature\, Handicraft\, Scoutcraft\, Shooting Sports\, 
+ Music & Arts and more. With top-notch amenities 
 URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:255158@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280716T170000Z
 DTEND:20280722T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 3
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111125\n\nCrime Prevention\, Fingerprinting\
- , Law\n\nDRAFT EVENT INFO--Will be updated prior to registration opening\
- nTuscarora Scout Reservation\nis the perfect destination for Scouts look
- ing for a memorable summer camp experience. Nestled in the foothills of t
- he Catskill Mountains on the New York/Pennsylvania border\, our 900-acre 
- camp features everything from thrilling aquatic activities on the 35-acre
-  Summit Lake to hands-on learning opportunities in Nature\, Handicraft\, 
- Scoutcraft\, Shooting Sports\, Music & Arts and more. With top-notch amen
- ities 
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-11
+ 1125\n\nCrime Prevention\, Fingerprinting\, Law\n\nDRAFT EVENT INFO--Will
+  be updated prior to registration opening\nTuscarora Scout Reservation\ni
+ s the perfect destination for Scouts looking for a memorable summer camp
+  experience. Nestled in the foothills of the Catskill Mountains on the Ne
+ w York/Pennsylvania border\, our 900-acre camp features everything from t
+ hrilling aquatic activities on the 35-acre Summit Lake to hands-on learni
+ ng opportunities in Nature\, Handicraft\, Scoutcraft\, Shooting Sports\, 
+ Music & Arts and more. With top-notch amenities 
 URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:255159@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280723T170000Z
 DTEND:20280729T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 4
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111125\n\nCrime Prevention\, Fingerprinting\
- , Law\n\nDRAFT EVENT INFO--Will be updated prior to registration opening\
- nTuscarora Scout Reservation\nis the perfect destination for Scouts look
- ing for a memorable summer camp experience. Nestled in the foothills of t
- he Catskill Mountains on the New York/Pennsylvania border\, our 900-acre 
- camp features everything from thrilling aquatic activities on the 35-acre
-  Summit Lake to hands-on learning opportunities in Nature\, Handicraft\, 
- Scoutcraft\, Shooting Sports\, Music & Arts and more. With top-notch amen
- ities 
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-11
+ 1125\n\nCrime Prevention\, Fingerprinting\, Law\n\nDRAFT EVENT INFO--Will
+  be updated prior to registration opening\nTuscarora Scout Reservation\ni
+ s the perfect destination for Scouts looking for a memorable summer camp
+  experience. Nestled in the foothills of the Catskill Mountains on the Ne
+ w York/Pennsylvania border\, our 900-acre camp features everything from t
+ hrilling aquatic activities on the 35-acre Summit Lake to hands-on learni
+ ng opportunities in Nature\, Handicraft\, Scoutcraft\, Shooting Sports\, 
+ Music & Arts and more. With top-notch amenities 
 URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:255160@scout-event-finder
-DTSTAMP:20261211T060031Z
+DTSTAMP:20261212T035357Z
 DTSTART:20280730T050000Z
 DTEND:20280805T150000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 5
 LOCATION:Tuscarora Scout Reservation\, Windsor\, New York
-DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
-  be closed. Confirm with the organizer.\n\nBaden-Powell Council\nhttps://
- global.scoutingevent.com/368-111125\n\nCrime Prevention\, Fingerprinting\
- , Law\n\nDRAFT EVENT INFO--Will be updated prior to registration opening\
- nTuscarora Scout Reservation\nis the perfect destination for Scouts look
- ing for a memorable summer camp experience. Nestled in the foothills of t
- he Catskill Mountains on the New York/Pennsylvania border\, our 900-acre 
- camp features everything from thrilling aquatic activities on the 35-acre
-  Summit Lake to hands-on learning opportunities in Nature\, Handicraft\, 
- Scoutcraft\, Shooting Sports\, Music & Arts and more. With top-notch amen
- ities 
+DESCRIPTION:REGISTER BY Sun Jun 18\, 2028 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nBaden-Powell Council\nhttps://global.scoutingevent.com/368-11
+ 1125\n\nCrime Prevention\, Fingerprinting\, Law\n\nDRAFT EVENT INFO--Will
+  be updated prior to registration opening\nTuscarora Scout Reservation\ni
+ s the perfect destination for Scouts looking for a memorable summer camp
+  experience. Nestled in the foothills of the Catskill Mountains on the Ne
+ w York/Pennsylvania border\, our 900-acre camp features everything from t
+ hrilling aquatic activities on the 35-acre Summit Lake to hands-on learni
+ ng opportunities in Nature\, Handicraft\, Scoutcraft\, Shooting Sports\, 
+ Music & Arts and more. With top-notch amenities 
 URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 END:VCALENDAR
