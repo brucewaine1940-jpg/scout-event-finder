@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:278225@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270130T143000Z
 DTEND:20270130T200000Z
 SUMMARY:Mesquakie District Klondike Derby – 2027 Mesquakie Klondike Derb
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/133-MSQKlondikeDerby
 END:VEVENT
 BEGIN:VEVENT
 UID:277659@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270325T000000Z
 DTEND:20270325T013000Z
 SUMMARY:Scouts BSA Resident Camp Leader Orientation – 2027 Scouts BSA Re
@@ -45,7 +45,7 @@ URL:https://global.scoutingevent.com/133-ResCampLeaderOrientation
 END:VEVENT
 BEGIN:VEVENT
 UID:275263@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270417T220000Z
 DTEND:20270418T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE & Climbing F
@@ -65,7 +65,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:262586@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270423T220000Z
 DTEND:20270425T160000Z
 SUMMARY:Mid-Iowa Council Railroad Camporee
@@ -83,7 +83,7 @@ URL:https://global.scoutingevent.com/177-railroad
 END:VEVENT
 BEGIN:VEVENT
 UID:275265@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270430T220000Z
 DTEND:20270502T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE Instructor T
@@ -102,7 +102,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:278988@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270430T223000Z
 DTEND:20270501T170000Z
 SUMMARY:BALOO Training (Basic Adult Leader Outdoor Orientation)
@@ -119,8 +119,25 @@ DESCRIPTION:REGISTER BY Fri Apr 23\, 2027 12:00 PM\n\nNortheast Iowa Counc
 URL:https://global.scoutingevent.com/178-BALOO27
 END:VEVENT
 BEGIN:VEVENT
+UID:281588@scout-event-finder
+DTSTAMP:20261213T023154Z
+DTSTART:20270430T223000Z
+DTEND:20270501T223000Z
+SUMMARY:Spring 2027 Scouts BSA IOLS Training – IOLS Adult Training
+LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
+DESCRIPTION:REGISTER BY Mon Apr 26\, 2027 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-IOLSSpring2027\n\nIOLS\, Position-Spec
+ ific Leader Training\n\nScouts BSA IOLS Adult Leader Training\nMitigwa Sc
+ out Reservation\nWhen & Where\nSave the Date\nIOLS Adult Training\nMitigw
+ a Scout Reservation\nFriday 04-30-2027 5:30 PM CT to\nSaturday 05-01-2027
+  5:30 PM CT\nMore Information\nMap of Event\nCoords: 41.947752\, -93.9125
+ 32\n1820 Magnolia Rd\nWoodward\, Iowa 50276\nRegistration Closes:\n&nbsp0
+ 4-26-2027 11:59 PM\nContact
+URL:https://global.scoutingevent.com/177-IOLSSpring2027
+END:VEVENT
+BEGIN:VEVENT
 UID:278973@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270515T140000Z
 DTEND:20270516T140000Z
 SUMMARY:Range Safety Officer Training
@@ -139,7 +156,7 @@ URL:https://global.scoutingevent.com/178-RANGE27
 END:VEVENT
 BEGIN:VEVENT
 UID:272169@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270611T210000Z
 DTEND:20270612T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Overnight (Option 1)
@@ -157,7 +174,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268073@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270612T140000Z
 DTEND:20270612T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Day Camp (Option 1)
@@ -175,7 +192,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268069@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 1
@@ -193,7 +210,7 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268070@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 2
@@ -211,7 +228,7 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268076@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270630T150000Z
 DTEND:20270703T140000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Webelos & Arrow of Light Camp
@@ -229,7 +246,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268074@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270707T140000Z
 DTEND:20270709T140000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Adventure - 3 Day/2 Nigh
@@ -248,7 +265,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268075@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270709T210000Z
 DTEND:20270710T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Overnight (Option 2)
@@ -266,7 +283,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272168@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270710T140000Z
 DTEND:20270710T213000Z
 SUMMARY:Cub Scout Summer Camps 2027 – Cub Scout Day Camp (Option 2)
@@ -284,7 +301,7 @@ URL:https://global.scoutingevent.com/178-CubCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268071@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Week 3
@@ -302,7 +319,7 @@ URL:https://global.scoutingevent.com/178-KLAUS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275266@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20271001T220000Z
 DTEND:20271002T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – Natural Rock Clim
@@ -322,7 +339,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:279085@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20271016T170000Z
 DTEND:20271016T210000Z
 SUMMARY:Cub-A-Ree – Cub-A-Ree 2027
@@ -340,7 +357,7 @@ URL:https://global.scoutingevent.com/178-CAR27
 END:VEVENT
 BEGIN:VEVENT
 UID:279949@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20271120T150000Z
 DTEND:20271120T220000Z
 SUMMARY:Merit Badge University
@@ -355,5 +372,22 @@ DESCRIPTION:REGISTER BY Wed Nov 17\, 2027 9:00 AM\n\nNortheast Iowa Counci
  lic High School or bring a sack lunch. Food will not be avaialable for pu
  rchase.\nCub Scout Catholic Emblems\nMorning Classes\nScouts BS
 URL:https://global.scoutingevent.com/178-124012
+END:VEVENT
+BEGIN:VEVENT
+UID:281592@scout-event-finder
+DTSTAMP:20261213T023154Z
+DTSTART:20280421T223000Z
+DTEND:20280422T223000Z
+SUMMARY:2028 Spring Scouts BSA IOLS Training – IOLS Adult Training
+LOCATION:Mitigwa Scout Reservation\, Woodward\, Iowa
+DESCRIPTION:REGISTER BY Mon Apr 17\, 2028 11:59 PM\n\nMid-Iowa Council\nht
+ tps://global.scoutingevent.com/177-IOLSSpring2028\n\nIOLS\, Position-Spec
+ ific Leader Training\n\nScouts BSA IOLS Adult Leader Training\nMitigwa Sc
+ out Reservation\nWhen & Where\nSave the Date\nIOLS Adult Training\nMitigw
+ a Scout Reservation\nFriday 04-21-2028 5:30 PM CT to\nSaturday 04-22-2028
+  5:30 PM CT\nMore Information\nMap of Event\nCoords: 41.947752\, -93.9125
+ 32\n1820 Magnolia Rd\nWoodward\, Iowa 50276\nRegistration Closes:\n&nbsp0
+ 4-17-2028 11:59 PM\nContact
+URL:https://global.scoutingevent.com/177-IOLSSpring2028
 END:VEVENT
 END:VCALENDAR

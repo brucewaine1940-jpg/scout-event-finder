@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:277464@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270108T230000Z
 DTEND:20270110T200000Z
 SUMMARY:Operation Icicle (Scout Weekend) – Operation Icicle BSA 2027
@@ -25,8 +25,28 @@ DESCRIPTION:REGISTER BY Sun Jan 3\, 2027 11:59 PM\n\nGamehaven Council\nht
 URL:https://global.scoutingevent.com/299-opice27s
 END:VEVENT
 BEGIN:VEVENT
+UID:278373@scout-event-finder
+DTSTAMP:20261213T023154Z
+DTSTART:20270122T220000Z
+DTEND:20270124T150000Z
+SUMMARY:Northern Tier Winter Merit Badge Weekend 2027
+LOCATION:Northern Tier\, Ely\, Minnesota
+DESCRIPTION:REGISTER BY Wed Jan 20\, 2027 11:59 PM\n\nNational Council - S
+ ummit\nhttps://global.scoutingevent.com/999-ntmbw2027\n\nAstronomy\, Ches
+ s\, Fingerprinting\, Fishing\, Skating\, Snow Sports\, Wilderness Surviva
+ l\, Cold Weather (OKPIK)\, Safeguarding Youth / YPT\n\nNorthern Tier Wint
+ er Merit Badge Weekend\nNorthern Tier is excited to welcome Scouts from t
+ he Northern Star Council for a weekend of fun in the snow\, merit badge p
+ rograms\, and a chance to learn more about Scouting’s premier winter ca
+ mping experience: Okpik!\nOur highly trained guides and volunteers will t
+ each an exciting slate of merit badges—and every badge gets a unique tw
+ ist when it’s taught in the snow! Scouts who aren’t signed up for a b
+ adge can join open program times to sample the activitie
+URL:https://global.scoutingevent.com/999-ntmbw2027
+END:VEVENT
+BEGIN:VEVENT
 UID:259236@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week One
@@ -44,7 +64,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259237@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Two
@@ -62,7 +82,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259239@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Three
@@ -80,7 +100,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259240@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270718T180000Z
 DTEND:20270724T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Four
@@ -98,7 +118,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:259241@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270725T180000Z
 DTEND:20270731T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Five
@@ -116,7 +136,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:263987@scout-event-finder
-DTSTAMP:20261212T035357Z
+DTSTAMP:20261213T023154Z
 DTSTART:20270801T180000Z
 DTEND:20270807T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Six
