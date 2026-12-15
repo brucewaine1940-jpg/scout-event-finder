@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:264232@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T140000Z
 DTEND:20270220T210000Z
 SUMMARY:Merit Badge College – Merit Badge College Con't
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/539-MBC
 END:VEVENT
 BEGIN:VEVENT
 UID:264125@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T130000Z
 DTEND:20270306T230000Z
 SUMMARY:Wilderness First Aid Training
@@ -45,7 +45,7 @@ URL:https://global.scoutingevent.com/081-WFA
 END:VEVENT
 BEGIN:VEVENT
 UID:274171@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270312T230000Z
 DTEND:20270314T160000Z
 SUMMARY:Basic Adult Leader Outdoor Orientation - BALOO (C32) - Akridge Sco
@@ -64,11 +64,10 @@ URL:https://global.scoutingevent.com/081-asrbaloo
 END:VEVENT
 BEGIN:VEVENT
 UID:267168@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270614T120000Z
 DTEND:20270618T200000Z
-SUMMARY:Del-Mar-Va Council Day Camps – Blue Hen Day Camp\, North at Over
- see Farm
+SUMMARY:Del-Mar-Va Council Day Camps – Day Camp at Oversee Farm
 LOCATION:Oversee Farm\, Wilmington\, Delaware
 DESCRIPTION:REGISTER BY Mon Jun 7\, 2027 11:59 PM\n\nDel-Mar-Va Council\nh
  ttps://global.scoutingevent.com/081-DayCamp\n\n\n\nDel-Mar-Va Council Day
@@ -83,11 +82,10 @@ URL:https://global.scoutingevent.com/081-DayCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:267165@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270621T120000Z
 DTEND:20270625T200000Z
-SUMMARY:Del-Mar-Va Council Day Camps – Chesapeake Day Camp\, North\, Elk
- ton\, MD (formerly known as Cecil Day Camp)
+SUMMARY:Del-Mar-Va Council Day Camps – Chesapeake Day Camp\, North
 LOCATION:Oversee Farm\, Wilmington\, Delaware
 DESCRIPTION:REGISTER BY Sat Jun 19\, 2027 11:59 PM\n\nDel-Mar-Va Council\n
  https://global.scoutingevent.com/081-DayCamp\n\n\n\nDel-Mar-Va Council Da
@@ -102,7 +100,7 @@ URL:https://global.scoutingevent.com/081-DayCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:267162@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270621T120000Z
 DTEND:20270621T121500Z
 SUMMARY:Del-Mar-Va Council Day Camps – Coastal Day Camp\, South\, George
@@ -121,11 +119,10 @@ URL:https://global.scoutingevent.com/081-DayCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:267164@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270712T120000Z
 DTEND:20270716T200000Z
-SUMMARY:Del-Mar-Va Council Day Camps – Blue Hen Day Camp\, South\, Newar
- k\, DE (formerly known as Iron Hill Day Camp)
+SUMMARY:Del-Mar-Va Council Day Camps – Day Camp at Lums Pond
 LOCATION:Oversee Farm\, Wilmington\, Delaware
 DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-DayCa
  mp\n\n\n\nDel-Mar-Va Council Day Camps\nWelcomes Boys & Girls 1st grade -
@@ -140,11 +137,11 @@ URL:https://global.scoutingevent.com/081-DayCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:267163@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270726T120000Z
 DTEND:20270730T203000Z
-SUMMARY:Del-Mar-Va Council Day Camps – Akridge Scout Reservation Day Cam
- p\, Dover DE
+SUMMARY:Del-Mar-Va Council Day Camps – Day Camp at Akridge Scout Reserva
+ tion
 LOCATION:Oversee Farm\, Wilmington\, Delaware
 DESCRIPTION:Del-Mar-Va Council\nhttps://global.scoutingevent.com/081-DayCa
  mp\n\n\n\nDel-Mar-Va Council Day Camps\nWelcomes Boys & Girls 1st grade -
@@ -159,7 +156,7 @@ URL:https://global.scoutingevent.com/081-DayCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:267166@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270726T120000Z
 DTEND:20270730T200000Z
 SUMMARY:Del-Mar-Va Council Day Camps – Blue Crab Day Camp\, North\, East

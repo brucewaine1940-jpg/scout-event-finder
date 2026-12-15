@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:265693@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270424T120000Z
 DTEND:20270424T220000Z
 SUMMARY:Kansas State University Merit Badge Conference- Save The Date!!
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/192-KSTATEMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:277962@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270526T133000Z
 DTEND:20270528T213000Z
 SUMMARY:Konza District Day Camp
@@ -45,21 +45,21 @@ URL:https://global.scoutingevent.com/192-KonzaDayCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277964@scout-event-finder
-DTSTAMP:20261214T022244Z
-DTSTART:20270806T220000Z
-DTEND:20270808T163000Z
+DTSTAMP:20261215T080809Z
+DTSTART:20270723T220000Z
+DTEND:20270725T163000Z
 SUMMARY:Kansas Sea Base 2027
 LOCATION:Blue Valley Yacht Club\, Manhattan\, Kansas
-DESCRIPTION:REGISTER BY Fri Jul 30\, 2027 11:59 PM\n\nCoronado Area Counci
- l\nhttps://global.scoutingevent.com/192-KansasSeaBase2027\n\nKayaking\, M
- otorboating\, Small-Boat Sailing\, Water Sports\n\nInland Water Safety & 
- Boating Weekend\nExperience an exciting and challenging weekend focused o
- n inland water safety and boating activities at\nTuttle Creek Reservoir n
- ear Manhattan\n. Scouts will receive hands-on instruction from experience
- d instructors while working on one of the following merit badges:\nSmall-
- Boat Sailing\nKayaking\nMotorboating\nWater Sports\nImportant:\nIf your S
- cout has already completed one of these merit badge classes\, please do\n
- not\nregister them for the same class again. This en
+DESCRIPTION:Coronado Area Council\nhttps://global.scoutingevent.com/192-Ka
+ nsasSeaBase2027\n\nKayaking\, Motorboating\, Small-Boat Sailing\, Water S
+ ports\n\nInland Water Safety & Boating Weekend\nExperience an exciting an
+ d challenging weekend focused on inland water safety and boating activiti
+ es at\nTuttle Creek Reservoir near Manhattan\n. Scouts will receive hands
+ -on instruction from experienced instructors while working on one of the 
+ following merit badges:\nSmall-Boat Sailing\nKayaking\nMotorboating\nWate
+ r Sports\nImportant:\nIf your Scout has already completed one of these me
+ rit badge classes\, please do\nnot\nregister them for the same class agai
+ n. This en
 URL:https://global.scoutingevent.com/192-KansasSeaBase2027
 END:VEVENT
 END:VCALENDAR

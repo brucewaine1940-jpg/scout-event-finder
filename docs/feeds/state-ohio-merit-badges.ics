@@ -7,26 +7,27 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:258351@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T133000Z
 DTEND:20270123T220000Z
 SUMMARY:Skilled Trades Day – January 2027 Skilled Trades Day
 LOCATION:Camp Friedlander\, Loveland\, Ohio
-DESCRIPTION:REGISTER BY Wed Jan 20\, 2027 11:59 PM\n\nDan Beard Council\nh
- ttps://global.scoutingevent.com/438-skilledtradesday\n\nElectricity\, Hom
- e Repairs\, Painting\, Robotics\, Welding\n\nSkilled Trades Merit Badge W
- orkshops and Career Connections\nWe are thrilled to announce that our bra
- nd new\, state-of-the-art Dever Family Foundation Skilled Trades Educatio
- n Center at Camp Friedlander is open! This center provides a safe\, effec
- tive\, and unique venue to introduce\, educate\, and instruct Scouts in s
- killed trades and the fulfilling careers they offer.\nJoin us for a fun a
- nd hands-on workshop dedicated to exploring the world of trade skills. Th
- is event will provide an opportunity to l
+DESCRIPTION:REGISTER BY Wed Jan 20\, 2027 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nDan Beard Council\nhttps://global.scoutingevent.com/438-skill
+ edtradesday\n\nElectricity\, Home Repairs\, Painting\, Robotics\, Welding
+ \n\nSkilled Trades Merit Badge Workshops and Career Connections\nWe are t
+ hrilled to announce that our brand new\, state-of-the-art Dever Family Fo
+ undation Skilled Trades Education Center at Camp Friedlander is open! Thi
+ s center provides a safe\, effective\, and unique venue to introduce\, ed
+ ucate\, and instruct Scouts in skilled trades and the fulfilling careers 
+ they offer.\nJoin us for a fun and hands-on workshop dedicated to explori
+ ng the world of trade skills. This event will provide an opportunity to l
 URL:https://global.scoutingevent.com/438-skilledtradesday
 END:VEVENT
 BEGIN:VEVENT
 UID:278388@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T133000Z
 DTEND:20270123T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Welding
@@ -46,7 +47,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:278385@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T133000Z
 DTEND:20270206T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Plumbin
@@ -66,7 +67,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:277396@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:2027 UD Merit Badge College – Session 1
@@ -87,7 +88,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277397@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T130000Z
 DTEND:20270227T170000Z
 SUMMARY:2027 UD Merit Badge College – Session 2
@@ -108,7 +109,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:258361@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T133000Z
 DTEND:20270227T220000Z
 SUMMARY:Skilled Trades Day – February 2027 Skilled Trades Day
@@ -127,7 +128,7 @@ URL:https://global.scoutingevent.com/438-skilledtradesday
 END:VEVENT
 BEGIN:VEVENT
 UID:278387@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T133000Z
 DTEND:20270306T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Electri
@@ -147,7 +148,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:277399@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T040000Z
 DTEND:20270418T035900Z
 SUMMARY:2027 UD Merit Badge College – Session 3
@@ -168,7 +169,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279229@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270607T130000Z
 DTEND:20270611T210000Z
 SUMMARY:Scuba Camp

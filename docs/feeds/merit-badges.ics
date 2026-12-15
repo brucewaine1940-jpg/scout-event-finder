@@ -6,67 +6,8 @@ X-WR-CALNAME:Scout Events – Merit Badges (US)
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:269910@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20261211T180000Z
-DTEND:20261213T180000Z
-SUMMARY:Training Climbing Level 2 - Real Rock Surfaces (Strake) – Weeken
- d Training
-LOCATION:Enchanted Rock State Natural Area\, Fredericksburg\, Texas
-DESCRIPTION:REGISTER BY Tue Dec 8\, 2026 12:00 PM\n\nSam Houston Area Coun
- cil\nhttps://global.scoutingevent.com/576-ClimbingLevel2realrock\n\nClimb
- ing\, Climbing Instructor\n\nNo Registration Needed\nClimbing Level 2 Tra
- ining\nReal Rock Surface\nClimbing Level 2 real rock training is held at 
- the\nEnchanted Rock State Natural Area\n. Climbing Level 2 tests current 
- climbing knowledge and skills\, covers the skills and information needed 
- to supervise climbing activities at permissible locations\, expands Level
-  1 knowledge using troop or personal equipment and gear brought by the pa
- rticipant. The training builds upon existing knowledge and focuses on eve
- nt and site management\, a
-URL:https://global.scoutingevent.com/576-ClimbingLevel2realrock
-END:VEVENT
-BEGIN:VEVENT
-UID:270370@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20261213T160000Z
-DTEND:20261213T200000Z
-SUMMARY:Indoor Rifle Merit Badge Day
-LOCATION:Camp Sol R Crown\, Trevor\, Wisconsin
-DESCRIPTION:REGISTER BY Fri Dec 11\, 2026 12:00 PM\n\nNortheast Illinois C
- ouncil\nhttps://global.scoutingevent.com/129-IndoorRifleMB2026Dec\n\nRifl
- e Shooting\, Merit Badge Counselor\n\nJoin us for our March indoor rifle 
- merit badge day!\nGet ready for a fun\, hands-on day of rifle shooting! T
- rained and qualified volunteers will guide Scouts BSA youth and Venturing
-  crews through the Rifle Shooting Merit Badge. Scouts can complete the ba
- dge in its entirety or focus just on the shooting portion—bring your bl
- ue card and join the fun!indoor rifle merit badge day!\nCost – one sess
- ion: 10 a.m. to 1:30 p.m. (possibly 2 p.m.)\n$10\n–\nNEIC Scouts BSA yo
- uth and Venturing crew members\n$20\n– Ou
-URL:https://global.scoutingevent.com/129-IndoorRifleMB2026Dec
-END:VEVENT
-BEGIN:VEVENT
-UID:279149@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:Online Merit Badge College – Scouting Heritage - Dec 13th - 1:00
-  pm - 3:00 pm
-LOCATION:ONLINE\, Spartanburg\, South Carolina
-DESCRIPTION:REGISTER BY Fri Nov 13\, 2026 11:59 PM\n\nPalmetto Council\nht
- tps://global.scoutingevent.com/549-onlinembc\n\nMammal Study\, Scouting H
- eritage\n\nOnline Merit Badge College\nPalmetto Council will be offering 
- several merit badge classes online this year. This is a great opportunity
-  for your scout to earn additional merit badges. The cost for each class 
- is $10/scout and is\nnon-refundable\n. Each class will be held on Zoom an
- d a link along with additional details and instructions will be sent to p
- articipants prior to the class beginning. All sessions will be recorded s
- o that scouts can go back and watch any session they may have missed or w
- ish
-URL:https://global.scoutingevent.com/549-onlinembc
-END:VEVENT
-BEGIN:VEVENT
 UID:273861@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261218T220000Z
 DTEND:20261221T220000Z
 SUMMARY:Winter Camp 2026 – Winter Camp
@@ -90,7 +31,7 @@ URL:https://global.scoutingevent.com/553-wintercamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:281071@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261218T233000Z
 DTEND:20261219T020000Z
 SUMMARY:Hawk Mountain Council Merit Badge Series – American Labor
@@ -109,7 +50,7 @@ URL:https://global.scoutingevent.com/528-124617
 END:VEVENT
 BEGIN:VEVENT
 UID:248818@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261219T000000Z
 DTEND:20261221T013000Z
 SUMMARY:National Youth Leadership Training (NYLT) Course – Session One
@@ -127,7 +68,7 @@ URL:https://global.scoutingevent.com/033-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:276409@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261219T140000Z
 DTEND:20261219T163000Z
 SUMMARY:Radio Merit Badge with NE Sci-Tech – Radio Merit Badge Session 6
@@ -145,8 +86,27 @@ DESCRIPTION:NOTE: No longer listed on scoutingevent.com - registration may
 URL:https://global.scoutingevent.com/251-RadioMB2026
 END:VEVENT
 BEGIN:VEVENT
+UID:277471@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20261219T150000Z
+DTEND:20261219T180000Z
+SUMMARY:Merit Badges at the St. Louis Aquarium – Environmental Sci 12/19
+LOCATION:St. Louis Aquarium at Union Station\, St. Louis\, Missouri
+DESCRIPTION:REGISTER BY Sat Nov 7\, 2026 11:59 PM\n\nGreater St. Louis Are
+ a Scouting\nhttps://global.scoutingevent.com/312-aquarium26\n\nEnvironmen
+ tal Science\, Oceanography\n\nOceanography or Environmental Science Merit
+  Badge Workshop at the St. Louis Aquarium\nJoin us for an exciting Oceano
+ graphy or Environmental Science Merit Badge workshop at the St. Louis Aqu
+ arium on a Saturday from 9am to 12pm! Scouts will have the opportunity to
+  learn about oceanography and earn a merit badge in a fun and interactive
+  environment.\nPlease note that registration is required to attend this e
+ vent\, and space is limited. To register\, please complete the registrati
+ on form and submit paym
+URL:https://global.scoutingevent.com/312-aquarium26
+END:VEVENT
+BEGIN:VEVENT
 UID:281239@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261219T153000Z
 DTEND:20261219T163000Z
 SUMMARY:Personal Fitness Day – Cub Scouts
@@ -165,7 +125,7 @@ URL:https://global.scoutingevent.com/512-PersonalFitness
 END:VEVENT
 BEGIN:VEVENT
 UID:249112@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261219T160000Z
 DTEND:20261219T230000Z
 SUMMARY:2026 EWU Fall Merit Badge University – Day 2 - Saturday December
@@ -185,7 +145,7 @@ URL:https://global.scoutingevent.com/611-Fall_EWU_MBU
 END:VEVENT
 BEGIN:VEVENT
 UID:258007@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261220T150000Z
 DTEND:20261223T180000Z
 SUMMARY:Winter Camp 2026 – Session 1
@@ -204,7 +164,7 @@ URL:https://global.scoutingevent.com/564-LPSRWinter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:280996@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261220T180000Z
 DTEND:20261220T223000Z
 SUMMARY:Artificial Intelligence Merit Badge – Artificial Intelligence MB
@@ -223,7 +183,7 @@ URL:https://global.scoutingevent.com/093-AI
 END:VEVENT
 BEGIN:VEVENT
 UID:280019@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261221T140000Z
 DTEND:20261221T180000Z
 SUMMARY:Military Service and Veterans Merit Badge – Military Service MB 
@@ -242,7 +202,7 @@ URL:https://global.scoutingevent.com/093-mil
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-30c82e065705@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261221T170000Z
 DTEND:20261222T000000Z
 SUMMARY:First Aid Merit Badge Day
@@ -260,7 +220,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aid-merit-badge-day/3168204
 END:VEVENT
 BEGIN:VEVENT
 UID:278211@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261222T140000Z
 DTEND:20261222T173000Z
 SUMMARY:Wildland Fire Management Merit Badge Session – Wildlands Fire Ma
@@ -280,7 +240,7 @@ URL:https://global.scoutingevent.com/553-wildlandfirembday26
 END:VEVENT
 BEGIN:VEVENT
 UID:281608@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261222T150000Z
 DTEND:20261222T170000Z
 SUMMARY:Online Merit Badge College – Cit in the Community - Dec 22nd - 1
@@ -300,7 +260,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:273313@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T140000Z
 DTEND:20261231T180000Z
 SUMMARY:2026 Winter Camp – Staff
@@ -319,7 +279,7 @@ URL:https://global.scoutingevent.com/306-WinterCamp2026
 END:VEVENT
 BEGIN:VEVENT
 UID:258008@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T150000Z
 DTEND:20261230T180000Z
 SUMMARY:Winter Camp 2026 – Session 2
@@ -338,7 +298,7 @@ URL:https://global.scoutingevent.com/564-LPSRWinter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:255890@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T154500Z
 DTEND:20261230T220000Z
 SUMMARY:2026 Winter Camp – Winter Camp
@@ -356,7 +316,7 @@ URL:https://global.scoutingevent.com/089-111522
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-7faf12eef41c@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T160000Z
 DTEND:20261227T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
@@ -374,7 +334,7 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:269353@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T180000Z
 DTEND:20261231T140000Z
 SUMMARY:Bert Adams Winter Camp 2026 – Winter Camp 2026
@@ -394,7 +354,7 @@ URL:https://global.scoutingevent.com/092-Winter26
 END:VEVENT
 BEGIN:VEVENT
 UID:269833@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T190000Z
 DTEND:20261229T230000Z
 SUMMARY:2026 Eagle Trek Winter Camp – Eagle Trek Winter Camp
@@ -413,7 +373,7 @@ URL:https://global.scoutingevent.com/559-2026EagleTrek
 END:VEVENT
 BEGIN:VEVENT
 UID:271176@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T190000Z
 DTEND:20261231T160000Z
 SUMMARY:2026 Scouts BSA Winter Camp
@@ -432,7 +392,7 @@ URL:https://global.scoutingevent.com/773-wintercamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:267384@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T190000Z
 DTEND:20261230T230000Z
 SUMMARY:Winter Camp 2026 + Dec 27-30\, 2026 – Register
@@ -452,7 +412,7 @@ URL:https://global.scoutingevent.com/070-wintercamp
 END:VEVENT
 BEGIN:VEVENT
 UID:237628@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T210000Z
 DTEND:20261230T170000Z
 SUMMARY:Winter Camp – Winter Camp 2026
@@ -473,7 +433,7 @@ URL:https://global.scoutingevent.com/251-WinterCamp2026
 END:VEVENT
 BEGIN:VEVENT
 UID:257994@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261227T230000Z
 DTEND:20270104T225900Z
 SUMMARY:Camp Kenya '26 – Camp Kenya '26 Staff
@@ -491,7 +451,7 @@ URL:https://global.scoutingevent.com/802-CampKenya26
 END:VEVENT
 BEGIN:VEVENT
 UID:273311@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T140000Z
 DTEND:20261231T180000Z
 SUMMARY:2026 Winter Camp – Winter Camp Registration
@@ -510,7 +470,7 @@ URL:https://global.scoutingevent.com/306-WinterCamp2026
 END:VEVENT
 BEGIN:VEVENT
 UID:280524@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Disabilities Awareness – Disabilities Awarenes
@@ -530,7 +490,7 @@ URL:https://global.scoutingevent.com/539-124357
 END:VEVENT
 BEGIN:VEVENT
 UID:280460@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T140000Z
 DTEND:20261228T210000Z
 SUMMARY:Merit Badge Day - Electricity – Electricity Merit Badge
@@ -549,7 +509,7 @@ URL:https://global.scoutingevent.com/539-124315
 END:VEVENT
 BEGIN:VEVENT
 UID:281036@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T140000Z
 DTEND:20261228T170000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Mon
@@ -571,7 +531,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-751790d8b120@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T160000Z
 DTEND:20261228T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
@@ -589,7 +549,7 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:274098@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T164500Z
 DTEND:20261231T000000Z
 SUMMARY:Winter Merit Badge Camp Dec. 2026 - Scouts – Winter Merit Badge 
@@ -611,7 +571,7 @@ URL:https://global.scoutingevent.com/032-wintermeritbadges
 END:VEVENT
 BEGIN:VEVENT
 UID:257993@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261228T230000Z
 DTEND:20270104T225900Z
 SUMMARY:Camp Kenya '26 – Camp Kenya
@@ -629,7 +589,7 @@ URL:https://global.scoutingevent.com/802-CampKenya26
 END:VEVENT
 BEGIN:VEVENT
 UID:277415@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261229T140000Z
 DTEND:20261229T210000Z
 SUMMARY:Merit Badge Day - Movie Making – Movie Making Merit Badge
@@ -647,7 +607,7 @@ URL:https://global.scoutingevent.com/539-122682
 END:VEVENT
 BEGIN:VEVENT
 UID:281039@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261229T140000Z
 DTEND:20261229T210000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Tue
@@ -669,7 +629,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:281611@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261229T143000Z
 DTEND:20261229T170000Z
 SUMMARY:Online Merit Badge College – Cit in the World - Dec 29th - 9:30 
@@ -689,7 +649,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-893193ed3ce0@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261229T160000Z
 DTEND:20261229T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
@@ -707,7 +667,7 @@ URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
 UID:281041@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261230T140000Z
 DTEND:20261230T170000Z
 SUMMARY:Virtual Merit Badge College | Greater Finger Lakes Council – Wed
@@ -729,7 +689,7 @@ URL:https://global.scoutingevent.com/397-124595
 END:VEVENT
 BEGIN:VEVENT
 UID:281614@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261230T150000Z
 DTEND:20261230T170000Z
 SUMMARY:Online Merit Badge College – Cit in the Community - Dec 30th - 1
@@ -749,7 +709,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ec8b32ddd98b@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20261230T160000Z
 DTEND:20261230T160000Z
 SUMMARY:Winter Break Merit Badge Days at Trask
@@ -766,26 +726,8 @@ DESCRIPTION:REGISTER BY Mon Dec 28\, 2026 11:59 PM\n\nGreater Los Angeles
 URL:https://scoutingevent.com/033-winter2026
 END:VEVENT
 BEGIN:VEVENT
-UID:276476@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20270102T140000Z
-DTEND:20270104T220000Z
-SUMMARY:2027 Winter Camp – Winter Camp
-LOCATION:Camp Horne\, Cottondale\, Alabama
-DESCRIPTION:REGISTER BY Wed Dec 30\, 2026 11:59 PM\n\nBlack Warrior Counci
- l\nhttps://global.scoutingevent.com/006-wintercamp\n\nProgramming\n\nWINT
- ER CAMP\nJANUARY 2-4\, 2027\nCAMP HORNE\nThe staff of Winter Camp 2027 we
- lcomes you to Camp Horne. We look forward to another successful year wher
- e your Scouts can continue to grow in their life journey through Scouting
- .\nWinter Camp is a wonderful place to discover new friends\, enjoy good 
- food\, and build lifelong skills through both Scouting and Venturing prog
- ram opportunities. This year’s Winter Camp will offer some different ac
- tivities and schedule from previous years! We will offer merit badg
-URL:https://global.scoutingevent.com/006-wintercamp
-END:VEVENT
-BEGIN:VEVENT
 UID:dk-aead2617cc31@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270102T170000Z
 DTEND:20270102T230000Z
 SUMMARY:First Aid/CPR/AED January 2
@@ -804,7 +746,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-january-2/3167780
 END:VEVENT
 BEGIN:VEVENT
 UID:279309@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270102T170000Z
 DTEND:20270102T203000Z
 SUMMARY:Personal Management and Family Life Merit Badges via ZOOM!
@@ -823,7 +765,7 @@ URL:https://global.scoutingevent.com/061-123737
 END:VEVENT
 BEGIN:VEVENT
 UID:281243@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270107T233000Z
 DTEND:20270108T020000Z
 SUMMARY:Hawk Mountain Council Merit Badge Series – American Labor
@@ -842,7 +784,7 @@ URL:https://global.scoutingevent.com/528-124617
 END:VEVENT
 BEGIN:VEVENT
 UID:272396@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270108T000000Z
 DTEND:20270110T000000Z
 SUMMARY:Big Sky Ski Weekend
@@ -861,7 +803,7 @@ URL:https://global.scoutingevent.com/315-bigsky
 END:VEVENT
 BEGIN:VEVENT
 UID:277464@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270108T230000Z
 DTEND:20270110T200000Z
 SUMMARY:Operation Icicle (Scout Weekend) – Operation Icicle BSA 2027
@@ -880,7 +822,7 @@ URL:https://global.scoutingevent.com/299-opice27s
 END:VEVENT
 BEGIN:VEVENT
 UID:248819@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T000000Z
 DTEND:20270111T013000Z
 SUMMARY:National Youth Leadership Training (NYLT) Course – Session Two
@@ -898,7 +840,7 @@ URL:https://global.scoutingevent.com/033-NYLT
 END:VEVENT
 BEGIN:VEVENT
 UID:278376@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T130000Z
 DTEND:20270109T210000Z
 SUMMARY:Adult Trainings at the Elkton Merit Badge College – Session 1 - 
@@ -919,7 +861,7 @@ URL:https://global.scoutingevent.com/081-ELKTraining
 END:VEVENT
 BEGIN:VEVENT
 UID:271164@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T130000Z
 DTEND:20270109T210000Z
 SUMMARY:Merit Badge College 2027 – Merit Badge College
@@ -937,7 +879,7 @@ URL:https://global.scoutingevent.com/546-119459
 END:VEVENT
 BEGIN:VEVENT
 UID:245397@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T133000Z
 DTEND:20270110T230000Z
 SUMMARY:OKPIK Cold Weather Training – Overnight Practical Session
@@ -956,7 +898,7 @@ URL:https://global.scoutingevent.com/129-OKPIK2627
 END:VEVENT
 BEGIN:VEVENT
 UID:270696@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T140000Z
 DTEND:20270109T230000Z
 SUMMARY:Delta Area Merit Badge College
@@ -974,7 +916,7 @@ URL:https://global.scoutingevent.com/558-DeltaareaMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:271910@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T143000Z
 DTEND:20270109T220000Z
 SUMMARY:2027 Horse Program – Jan 9 Veterinary Medicine/Animal Science
@@ -993,7 +935,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:278088@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T143000Z
 DTEND:20270109T220000Z
 SUMMARY:STEM University 2027 - SEMO Scouts BSA College – STEM U SEMO - S
@@ -1015,7 +957,7 @@ URL:https://global.scoutingevent.com/312-STEMUSEMOBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:275930@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T144500Z
 DTEND:20270109T214500Z
 SUMMARY:STEM University 2027 - SEMO Cub Scout College – STEM U SEMO: Cub
@@ -1035,8 +977,27 @@ DESCRIPTION:REGISTER BY Tue Jan 5\, 2027 3:30 PM\n\nGreater St. Louis Area
 URL:https://global.scoutingevent.com/312-SEMOcubs27
 END:VEVENT
 BEGIN:VEVENT
+UID:281735@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270109T150000Z
+DTEND:20270109T180000Z
+SUMMARY:Fire Safety Merit Badge - Presented by SERVPRO
+LOCATION:SERVPRO - Fenton\, Fenton\, Missouri
+DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 11:59 PM\n\nGreater St. Louis Are
+ a Scouting\nhttps://global.scoutingevent.com/312-GTfiresafety27\n\nEmerge
+ ncy Preparedness\, Fire Safety\, Merit Badge Counselor\n\nDate: Saturday\
+ , January 9\, 2027\nTime: 9:00 AM – Noon\nLocation: SERVPRO\, 232 Axmin
+ ister Drive\, Fenton\, MO 63026\nMerit Badge Counselor: Dave Schmidt\nHos
+ ted by: SERVPRO\nIn partnership with: Fenton Fire Protection District\nJo
+ in the Gravois Trail District for a hands-on Fire Safety Merit Badge Clin
+ ic hosted by SERVPRO\, with support from the Fenton Fire Protection Distr
+ ict.\nScouts will have the opportunity to learn directly from firefightin
+ g and disaster restoration professionals about fire prevention
+URL:https://global.scoutingevent.com/312-GTfiresafety27
+END:VEVENT
+BEGIN:VEVENT
 UID:273119@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T150000Z
 DTEND:20270109T210000Z
 SUMMARY:Merit Badges at the St. Louis Aquarium – Oceanography St. Louis 
@@ -1056,7 +1017,7 @@ URL:https://global.scoutingevent.com/312-aquarium26
 END:VEVENT
 BEGIN:VEVENT
 UID:280791@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T154500Z
 DTEND:20270110T010000Z
 SUMMARY:Rifle Merit Badge Make-Up (Partial Blue Card) at Firestone – Rif
@@ -1076,7 +1037,7 @@ URL:https://global.scoutingevent.com/033-rifleMBmakeupjan27
 END:VEVENT
 BEGIN:VEVENT
 UID:265558@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T164500Z
 DTEND:20270109T200000Z
 SUMMARY:Peninsulas Merit Badge Events – Merit Badge Clinic Day 1/3
@@ -1094,7 +1055,7 @@ URL:https://global.scoutingevent.com/609-PeninsulaMBC
 END:VEVENT
 BEGIN:VEVENT
 UID:273764@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T180000Z
 DTEND:20270109T220000Z
 SUMMARY:Scouting America National Capital Area Council Chess Workshop – 
@@ -1114,7 +1075,7 @@ URL:https://global.scoutingevent.com/082-120846
 END:VEVENT
 BEGIN:VEVENT
 UID:260659@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270109T190000Z
 DTEND:20270110T010000Z
 SUMMARY:Astronomy Merit Badge
@@ -1132,7 +1093,7 @@ URL:https://global.scoutingevent.com/089-113694
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1993715229922@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270112T233000Z
 DTEND:20270113T013000Z
 SUMMARY:Burpee Museum BSA: Weather - Virtual
@@ -1145,7 +1106,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-weather-virtual-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:253360@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270115T050000Z
 DTEND:20270118T180000Z
 SUMMARY:Winter Camp 2027
@@ -1164,7 +1125,7 @@ URL:https://global.scoutingevent.com/763-wintercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:279735@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270116T010000Z
 DTEND:20270116T050000Z
 SUMMARY:CPR/AED & First Aid 2027 – Jan - CPR/AED & First Aid
@@ -1182,27 +1143,8 @@ DESCRIPTION:REGISTER BY Wed Jan 13\, 2027 11:59 PM\n\nSilicon Valley Monte
 URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
-UID:270381@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20270116T130000Z
-DTEND:20270116T220000Z
-SUMMARY:Scouting in the Wild at Lion Country Safari
-LOCATION:Lion Country Safari\, Loxahatchee\, Florida
-DESCRIPTION:REGISTER BY Sat Jan 9\, 2027 11:59 PM\n\nGulf Stream Council\n
- https://global.scoutingevent.com/085-EGSITW\n\nEnvironmental Science\, Na
- ture\n\nEnjoy a thrifty day of adventure at Lion Country Safari. The Scou
- ting classes\, Drive-Through Safari\, Park\, and Adventure Park for just 
- $35!  This price includes unlimited safari trips until 4:30 pm\, access 
- to the Adventure Park\, and a 20% discount on concessions\, the Table 67 
- restaurant\, and merchandise.\nincludes:\nParticipant Special Edition Eve
- nt patch  - first 500 Scouts to register!\n20% discount at all Restauran
- ts\nCub Scout Rank Adventure Workshop/ Scouts and/or BSA Merit Badge\nDri
- ve-thru Par
-URL:https://global.scoutingevent.com/085-EGSITW
-END:VEVENT
-BEGIN:VEVENT
 UID:281323@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270116T140000Z
 DTEND:20270116T193000Z
 SUMMARY:Aviation Merit Badge Day
@@ -1221,7 +1163,7 @@ URL:https://global.scoutingevent.com/127-124719
 END:VEVENT
 BEGIN:VEVENT
 UID:279288@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270116T143000Z
 DTEND:20270116T170000Z
 SUMMARY:Photography Merit Badge with Ken Berman – Photography Merit Badg
@@ -1241,7 +1183,7 @@ URL:https://global.scoutingevent.com/251-PhotographyMB01162027
 END:VEVENT
 BEGIN:VEVENT
 UID:274988@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270116T150000Z
 DTEND:20270116T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -1259,8 +1201,27 @@ DESCRIPTION:REGISTER BY Sun Jan 3\, 2027 11:59 PM\n\nGulf Stream Council\n
 URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
+UID:270381@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270116T150000Z
+DTEND:20270116T210000Z
+SUMMARY:Scouting in the Wild at Lion Country Safari
+LOCATION:Lion Country Safari\, Loxahatchee\, Florida
+DESCRIPTION:REGISTER BY Sat Jan 9\, 2027 11:59 PM\n\nGulf Stream Council\n
+ https://global.scoutingevent.com/085-EGSITW\n\nEnvironmental Science\, Na
+ ture\n\nEnjoy a thrifty day of adventure at Lion Country Safari. The Scou
+ ting classes\, Drive-Through Safari\, Park\, and Adventure Park for just 
+ $35!  This price includes unlimited safari trips until 4:30 pm\, access 
+ to the Adventure Park\, and a 20% discount on concessions\, the Table 67 
+ restaurant\, and merchandise.\nincludes:\nParticipant Special Edition Eve
+ nt patch  - first 500 Scouts to register!\n20% discount at all Restauran
+ ts\nCub Scout Rank Adventure Workshop/ Scouts and/or BSA Merit Badge\nDri
+ ve-thru Par
+URL:https://global.scoutingevent.com/085-EGSITW
+END:VEVENT
+BEGIN:VEVENT
 UID:274989@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270117T150000Z
 DTEND:20270117T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -1279,7 +1240,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1992519616811@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270117T160000Z
 DTEND:20270117T170000Z
 SUMMARY:Burpee Museum BSA: Mammal Study Merit Badge - In Person
@@ -1293,7 +1254,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-mammal-study-merit-badg
 END:VEVENT
 BEGIN:VEVENT
 UID:260373@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270118T130000Z
 DTEND:20270118T200000Z
 SUMMARY:Merit Badge Day- CEMEX
@@ -1312,7 +1273,7 @@ URL:https://global.scoutingevent.com/089-113504
 END:VEVENT
 BEGIN:VEVENT
 UID:279377@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270120T230000Z
 DTEND:20270121T013000Z
 SUMMARY:Citizenship in the Nation Merit Badge via Zoom
@@ -1330,7 +1291,7 @@ URL:https://global.scoutingevent.com/061-123754
 END:VEVENT
 BEGIN:VEVENT
 UID:278373@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270122T220000Z
 DTEND:20270124T150000Z
 SUMMARY:Northern Tier Winter Merit Badge Weekend 2027
@@ -1350,7 +1311,7 @@ URL:https://global.scoutingevent.com/999-ntmbw2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279633@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T000000Z
 DTEND:20270124T170000Z
 SUMMARY:Rifle Merit Badge Weekend
@@ -1369,26 +1330,27 @@ URL:https://global.scoutingevent.com/089-123876
 END:VEVENT
 BEGIN:VEVENT
 UID:258351@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T133000Z
 DTEND:20270123T220000Z
 SUMMARY:Skilled Trades Day – January 2027 Skilled Trades Day
 LOCATION:Camp Friedlander\, Loveland\, Ohio
-DESCRIPTION:REGISTER BY Wed Jan 20\, 2027 11:59 PM\n\nDan Beard Council\nh
- ttps://global.scoutingevent.com/438-skilledtradesday\n\nElectricity\, Hom
- e Repairs\, Painting\, Robotics\, Welding\n\nSkilled Trades Merit Badge W
- orkshops and Career Connections\nWe are thrilled to announce that our bra
- nd new\, state-of-the-art Dever Family Foundation Skilled Trades Educatio
- n Center at Camp Friedlander is open! This center provides a safe\, effec
- tive\, and unique venue to introduce\, educate\, and instruct Scouts in s
- killed trades and the fulfilling careers they offer.\nJoin us for a fun a
- nd hands-on workshop dedicated to exploring the world of trade skills. Th
- is event will provide an opportunity to l
+DESCRIPTION:REGISTER BY Wed Jan 20\, 2027 11:59 PM\n\nNOTE: No longer list
+ ed on scoutingevent.com - registration may be closed. Confirm with the or
+ ganizer.\n\nDan Beard Council\nhttps://global.scoutingevent.com/438-skill
+ edtradesday\n\nElectricity\, Home Repairs\, Painting\, Robotics\, Welding
+ \n\nSkilled Trades Merit Badge Workshops and Career Connections\nWe are t
+ hrilled to announce that our brand new\, state-of-the-art Dever Family Fo
+ undation Skilled Trades Education Center at Camp Friedlander is open! Thi
+ s center provides a safe\, effective\, and unique venue to introduce\, ed
+ ucate\, and instruct Scouts in skilled trades and the fulfilling careers 
+ they offer.\nJoin us for a fun and hands-on workshop dedicated to explori
+ ng the world of trade skills. This event will provide an opportunity to l
 URL:https://global.scoutingevent.com/438-skilledtradesday
 END:VEVENT
 BEGIN:VEVENT
 UID:278388@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T133000Z
 DTEND:20270123T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Welding
@@ -1408,7 +1370,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:279971@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:Nuclear Science Merit Badge – Jan 2027 Nuclear Science
@@ -1426,7 +1388,7 @@ URL:https://global.scoutingevent.com/093-nucsci
 END:VEVENT
 BEGIN:VEVENT
 UID:271900@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T143000Z
 DTEND:20270123T220000Z
 SUMMARY:2027 Horse Program – Jan 23 Horsemanship Merit Badge
@@ -1445,7 +1407,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:265559@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T164500Z
 DTEND:20270123T200000Z
 SUMMARY:Peninsulas Merit Badge Events – Merit Badge Clinic Day 2/3
@@ -1463,7 +1425,7 @@ URL:https://global.scoutingevent.com/609-PeninsulaMBC
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-7b925e7e6096@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T170000Z
 DTEND:20270123T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -1481,7 +1443,7 @@ URL:https://scoutingevent.com/039-118868
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-126e2476cc4c@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T170000Z
 DTEND:20270123T170000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
@@ -1499,7 +1461,7 @@ URL:https://scoutingevent.com/039-119427
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-01-23-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T170000Z
 DTEND:20270123T210000Z
 SUMMARY:Railroading Merit Badge Program
@@ -1514,7 +1476,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-1d00ad0c4e4a@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270123T180000Z
 DTEND:20270124T000000Z
 SUMMARY:Search and Rescue (SAR) Merit Badge Day at MSR
@@ -1533,7 +1495,7 @@ URL:https://sdicbsa.doubleknot.com/event/search-and-rescue-sar-merit-badge
 END:VEVENT
 BEGIN:VEVENT
 UID:276971@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T130000Z
 DTEND:20270130T210000Z
 SUMMARY:2027 Colonial Virginia Council Merit Badge University – Weekend 
@@ -1557,7 +1519,7 @@ URL:https://global.scoutingevent.com/595-cvcmbu2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278206@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T130000Z
 DTEND:20270130T213000Z
 SUMMARY:Scouts BSA Law Merit Badge Day
@@ -1575,7 +1537,7 @@ URL:https://global.scoutingevent.com/553-lawday27
 END:VEVENT
 BEGIN:VEVENT
 UID:278394@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T140000Z
 DTEND:20270130T220000Z
 SUMMARY:2027 STEM University SIUE Scouts BSA + Venturing Colleges – STEM
@@ -1598,7 +1560,7 @@ URL:https://global.scoutingevent.com/312-stemusiuesbsa27
 END:VEVENT
 BEGIN:VEVENT
 UID:278244@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T140000Z
 DTEND:20270130T190000Z
 SUMMARY:MLGW Amped Up for Scouting 2027 – Amped Up for Scouts Day 1 Ener
@@ -1618,7 +1580,7 @@ URL:https://global.scoutingevent.com/558-MLGW27
 END:VEVENT
 BEGIN:VEVENT
 UID:263860@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T141500Z
 DTEND:20270130T231500Z
 SUMMARY:Northern Lights Merit Badge Academy - Sun Prairie
@@ -1641,7 +1603,7 @@ URL:https://global.scoutingevent.com/620-NorthernLightsAcademy_Sun_Prairie
 END:VEVENT
 BEGIN:VEVENT
 UID:271905@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T143000Z
 DTEND:20270130T220000Z
 SUMMARY:2027 Horse Program – Jan 30 Horsemanship Merit Badge
@@ -1660,7 +1622,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:278393@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T144500Z
 DTEND:20270130T211500Z
 SUMMARY:STEM University 2027 - SIUE Cub Scout College – Cub Scout Colleg
@@ -1681,7 +1643,7 @@ URL:https://global.scoutingevent.com/312-stemusiuecs27
 END:VEVENT
 BEGIN:VEVENT
 UID:279436@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T150000Z
 DTEND:20270130T170000Z
 SUMMARY:AE (Angling Educator) Course – Session 1 of 2
@@ -1700,7 +1662,7 @@ URL:https://global.scoutingevent.com/802-AE27
 END:VEVENT
 BEGIN:VEVENT
 UID:280792@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T160000Z
 DTEND:20270130T210000Z
 SUMMARY:Women on Target Gun Safety and Rifle Shooting Clinic for Women at 
@@ -1720,7 +1682,7 @@ URL:https://global.scoutingevent.com/033-womenontargetjan27
 END:VEVENT
 BEGIN:VEVENT
 UID:277194@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270131T140000Z
 DTEND:20270131T190000Z
 SUMMARY:Willard Mountain Scout Day
@@ -1738,7 +1700,7 @@ URL:https://global.scoutingevent.com/364-122569
 END:VEVENT
 BEGIN:VEVENT
 UID:255726@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270205T220000Z
 DTEND:20270206T230000Z
 SUMMARY:Lincolnway Klondike Derby 27
@@ -1758,7 +1720,7 @@ URL:https://global.scoutingevent.com/157-111464
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-77dcc036f180@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T000000Z
 DTEND:20270206T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -1777,7 +1739,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:265808@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T000000Z
 DTEND:20270207T170000Z
 SUMMARY:Welding Merit Badge
@@ -1795,7 +1757,7 @@ URL:https://global.scoutingevent.com/373-WMBf27
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6824b70b2033@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T020000Z
 DTEND:20270206T020000Z
 SUMMARY:Wiatava Lodge Annual Trade-O-Ree
@@ -1814,7 +1776,7 @@ URL:https://scoutingevent.com/039-TradeoRee2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274182@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T050000Z
 DTEND:20270207T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 2/6: First Aid
@@ -1833,7 +1795,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:278407@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T130000Z
 DTEND:20270206T210000Z
 SUMMARY:Adult Trainings at the UMES Merit Badge College – Session 1 - Fe
@@ -1854,7 +1816,7 @@ URL:https://global.scoutingevent.com/081-UMESTrain
 END:VEVENT
 BEGIN:VEVENT
 UID:257463@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T130000Z
 DTEND:20270206T203000Z
 SUMMARY:Pioneer Trails Webelos & Arrow of Light Lock-In
@@ -1872,7 +1834,7 @@ URL:https://global.scoutingevent.com/165-112050
 END:VEVENT
 BEGIN:VEVENT
 UID:274861@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T133000Z
 DTEND:20270206T220000Z
 SUMMARY:Shooting Sports Merit Badge Day – Rifle Merit Badge
@@ -1891,7 +1853,7 @@ URL:https://global.scoutingevent.com/093-121383
 END:VEVENT
 BEGIN:VEVENT
 UID:278385@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T133000Z
 DTEND:20270206T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Plumbin
@@ -1911,7 +1873,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:278245@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T140000Z
 DTEND:20270206T190000Z
 SUMMARY:MLGW Amped Up for Scouting 2027 – Amped Up for Scouts Day 2 Elec
@@ -1931,7 +1893,7 @@ URL:https://global.scoutingevent.com/558-MLGW27
 END:VEVENT
 BEGIN:VEVENT
 UID:272667@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T140000Z
 DTEND:20270206T190000Z
 SUMMARY:Merit Badge College-Frontier Trails – Session 1
@@ -1950,7 +1912,7 @@ URL:https://global.scoutingevent.com/662-FTMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:271932@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T143000Z
 DTEND:20270206T220000Z
 SUMMARY:2027 Horse Program – Feb 6 Veterianry Medicine/Animal Science
@@ -1969,7 +1931,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:279437@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T150000Z
 DTEND:20270206T170000Z
 SUMMARY:AE (Angling Educator) Course – Session 2 of 2
@@ -1988,7 +1950,7 @@ URL:https://global.scoutingevent.com/802-AE27
 END:VEVENT
 BEGIN:VEVENT
 UID:279874@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T150000Z
 DTEND:20270206T190000Z
 SUMMARY:Polar Challenge
@@ -2007,7 +1969,7 @@ URL:https://global.scoutingevent.com/089-Polarchallenge27
 END:VEVENT
 BEGIN:VEVENT
 UID:265560@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270206T164500Z
 DTEND:20270206T200000Z
 SUMMARY:Peninsulas Merit Badge Events – Merit Badge Clinic Day 3/3
@@ -2025,7 +1987,7 @@ URL:https://global.scoutingevent.com/609-PeninsulaMBC
 END:VEVENT
 BEGIN:VEVENT
 UID:277507@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270212T150000Z
 DTEND:20270212T183000Z
 SUMMARY:Art Merit Badge – Jan 2027 Art
@@ -2044,7 +2006,7 @@ URL:https://global.scoutingevent.com/093-artmb
 END:VEVENT
 BEGIN:VEVENT
 UID:276821@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270212T223000Z
 DTEND:20270215T023000Z
 SUMMARY:GSR Cabin Camping Weekend
@@ -2063,7 +2025,7 @@ URL:https://global.scoutingevent.com/272-CabinCamping27
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-19cadd47cc79@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T000000Z
 DTEND:20270213T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -2082,7 +2044,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278695@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T130000Z
 DTEND:20270213T213000Z
 SUMMARY:2027 Merit Badge College
@@ -2104,7 +2066,7 @@ URL:https://global.scoutingevent.com/533-2027_MeritBadgeCollege
 END:VEVENT
 BEGIN:VEVENT
 UID:277396@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:2027 UD Merit Badge College – Session 1
@@ -2125,7 +2087,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:269914@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -2145,7 +2107,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:280292@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T140000Z
 DTEND:20270213T170000Z
 SUMMARY:2026 Merit Badge Saturdays - Traffic Safety
@@ -2164,7 +2126,7 @@ URL:https://global.scoutingevent.com/713-124222
 END:VEVENT
 BEGIN:VEVENT
 UID:278246@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T140000Z
 DTEND:20270213T190000Z
 SUMMARY:MLGW Amped Up for Scouting 2027 – Amped Up for Scouts Day 3 Elec
@@ -2184,7 +2146,7 @@ URL:https://global.scoutingevent.com/558-MLGW27
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ee67d24141bf@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
@@ -2202,7 +2164,7 @@ URL:https://scoutingevent.com/039-118906
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-4ce248af6eab@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
@@ -2221,7 +2183,7 @@ URL:https://scoutingevent.com/039-119437
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-19c0777c1206@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T170000Z
 DTEND:20270213T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -2239,7 +2201,7 @@ URL:https://scoutingevent.com/039-118870
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2003365681683@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T170000Z
 DTEND:20270213T230000Z
 SUMMARY:Merit Badge Day at the Printing Museum - Sat\, Feb 13\, 2027
@@ -2254,7 +2216,7 @@ URL:https://www.eventbrite.com/e/merit-badge-day-at-the-printing-museum-sa
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-3c8fc1a5763e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T210000Z
 DTEND:20270213T210000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
@@ -2272,7 +2234,7 @@ URL:https://scoutingevent.com/039-119278
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8064ea5fcc21@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270213T210000Z
 DTEND:20270213T210000Z
 SUMMARY:Environmental Science Merit Badge PM (Ages 11 to 17)
@@ -2290,7 +2252,7 @@ URL:https://scoutingevent.com/039-119303
 END:VEVENT
 BEGIN:VEVENT
 UID:276833@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270215T140000Z
 DTEND:20270215T210000Z
 SUMMARY:Merit Badge Day - Engineering – Engineering Merit Badge
@@ -2309,7 +2271,7 @@ URL:https://global.scoutingevent.com/539-122362
 END:VEVENT
 BEGIN:VEVENT
 UID:270512@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270219T220000Z
 DTEND:20270221T160000Z
 SUMMARY:Rescueree
@@ -2328,7 +2290,7 @@ URL:https://global.scoutingevent.com/089-119039
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-e78a90898290@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T000000Z
 DTEND:20270220T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -2347,7 +2309,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279736@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T010000Z
 DTEND:20270220T050000Z
 SUMMARY:CPR/AED & First Aid 2027 – Feb - CPR/AED & First Aid
@@ -2366,7 +2328,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:275048@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T133000Z
 DTEND:20270220T223000Z
 SUMMARY:STEM Merit Badge College
@@ -2385,7 +2347,7 @@ URL:https://global.scoutingevent.com/662-STEM
 END:VEVENT
 BEGIN:VEVENT
 UID:271973@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T140000Z
 DTEND:20270220T210000Z
 SUMMARY:DaVinci Science Center Merit Badge Days – Composite Materials Me
@@ -2405,7 +2367,7 @@ URL:https://global.scoutingevent.com/502-DaVinciMBdays
 END:VEVENT
 BEGIN:VEVENT
 UID:272668@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T140000Z
 DTEND:20270220T190000Z
 SUMMARY:Merit Badge College-Frontier Trails – Session 2
@@ -2424,7 +2386,7 @@ URL:https://global.scoutingevent.com/662-FTMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:270808@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T140000Z
 DTEND:20270220T213000Z
 SUMMARY:UT Martin Merit Badge Workshop
@@ -2445,7 +2407,7 @@ URL:https://global.scoutingevent.com/559-2027UTMMeritBadge
 END:VEVENT
 BEGIN:VEVENT
 UID:271916@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T143000Z
 DTEND:20270220T220000Z
 SUMMARY:2027 Horse Program – Feb 20 Horsemanship Merit Badge
@@ -2464,7 +2426,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:272858@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T143000Z
 DTEND:20270220T183000Z
 SUMMARY:Stamp Collecting Merit Badge- Clearwater Stamp Club
@@ -2483,7 +2445,7 @@ URL:https://global.scoutingevent.com/089-120401
 END:VEVENT
 BEGIN:VEVENT
 UID:276795@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270220T150000Z
 DTEND:20270220T181500Z
 SUMMARY:Quiver Fest – Cub Scouts 10:45-12:15 PM
@@ -2502,7 +2464,7 @@ URL:https://global.scoutingevent.com/129-QuiverFestFeb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1992520625829@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270223T233000Z
 DTEND:20270224T013000Z
 SUMMARY:Burpee Museum BSA: Soil & Water Conservation Merit Badge - Virtual
@@ -2516,7 +2478,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-soil-water-conservation
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b9f7e1ae4218@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T000000Z
 DTEND:20270227T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -2534,7 +2496,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:276972@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T130000Z
 DTEND:20270227T210000Z
 SUMMARY:2027 Colonial Virginia Council Merit Badge University – Weekend 
@@ -2558,7 +2520,7 @@ URL:https://global.scoutingevent.com/595-cvcmbu2027
 END:VEVENT
 BEGIN:VEVENT
 UID:277397@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T130000Z
 DTEND:20270227T170000Z
 SUMMARY:2027 UD Merit Badge College – Session 2
@@ -2579,7 +2541,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271603@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T130000Z
 DTEND:20270227T190000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -2599,7 +2561,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:258361@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T133000Z
 DTEND:20270227T220000Z
 SUMMARY:Skilled Trades Day – February 2027 Skilled Trades Day
@@ -2618,7 +2580,7 @@ URL:https://global.scoutingevent.com/438-skilledtradesday
 END:VEVENT
 BEGIN:VEVENT
 UID:266830@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T140000Z
 DTEND:20270227T200000Z
 SUMMARY:Basic First Aid (FA) and CPR/AED Course – Basic First Aid and CP
@@ -2638,7 +2600,7 @@ URL:https://global.scoutingevent.com/397-117141
 END:VEVENT
 BEGIN:VEVENT
 UID:271917@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T143000Z
 DTEND:20270227T220000Z
 SUMMARY:2027 Horse Program – Feb 27 Horsemanship Merit Badge
@@ -2657,7 +2619,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:278397@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T143000Z
 DTEND:20270227T220000Z
 SUMMARY:STEM University 2027 - SIUC Scouts BSA College – STEM U SIUC: Sc
@@ -2680,7 +2642,7 @@ URL:https://global.scoutingevent.com/312-stemusiussbsa27
 END:VEVENT
 BEGIN:VEVENT
 UID:260539@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T143000Z
 DTEND:20270227T230000Z
 SUMMARY:Sea Scout TACK Training Day 2027
@@ -2698,7 +2660,7 @@ URL:https://global.scoutingevent.com/127-TACK2027
 END:VEVENT
 BEGIN:VEVENT
 UID:273121@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T150000Z
 DTEND:20270227T180000Z
 SUMMARY:Merit Badges at the St. Louis Aquarium – Environmental Science S
@@ -2718,7 +2680,7 @@ URL:https://global.scoutingevent.com/312-aquarium26
 END:VEVENT
 BEGIN:VEVENT
 UID:267415@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T160000Z
 DTEND:20270228T011500Z
 SUMMARY:Fundamentals of Training I & II – Adult
@@ -2737,7 +2699,7 @@ URL:https://global.scoutingevent.com/047-117456
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-02-27-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270227T170000Z
 DTEND:20270227T210000Z
 SUMMARY:Railroading Merit Badge Program
@@ -2752,7 +2714,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:279474@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270304T230000Z
 DTEND:20270305T013000Z
 SUMMARY:Certified Angling Instructor Training
@@ -2772,7 +2734,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-a45da12d6acc@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T000000Z
 DTEND:20270306T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -2790,7 +2752,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278387@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T133000Z
 DTEND:20270306T203000Z
 SUMMARY:Skilled Trades Education Center - Merit Badge Weekends – Electri
@@ -2810,7 +2772,7 @@ URL:https://global.scoutingevent.com/433-SkilledTrades
 END:VEVENT
 BEGIN:VEVENT
 UID:270123@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T140000Z
 DTEND:20270306T230000Z
 SUMMARY:2027 Texas Fin-Fur-Con (TFFC)
@@ -2829,7 +2791,7 @@ URL:https://global.scoutingevent.com/571-2027TFFC
 END:VEVENT
 BEGIN:VEVENT
 UID:271934@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T143000Z
 DTEND:20270306T220000Z
 SUMMARY:2027 Horse Program – Mar 6 Veterinary Medicine/Animal Science
@@ -2848,7 +2810,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:275125@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T150000Z
 DTEND:20270306T210000Z
 SUMMARY:2027 Gravois Trail Citizenship in the Nation Merit Badge Class
@@ -2868,7 +2830,7 @@ URL:https://global.scoutingevent.com/312-27GTCINMB
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-cc4ca5e07867@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Canoeing Merit Badge AM (Ages 11 to 17)
@@ -2886,7 +2848,7 @@ URL:https://scoutingevent.com/039-118879
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-a592c6f5d9cc@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
@@ -2905,7 +2867,7 @@ URL:https://scoutingevent.com/039-119438
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-fcd8f55b3404@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -2923,7 +2885,7 @@ URL:https://scoutingevent.com/039-118871
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8a01608dcb52@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T170000Z
 DTEND:20270306T170000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
@@ -2940,8 +2902,28 @@ DESCRIPTION:REGISTER BY Fri Mar 5\, 2027 11:59 PM\n\nOrange County Council
 URL:https://scoutingevent.com/039-119428
 END:VEVENT
 BEGIN:VEVENT
+UID:281745@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270306T170000Z
+DTEND:20270306T230000Z
+SUMMARY:HAT - Canoeing the Lower Colorado Training
+LOCATION:Frank G. Bonelli Regional Park\, San Dimas CA\, Sailboat Cove Ent
+ rance\, San Dimas\, California
+DESCRIPTION:REGISTER BY Sun Feb 28\, 2027 11:59 PM\n\nGreater Los Angeles 
+ Area Council\nhttps://global.scoutingevent.com/033-CanoeingtheLowerColora
+ doTraining\n\nCanoeing\, Aquatics (Lifeguard / Water Rescue)\n\nPURPOSE:\
+ nTo train adult leaders to safely take their unit on a multiple day trip 
+ on the lower Colorado River (Hoover Dam to Martinez lake).\nFamiliarize t
+ he Scouter with appropriate treks via maps and verbal description. -Teach
+  the Scouter basic canoeing techniques\, emphasizing practical canoeing v
+ s. technique (i.e.\, not the canoeing merit badge).\nTeach the Scouter ap
+ propriate meal planning similar to what a car camping troop may use\, in 
+ addition to backpacking/canoeing style cuisine.\nGive Scoute
+URL:https://global.scoutingevent.com/033-CanoeingtheLowerColoradoTraining
+END:VEVENT
+BEGIN:VEVENT
 UID:bp-316ce8fefa1b@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T210000Z
 DTEND:20270306T210000Z
 SUMMARY:Kayaking Merit Badge PM (Ages 11 to 17)
@@ -2959,7 +2941,7 @@ URL:https://scoutingevent.com/039-118881
 END:VEVENT
 BEGIN:VEVENT
 UID:270365@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270307T160000Z
 DTEND:20270307T200000Z
 SUMMARY:Indoor Rifle Merit Badge Day
@@ -2978,7 +2960,7 @@ URL:https://global.scoutingevent.com/129-IndoorRifleMB2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279475@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270311T230000Z
 DTEND:20270312T013000Z
 SUMMARY:Certified Angling Instructor Training
@@ -2998,7 +2980,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-4db47dce39b0@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T000000Z
 DTEND:20270313T000000Z
 SUMMARY:HESR Camp Pollock Winter Camp 2027
@@ -3016,7 +2998,7 @@ URL:https://scoutingevent.com/033-wintercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274183@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T050000Z
 DTEND:20270314T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 3/13: Fire & Steel
@@ -3035,7 +3017,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:279985@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T123000Z
 DTEND:20270313T220000Z
 SUMMARY:STEM Academy
@@ -3053,7 +3035,7 @@ URL:https://global.scoutingevent.com/375-124028
 END:VEVENT
 BEGIN:VEVENT
 UID:278377@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T130000Z
 DTEND:20270313T210000Z
 SUMMARY:Adult Trainings at the Elkton Merit Badge College – Session 2 - 
@@ -3074,7 +3056,7 @@ URL:https://global.scoutingevent.com/081-ELKTraining
 END:VEVENT
 BEGIN:VEVENT
 UID:280293@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T140000Z
 DTEND:20270313T170000Z
 SUMMARY:2026 Merit Badge Saturdays - Citizenship in the World
@@ -3093,7 +3075,7 @@ URL:https://global.scoutingevent.com/713-124223
 END:VEVENT
 BEGIN:VEVENT
 UID:270124@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T140000Z
 DTEND:20270313T200000Z
 SUMMARY:Merit Badge University & University of Scouting – Merit Badge Un
@@ -3116,7 +3098,7 @@ URL:https://global.scoutingevent.com/553-mbuuos27
 END:VEVENT
 BEGIN:VEVENT
 UID:271936@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T143000Z
 DTEND:20270313T220000Z
 SUMMARY:2027 Horse Program – Mar 13 Horsemanship Merit Badge
@@ -3135,7 +3117,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:275371@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T150000Z
 DTEND:20270313T180000Z
 SUMMARY:Railroad Merit Badge Day – March
@@ -3154,7 +3136,7 @@ URL:https://global.scoutingevent.com/620-Railroad
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-c78a21ba9740@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270313T160000Z
 DTEND:20270313T160000Z
 SUMMARY:2027 OA - Trade-O-Ree & Merit Badge Day
@@ -3174,7 +3156,7 @@ URL:https://scoutingevent.com/033-OA_TRADEOREE
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1993715810659@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270316T223000Z
 DTEND:20270317T003000Z
 SUMMARY:Burpee Museum BSA: Forestry - Virtual
@@ -3187,7 +3169,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-forestry-virtual-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:279476@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270318T220000Z
 DTEND:20270319T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -3207,7 +3189,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:279737@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270320T000000Z
 DTEND:20270320T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – Mar - CPR/AED & First Aid
@@ -3226,7 +3208,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:278408@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270320T120000Z
 DTEND:20270320T200000Z
 SUMMARY:Adult Trainings at the UMES Merit Badge College – Session 2 - Ma
@@ -3247,7 +3229,7 @@ URL:https://global.scoutingevent.com/081-UMESTrain
 END:VEVENT
 BEGIN:VEVENT
 UID:271937@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270320T133000Z
 DTEND:20270320T210000Z
 SUMMARY:2027 Horse Program – Mar 20 Horsemanship Merit Badge
@@ -3266,7 +3248,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:275499@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270320T160000Z
 DTEND:20270320T190000Z
 SUMMARY:Fish & Wildlife Management Merit Badge (CWSC)
@@ -3285,7 +3267,7 @@ URL:https://global.scoutingevent.com/033-121701
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1993714939052@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270321T150000Z
 DTEND:20270321T170000Z
 SUMMARY:Burpee Museum BSA: Oceanography - In Person
@@ -3298,7 +3280,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-oceanography-in-person-
 END:VEVENT
 BEGIN:VEVENT
 UID:279478@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270325T220000Z
 DTEND:20270326T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -3318,7 +3300,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:261045@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T130000Z
 DTEND:20270327T230000Z
 SUMMARY:USA Archery LEVEL 1 – USA Archery LEVEL 1 Practical - Spring
@@ -3337,7 +3319,7 @@ URL:https://global.scoutingevent.com/662-113928
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-12d182f03cd8@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T160000Z
 DTEND:20270327T160000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
@@ -3355,7 +3337,7 @@ URL:https://scoutingevent.com/039-118907
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-1f61b17ba261@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T160000Z
 DTEND:20270327T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -3373,7 +3355,7 @@ URL:https://scoutingevent.com/039-118873
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-2003366936436@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T160000Z
 DTEND:20270327T220000Z
 SUMMARY:Merit Badge Day at the Printing Museum - Mar 27\, 2027
@@ -3388,7 +3370,7 @@ URL:https://www.eventbrite.com/e/merit-badge-day-at-the-printing-museum-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-03-27-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T160000Z
 DTEND:20270327T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -3403,7 +3385,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6da2068be982@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T200000Z
 DTEND:20270327T200000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
@@ -3421,7 +3403,7 @@ URL:https://scoutingevent.com/039-119279
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-00fe62994a55@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270327T200000Z
 DTEND:20270327T200000Z
 SUMMARY:Motorboating Merit Badge PM (Ages 11 to 17)
@@ -3439,7 +3421,7 @@ URL:https://scoutingevent.com/039-119431
 END:VEVENT
 BEGIN:VEVENT
 UID:279479@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270401T220000Z
 DTEND:20270402T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -3459,7 +3441,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:274361@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270402T170000Z
 DTEND:20270403T020000Z
 SUMMARY:Midwest Tradefest – Friday
@@ -3478,7 +3460,7 @@ URL:https://global.scoutingevent.com/620-tradefest
 END:VEVENT
 BEGIN:VEVENT
 UID:276589@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270402T220000Z
 DTEND:20270404T210000Z
 SUMMARY:Orienteering Merit Badge Weekend
@@ -3496,7 +3478,7 @@ URL:https://global.scoutingevent.com/528-122215
 END:VEVENT
 BEGIN:VEVENT
 UID:265818@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270402T230000Z
 DTEND:20270404T160000Z
 SUMMARY:Metal Working Merit Badge
@@ -3514,7 +3496,7 @@ URL:https://global.scoutingevent.com/373-mwmba27
 END:VEVENT
 BEGIN:VEVENT
 UID:272207@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270403T000000Z
 DTEND:20270404T220000Z
 SUMMARY:2027 Climbing Tower Training Level 1 & 2 – Spring Session
@@ -3533,7 +3515,7 @@ URL:https://global.scoutingevent.com/571-2027Climbing
 END:VEVENT
 BEGIN:VEVENT
 UID:274362@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270403T130000Z
 DTEND:20270403T200000Z
 SUMMARY:Midwest Tradefest – Saturday
@@ -3552,7 +3534,7 @@ URL:https://global.scoutingevent.com/620-tradefest
 END:VEVENT
 BEGIN:VEVENT
 UID:276578@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270403T130000Z
 DTEND:20270403T200000Z
 SUMMARY:Youth Law Day
@@ -3570,7 +3552,7 @@ URL:https://global.scoutingevent.com/085-YouthLawDay
 END:VEVENT
 BEGIN:VEVENT
 UID:270754@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270403T143000Z
 DTEND:20270403T213000Z
 SUMMARY:2027 Northeast Texas Merit Badge College
@@ -3589,7 +3571,7 @@ URL:https://global.scoutingevent.com/571-2027NETXMeritBadge
 END:VEVENT
 BEGIN:VEVENT
 UID:275498@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270403T170000Z
 DTEND:20270403T230000Z
 SUMMARY:Sustainability Merit Badge (CWSC)
@@ -3608,7 +3590,7 @@ URL:https://global.scoutingevent.com/033-sustainability
 END:VEVENT
 BEGIN:VEVENT
 UID:280298@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270410T130000Z
 DTEND:20270410T160000Z
 SUMMARY:2026 Merit Badge Saturdays - First Aid
@@ -3626,7 +3608,7 @@ URL:https://global.scoutingevent.com/713-124228
 END:VEVENT
 BEGIN:VEVENT
 UID:271938@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270410T133000Z
 DTEND:20270410T210000Z
 SUMMARY:2027 Horse Program – Apr 10 Veterinary Medicine/Animal Science
@@ -3645,7 +3627,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:279480@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270415T220000Z
 DTEND:20270416T003000Z
 SUMMARY:Certified Angling Instructor Training
@@ -3665,7 +3647,7 @@ URL:https://global.scoutingevent.com/373-certifiedanglinginstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:275334@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270416T220000Z
 DTEND:20270418T170000Z
 SUMMARY:ZBASE Backpacking Shakedown Weekend – Backpacking Shakedown Week
@@ -3684,7 +3666,7 @@ URL:https://global.scoutingevent.com/488-121631
 END:VEVENT
 BEGIN:VEVENT
 UID:275333@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270416T230000Z
 DTEND:20270418T160000Z
 SUMMARY:ZBASE Canoeing Shakedown Weekend – Canoeing Shakedown Weekend
@@ -3702,7 +3684,7 @@ URL:https://global.scoutingevent.com/488-121630
 END:VEVENT
 BEGIN:VEVENT
 UID:277399@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T040000Z
 DTEND:20270418T035900Z
 SUMMARY:2027 UD Merit Badge College – Session 3
@@ -3723,7 +3705,7 @@ URL:https://global.scoutingevent.com/444-UDMeritBadgeCollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261416@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T120000Z
 DTEND:20270417T210000Z
 SUMMARY:Wilderness First Aid Training
@@ -3743,7 +3725,7 @@ URL:https://global.scoutingevent.com/615-27Wilderness
 END:VEVENT
 BEGIN:VEVENT
 UID:277731@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T130000Z
 DTEND:20270418T035900Z
 SUMMARY:CTC Merit Badge University
@@ -3766,7 +3748,7 @@ URL:https://global.scoutingevent.com/091-CTCMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:271907@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T133000Z
 DTEND:20270417T210000Z
 SUMMARY:2027 Horse Program – Apr 17 Beyond the Badge
@@ -3786,7 +3768,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:264973@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T143000Z
 DTEND:20270417T200000Z
 SUMMARY:Grand Columbia Merit Badge Expos – Oroville Merit Badge Expo - T
@@ -3808,7 +3790,7 @@ URL:https://global.scoutingevent.com/609-111448
 END:VEVENT
 BEGIN:VEVENT
 UID:272327@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T150000Z
 DTEND:20270417T190000Z
 SUMMARY:2027 USAA Archery Level I Practical – Spring Archery I
@@ -3828,7 +3810,7 @@ URL:https://global.scoutingevent.com/571-2027ArcheryPractical
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-8ef736f04d73@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Canoeing Merit Badge AM (Ages 11 to 17)
@@ -3846,7 +3828,7 @@ URL:https://scoutingevent.com/039-118880
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-959a3d1bfd57@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
@@ -3865,7 +3847,7 @@ URL:https://scoutingevent.com/039-119439
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-5d69b9691de9@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -3883,7 +3865,7 @@ URL:https://scoutingevent.com/039-118876
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-471e801133cf@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T160000Z
 DTEND:20270417T160000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
@@ -3901,7 +3883,7 @@ URL:https://scoutingevent.com/039-119429
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-102af97598f4@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T200000Z
 DTEND:20270417T200000Z
 SUMMARY:Kayaking Merit Badge PM (Ages 11 to 17)
@@ -3919,7 +3901,7 @@ URL:https://scoutingevent.com/039-118896
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-5a1866f5428f@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T200000Z
 DTEND:20270417T200000Z
 SUMMARY:Motorboating Merit Badge PM (Ages 11 to 17)
@@ -3937,7 +3919,7 @@ URL:https://scoutingevent.com/039-119432
 END:VEVENT
 BEGIN:VEVENT
 UID:275263@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270417T220000Z
 DTEND:20270418T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE & Climbing F
@@ -3957,7 +3939,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:252772@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270423T113000Z
 DTEND:20270425T220000Z
 SUMMARY:2027 Wood Badge – Wood Badge Weekend One
@@ -3976,7 +3958,7 @@ URL:https://global.scoutingevent.com/127-WoodBadge27
 END:VEVENT
 BEGIN:VEVENT
 UID:255737@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270423T210000Z
 DTEND:20270425T150000Z
 SUMMARY:Spring BALOO/IOLS 2027 – Basic Adult Leader Outdoor Orientation
@@ -3995,7 +3977,7 @@ URL:https://global.scoutingevent.com/157-111475
 END:VEVENT
 BEGIN:VEVENT
 UID:268134@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270423T220000Z
 DTEND:20270425T170000Z
 SUMMARY:Lake of the Ozarks Merit Badge College 2027 – Lake of the Ozarks
@@ -4014,7 +3996,7 @@ URL:https://global.scoutingevent.com/653-MBC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274184@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270424T040000Z
 DTEND:20270425T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 4/24 First Aid EMS
@@ -4033,7 +4015,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:265693@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270424T120000Z
 DTEND:20270424T220000Z
 SUMMARY:Kansas State University Merit Badge Conference- Save The Date!!
@@ -4052,7 +4034,7 @@ URL:https://global.scoutingevent.com/192-KSTATEMBC27
 END:VEVENT
 BEGIN:VEVENT
 UID:273123@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270424T140000Z
 DTEND:20270424T200000Z
 SUMMARY:Merit Badges at the St. Louis Aquarium – Oceanography St. Louis 
@@ -4072,7 +4054,7 @@ URL:https://global.scoutingevent.com/312-aquarium26
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-04-24-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270424T160000Z
 DTEND:20270424T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -4087,7 +4069,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1222989778349@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270425T160000Z
 DTEND:20270426T010000Z
 SUMMARY:Game Design + Community with the Physics at Disney Parks
@@ -4101,7 +4083,7 @@ URL:https://www.eventbrite.com/e/game-design-community-with-the-physics-at
 END:VEVENT
 BEGIN:VEVENT
 UID:265536@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270430T213000Z
 DTEND:20270502T150000Z
 SUMMARY:Bear Paw Spring Camporee 2027
@@ -4120,7 +4102,7 @@ URL:https://global.scoutingevent.com/635-bearpawspringcamporee2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275265@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270430T220000Z
 DTEND:20270502T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – COPE Instructor T
@@ -4139,7 +4121,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:279738@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270501T000000Z
 DTEND:20270501T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – Apr - CPR/AED & First Aid
@@ -4158,7 +4140,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:271912@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270501T140000Z
 DTEND:20270501T150000Z
 SUMMARY:2027 Horse Program – May 1 Trail Ride Session 1
@@ -4177,7 +4159,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:251578@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270507T040000Z
 DTEND:20270510T035900Z
 SUMMARY:Whitewater Basics - Canoe Handling Course
@@ -4195,7 +4177,7 @@ URL:https://global.scoutingevent.com/421-109694
 END:VEVENT
 BEGIN:VEVENT
 UID:275750@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T114500Z
 DTEND:20270508T193000Z
 SUMMARY:Spring Merit Badge Day 2027 – Merit Badge Classes
@@ -4217,7 +4199,7 @@ URL:https://global.scoutingevent.com/095-121802
 END:VEVENT
 BEGIN:VEVENT
 UID:280306@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T130000Z
 DTEND:20270508T160000Z
 SUMMARY:2026 Merit Badge Saturdays - American Labor
@@ -4236,7 +4218,7 @@ URL:https://global.scoutingevent.com/713-124235
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-193e3c19fa61@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Citizenship in the Nation Merit Badge AM (Ages 11 to 17)
@@ -4254,7 +4236,7 @@ URL:https://scoutingevent.com/039-119273
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b90f3bb2f2e5@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Communication Merit Badge AM (Ages 11 to 17)
@@ -4273,7 +4255,7 @@ URL:https://scoutingevent.com/039-119441
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-b33ef007cbfa@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:Cooking Merit Badge AM (Ages 11 to 17)
@@ -4291,7 +4273,7 @@ URL:https://scoutingevent.com/039-118877
 END:VEVENT
 BEGIN:VEVENT
 UID:281002@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T183000Z
 SUMMARY:Environmental Science Merit Badge @ The Rosamond Gifford Zoo – E
@@ -4311,7 +4293,7 @@ URL:https://global.scoutingevent.com/373-EnvironmentalScience
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-6bb9336d5c88@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T160000Z
 SUMMARY:First Aid Merit Badge AM (Ages 11 to 17)
@@ -4329,7 +4311,7 @@ URL:https://scoutingevent.com/039-119430
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-84d25c8ecbdf@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T160000Z
 DTEND:20270508T220000Z
 SUMMARY:First Aid/CPR/AED May 8
@@ -4347,7 +4329,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-may-8/3159832
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-37a6092a34d1@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T200000Z
 DTEND:20270508T200000Z
 SUMMARY:Citizenship in the World Merit Badge PM (Ages 11 to 17)
@@ -4365,7 +4347,7 @@ URL:https://scoutingevent.com/039-119280
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ad25b7097a13@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270508T200000Z
 DTEND:20270508T200000Z
 SUMMARY:Environmental Science Merit Badge PM (Ages 11 to 17)
@@ -4383,7 +4365,7 @@ URL:https://scoutingevent.com/039-119425
 END:VEVENT
 BEGIN:VEVENT
 UID:279727@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270514T220000Z
 DTEND:20270516T200000Z
 SUMMARY:Certified Angling Instructor
@@ -4403,7 +4385,7 @@ URL:https://global.scoutingevent.com/303-27HoodAnglingInstructor
 END:VEVENT
 BEGIN:VEVENT
 UID:275403@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270514T230000Z
 DTEND:20270516T190000Z
 SUMMARY:2027 Whitewater Weekends – Session 1
@@ -4422,7 +4404,7 @@ URL:https://global.scoutingevent.com/635-121665
 END:VEVENT
 BEGIN:VEVENT
 UID:252773@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270515T113000Z
 DTEND:20270516T220000Z
 SUMMARY:2027 Wood Badge – Wood Badge Weekend Two
@@ -4441,7 +4423,7 @@ URL:https://global.scoutingevent.com/127-WoodBadge27
 END:VEVENT
 BEGIN:VEVENT
 UID:279739@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270522T000000Z
 DTEND:20270522T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – May - CPR/AED & First Aid
@@ -4460,7 +4442,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-bddcf5ebd842@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270522T160000Z
 DTEND:20270522T220000Z
 SUMMARY:First Aid/CPR/AED May 22
@@ -4478,7 +4460,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-may-22/3159833
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-05-22-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270522T160000Z
 DTEND:20270522T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -4493,7 +4475,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:277962@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270526T133000Z
 DTEND:20270528T213000Z
 SUMMARY:Konza District Day Camp
@@ -4512,7 +4494,7 @@ URL:https://global.scoutingevent.com/192-KonzaDayCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264373@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270530T170000Z
 DTEND:20270605T140000Z
 SUMMARY:Summer Camp 2027 – Staff Week
@@ -4532,7 +4514,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:269054@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270604T190000Z
 DTEND:20270606T160000Z
 SUMMARY:Blue & Gray Camporee
@@ -4551,7 +4533,7 @@ URL:https://global.scoutingevent.com/615-27BlueGray
 END:VEVENT
 BEGIN:VEVENT
 UID:279986@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270604T220000Z
 DTEND:20270606T150000Z
 SUMMARY:STEM NOVA Camporee
@@ -4568,8 +4550,29 @@ DESCRIPTION:REGISTER BY Tue Jun 1\, 2027 11:59 PM\n\nGreat Falls Council\n
 URL:https://global.scoutingevent.com/375-124029
 END:VEVENT
 BEGIN:VEVENT
+UID:281714@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270605T120000Z
+DTEND:20270605T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 1
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 2\, 2027 11:59 PM\n\nAtlanta Area Council\
+ nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish a
+ nd Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\, 
+ Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Coun
+ selor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\nS
+ pend a Saturday at Allatoona Aquatics Base developing new skills\, buildi
+ ng confidence\, and working toward advancement! Aquatics Merit Badge Days
+  provide Scouts with hands-on instruction and exciting opportunities to e
+ xplore the outdoors through water-based activities.\nFrom paddling and sa
+ iling to swimming\, fishing\, and lifesaving\, Scouts can experience new 
+ adventures while learning from experienced merit badge counselors.\nEvent
+  Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:270651@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270606T170000Z
 DTEND:20270612T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 1
@@ -4587,7 +4590,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:264374@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270606T170000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Week 1
@@ -4607,7 +4610,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:257836@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270606T180000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 1
@@ -4625,7 +4628,7 @@ URL:https://global.scoutingevent.com/773-SC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:272748@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270606T210000Z
 DTEND:20270612T170000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Scouts BSA Summer Camp Week 1
@@ -4643,7 +4646,7 @@ URL:https://global.scoutingevent.com/011-ScoutCamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279229@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270607T130000Z
 DTEND:20270611T210000Z
 SUMMARY:Scuba Camp
@@ -4661,7 +4664,7 @@ URL:https://global.scoutingevent.com/438-scuba
 END:VEVENT
 BEGIN:VEVENT
 UID:279740@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270612T000000Z
 DTEND:20270612T040000Z
 SUMMARY:CPR/AED & First Aid 2027 – June - CPR/AED & First Aid
@@ -4680,7 +4683,7 @@ URL:https://global.scoutingevent.com/055-123926
 END:VEVENT
 BEGIN:VEVENT
 UID:215563@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270612T113000Z
 DTEND:20270612T160000Z
 SUMMARY:Ranger's Fishing Derby 2027 – Fishing Derby
@@ -4699,8 +4702,29 @@ DESCRIPTION:REGISTER BY Fri Jun 11\, 2027 11:59 PM\n\nNOTE: No longer list
 URL:https://global.scoutingevent.com/368-90941
 END:VEVENT
 BEGIN:VEVENT
+UID:281715@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270612T120000Z
+DTEND:20270612T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 2
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 9\, 2027 11:59 PM\n\nAtlanta Area Council\
+ nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish a
+ nd Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\, 
+ Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Coun
+ selor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\nS
+ pend a Saturday at Allatoona Aquatics Base developing new skills\, buildi
+ ng confidence\, and working toward advancement! Aquatics Merit Badge Days
+  provide Scouts with hands-on instruction and exciting opportunities to e
+ xplore the outdoors through water-based activities.\nFrom paddling and sa
+ iling to swimming\, fishing\, and lifesaving\, Scouts can experience new 
+ adventures while learning from experienced merit badge counselors.\nEvent
+  Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:266035@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T040000Z
 DTEND:20270620T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -4720,7 +4744,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:259293@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T040000Z
 DTEND:20270620T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 1
@@ -4738,7 +4762,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:265933@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T170000Z
 DTEND:20270619T140000Z
 SUMMARY:2027 Medicine Mountain Summer Camp – Week 1
@@ -4757,7 +4781,7 @@ URL:https://global.scoutingevent.com/695-MMSR2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:270652@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T170000Z
 DTEND:20270619T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 2
@@ -4775,7 +4799,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:271737@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T170000Z
 DTEND:20270619T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 1
@@ -4794,7 +4818,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:272321@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T170000Z
 DTEND:20270619T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 1 (June 13- 19)
@@ -4813,7 +4837,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264375@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T170000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Week 2
@@ -4833,7 +4857,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:265899@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 1
@@ -4852,7 +4876,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:257837@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 2
@@ -4870,7 +4894,7 @@ URL:https://global.scoutingevent.com/773-SC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:270012@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 1: June 13 - June 19
@@ -4890,7 +4914,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:275820@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T200000Z
 DTEND:20270619T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 1
@@ -4909,7 +4933,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:272749@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T210000Z
 DTEND:20270619T170000Z
 SUMMARY:Scouts BSA Summer Camp 2027 – Scouts BSA Summer Camp Week 2
@@ -4926,8 +4950,29 @@ DESCRIPTION:REGISTER BY Sun May 30\, 2027 11:59 PM\n\nCatalina Council\nht
 URL:https://global.scoutingevent.com/011-ScoutCamp2027
 END:VEVENT
 BEGIN:VEVENT
+UID:281716@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270619T120000Z
+DTEND:20270619T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 3
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:p-international-printing-museum-2027-06-19-326a@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270619T160000Z
 DTEND:20270619T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -4942,7 +4987,7 @@ URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:277985@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270619T180000Z
 DTEND:20270627T220000Z
 SUMMARY:Ranch Camp – June 19th - June 27th
@@ -4960,7 +5005,7 @@ URL:https://global.scoutingevent.com/492-122999
 END:VEVENT
 BEGIN:VEVENT
 UID:266036@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -4980,7 +5025,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:259294@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 2
@@ -4998,7 +5043,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:266282@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #1
@@ -5016,7 +5061,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266296@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T160000Z
 DTEND:20270626T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #1
@@ -5034,7 +5079,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:265934@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Medicine Mountain Summer Camp – Week 2
@@ -5053,7 +5098,7 @@ URL:https://global.scoutingevent.com/695-MMSR2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:270653@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Skymont Summer Camp 053 – Skymont Summer Camp Week 3
@@ -5071,7 +5116,7 @@ URL:https://global.scoutingevent.com/556-Skymont27
 END:VEVENT
 BEGIN:VEVENT
 UID:271738@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 2
@@ -5090,7 +5135,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:272322@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 2 (June 20-26)
@@ -5109,7 +5154,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264376@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T140000Z
 SUMMARY:Summer Camp 2027 – Week 3
@@ -5129,7 +5174,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261789@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T170000Z
 DTEND:20270626T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 1 - Scouts BSA
@@ -5147,7 +5192,7 @@ URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:259236@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week One
@@ -5165,7 +5210,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:265900@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 2
@@ -5184,7 +5229,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:270010@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 2: June 20 - June 26
@@ -5203,7 +5248,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:275821@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T200000Z
 DTEND:20270626T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 2
@@ -5222,7 +5267,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:276101@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T200000Z
 DTEND:20270623T163000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 1
@@ -5241,7 +5286,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279113@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270621T140000Z
 DTEND:20270625T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 1
@@ -5259,7 +5304,7 @@ URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:276102@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270623T200000Z
 DTEND:20270626T170000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 2
@@ -5277,8 +5322,29 @@ DESCRIPTION:REGISTER BY Thu May 20\, 2027 11:59 PM\n\nGreater California C
 URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
+UID:281717@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270626T130000Z
+DTEND:20270626T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 4
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-06-26-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270626T160000Z
 DTEND:20270626T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -5293,7 +5359,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:266037@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T040000Z
 DTEND:20270704T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -5313,7 +5379,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:267762@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T150000Z
 DTEND:20270717T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – CIT Program
@@ -5333,7 +5399,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266283@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #2
@@ -5351,7 +5417,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266297@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T160000Z
 DTEND:20270703T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #2
@@ -5369,7 +5435,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:265935@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:2027 Medicine Mountain Summer Camp – Week 3
@@ -5388,7 +5454,7 @@ URL:https://global.scoutingevent.com/695-MMSR2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:274665@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270702T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Bridge Camp
@@ -5407,7 +5473,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:271739@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 3
@@ -5426,7 +5492,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:272323@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 3 (June 27-July 3)
@@ -5445,7 +5511,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274279@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:Seas the Week
@@ -5464,7 +5530,7 @@ URL:https://global.scoutingevent.com/330-121113
 END:VEVENT
 BEGIN:VEVENT
 UID:264377@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
 SUMMARY:Summer Camp 2027 – Week 4
@@ -5484,7 +5550,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261790@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T170000Z
 DTEND:20270703T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 2 - Scouts BSA
@@ -5502,7 +5568,7 @@ URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:267649@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T110000Z
 SUMMARY:2027 Camp Marriott – Week 1
@@ -5521,7 +5587,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:259237@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Two
@@ -5539,7 +5605,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:265901@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 3
@@ -5558,7 +5624,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:270011@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 3: June 27 - July 3
@@ -5577,7 +5643,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:274566@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T190000Z
 DTEND:20270703T140000Z
 SUMMARY:Camp Cornhusker Brownsea Wilderness Camp
@@ -5596,7 +5662,7 @@ URL:https://global.scoutingevent.com/324-Brownsea27
 END:VEVENT
 BEGIN:VEVENT
 UID:268230@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T200000Z
 DTEND:20270703T160000Z
 SUMMARY:2027 Adventure Week Camp Hi-Sierra
@@ -5615,7 +5681,7 @@ URL:https://global.scoutingevent.com/055-Venturing27CHS
 END:VEVENT
 BEGIN:VEVENT
 UID:275822@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T200000Z
 DTEND:20270703T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 3
@@ -5634,7 +5700,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:276106@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T200000Z
 DTEND:20270630T170000Z
 SUMMARY:CAMP WINTON CUBS 2027 – Cub Camp Session 3
@@ -5653,7 +5719,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274647@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270628T040000Z
 DTEND:20270703T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 1
@@ -5672,7 +5738,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:279116@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270628T140000Z
 DTEND:20270703T045900Z
 SUMMARY:TechLab – Rainforest 2027: Week 2
@@ -5690,7 +5756,7 @@ URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
 UID:276103@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270630T200000Z
 DTEND:20270703T163000Z
 SUMMARY:CAMP WINTON CUBS 2027 – AOL and Webelos Camp
@@ -5709,7 +5775,7 @@ URL:https://global.scoutingevent.com/047-CampWintonCubs2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266038@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T040000Z
 DTEND:20270711T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -5729,7 +5795,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:266284@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #3
@@ -5747,7 +5813,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266298@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T160000Z
 DTEND:20270710T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #3
@@ -5765,7 +5831,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:261791@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T160000Z
 DTEND:20270710T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 3 - Scouts BSA
@@ -5783,7 +5849,7 @@ URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:276935@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T170000Z
 DTEND:20270711T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 1
@@ -5801,7 +5867,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271740@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T170000Z
 DTEND:20270710T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 4
@@ -5820,7 +5886,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:272324@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T170000Z
 DTEND:20270710T133000Z
 SUMMARY:Camp Davy Crockett Summer Camp 2027 – Week 4 (July 4-10)
@@ -5839,7 +5905,7 @@ URL:https://global.scoutingevent.com/713-CDC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267755@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T170000Z
 DTEND:20270710T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 1
@@ -5859,7 +5925,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279295@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T170000Z
 DTEND:20270710T140000Z
 SUMMARY:Summer Camp 2027 – Week 5 - Please call 865-566-0645 if you are 
@@ -5880,7 +5946,7 @@ URL:https://global.scoutingevent.com/557-Summercamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267650@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T180000Z
 DTEND:20270710T110000Z
 SUMMARY:2027 Camp Marriott – Week 2
@@ -5899,7 +5965,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:270013@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T180000Z
 DTEND:20270710T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 4: July 4 - July 10
@@ -5918,7 +5984,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:275823@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T200000Z
 DTEND:20270710T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 4
@@ -5937,7 +6003,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273327@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T200000Z
 DTEND:20270710T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 1
@@ -5956,7 +6022,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264836@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T200000Z
 DTEND:20270710T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 1
@@ -5975,7 +6041,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267884@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T210000Z
 DTEND:20270707T160000Z
 SUMMARY:Camp Pioneer - Summer Camp – Eagle Camp Session 1
@@ -5994,7 +6060,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:274648@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270705T040000Z
 DTEND:20270710T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 2
@@ -6013,7 +6079,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:278426@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270705T140000Z
 DTEND:20270709T210000Z
 SUMMARY:2027 Scouts BSA STEM + Skilled Trades Summer Camp
@@ -6036,7 +6102,7 @@ URL:https://global.scoutingevent.com/312-STEMcamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267889@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270707T210000Z
 DTEND:20270710T160000Z
 SUMMARY:Camp Pioneer - Summer Camp – Eagle Camp Session 2
@@ -6054,8 +6120,29 @@ DESCRIPTION:REGISTER BY Wed Jun 23\, 2027 11:59 PM\n\nCascade Pacific Coun
 URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
+UID:281718@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270710T120000Z
+DTEND:20270710T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 5
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:246846@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270710T170000Z
 DTEND:20270717T160000Z
 SUMMARY:Birchbark - Algonquin Week 1 – Algonquin Week 1 Crew 1
@@ -6075,7 +6162,7 @@ URL:https://global.scoutingevent.com/375-107342
 END:VEVENT
 BEGIN:VEVENT
 UID:266039@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T040000Z
 DTEND:20270718T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -6095,7 +6182,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:263409@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T144500Z
 DTEND:20270717T164500Z
 SUMMARY:Aquatic School 2027 – Aquatic School
@@ -6115,7 +6202,7 @@ URL:https://global.scoutingevent.com/662-AS2027
 END:VEVENT
 BEGIN:VEVENT
 UID:260904@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T150000Z
 DTEND:20270717T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 1
@@ -6134,7 +6221,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266285@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #4
@@ -6152,7 +6239,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266299@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #4
@@ -6170,7 +6257,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267560@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T160000Z
 DTEND:20270717T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
@@ -6190,7 +6277,7 @@ URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:261792@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T160000Z
 DTEND:20270717T130000Z
 SUMMARY:Summer Camp 2027 at Camp Durant – Week 4 - Scouts BSA
@@ -6208,7 +6295,7 @@ URL:https://global.scoutingevent.com/421-CampDurant27
 END:VEVENT
 BEGIN:VEVENT
 UID:265936@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:2027 Medicine Mountain Summer Camp – Week 4
@@ -6227,7 +6314,7 @@ URL:https://global.scoutingevent.com/695-MMSR2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:276936@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270718T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 2
@@ -6245,7 +6332,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274630@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 1
@@ -6263,7 +6350,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274668@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Counselor in Training Camp (CI
@@ -6283,7 +6370,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:269805@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 1
@@ -6301,7 +6388,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271741@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270717T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 5
@@ -6320,7 +6407,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:267756@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T170000Z
 DTEND:20270717T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 2
@@ -6340,7 +6427,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:267651@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T180000Z
 DTEND:20270717T110000Z
 SUMMARY:2027 Camp Marriott – Week 3
@@ -6359,7 +6446,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:259239@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T180000Z
 DTEND:20270717T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Three
@@ -6377,7 +6464,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:270768@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T183000Z
 DTEND:20270717T163000Z
 SUMMARY:Camp Pioneer - Summer Camp – Scouts BSA Session 1
@@ -6396,7 +6483,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:270905@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T190000Z
 DTEND:20270717T173000Z
 SUMMARY:Camp Baldwin - Summer Camp Scouts BSA – Session 1
@@ -6414,7 +6501,7 @@ URL:https://global.scoutingevent.com/492-baldwin27
 END:VEVENT
 BEGIN:VEVENT
 UID:275824@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T200000Z
 DTEND:20270717T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 5
@@ -6433,7 +6520,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273328@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T200000Z
 DTEND:20270717T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 2
@@ -6452,7 +6539,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264831@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T200000Z
 DTEND:20270717T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 2
@@ -6471,7 +6558,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274649@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270712T040000Z
 DTEND:20270717T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 3
@@ -6490,7 +6577,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:270867@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270712T130000Z
 DTEND:20270716T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 1: 
@@ -6510,7 +6597,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:279114@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270712T140000Z
 DTEND:20270716T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 3
@@ -6527,8 +6614,29 @@ DESCRIPTION:REGISTER BY Tue Jul 6\, 2027 11:59 PM\n\nCapitol Area Council\
 URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
+UID:281719@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270717T120000Z
+DTEND:20270717T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 6
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:246854@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270717T170000Z
 DTEND:20270724T160000Z
 SUMMARY:Birchbark - Algonquin Week 2 – Algonquin Week 2 Team 1
@@ -6548,7 +6656,7 @@ URL:https://global.scoutingevent.com/375-107344
 END:VEVENT
 BEGIN:VEVENT
 UID:266040@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T040000Z
 DTEND:20270725T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -6568,7 +6676,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:261197@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T150000Z
 DTEND:20270724T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 2
@@ -6587,7 +6695,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266286@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Camp Rotary Scouts BSA Resident Camp 2027 – Session #5
@@ -6605,7 +6713,7 @@ URL:https://global.scoutingevent.com/272-CRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:266300@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #5
@@ -6623,7 +6731,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:267561@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T160000Z
 DTEND:20270724T160000Z
 SUMMARY:Gerber Scout Reservation Scouts BSA Resident Camp 2027 – Session
@@ -6643,7 +6751,7 @@ URL:https://global.scoutingevent.com/272-GSRSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:276727@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T160000Z
 DTEND:20270722T160000Z
 SUMMARY:Specialty Merit Badge Camp 2027 – Specialty Merit Badge Camp
@@ -6664,7 +6772,7 @@ URL:https://global.scoutingevent.com/497-122316
 END:VEVENT
 BEGIN:VEVENT
 UID:276937@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T170000Z
 DTEND:20270725T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 3
@@ -6682,7 +6790,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274637@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 2
@@ -6700,7 +6808,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274612@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T170000Z
 DTEND:20270724T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 2
@@ -6718,7 +6826,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:273643@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T170000Z
 DTEND:20270724T150000Z
 SUMMARY:Camp Wakpominee Scouts BSA Resident Camp 2027 – Scouts BSA Resid
@@ -6737,7 +6845,7 @@ URL:https://global.scoutingevent.com/364-WakRes27
 END:VEVENT
 BEGIN:VEVENT
 UID:267652@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T180000Z
 DTEND:20270724T110000Z
 SUMMARY:2027 Camp Marriott – Week 4
@@ -6756,7 +6864,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:259240@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T180000Z
 DTEND:20270724T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Four
@@ -6774,7 +6882,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:270774@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T183000Z
 DTEND:20270724T163000Z
 SUMMARY:Camp Pioneer - Summer Camp – Scouts BSA Session 2
@@ -6792,7 +6900,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:270906@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T190000Z
 DTEND:20270724T173000Z
 SUMMARY:Camp Baldwin - Summer Camp Scouts BSA – Session 2
@@ -6810,7 +6918,7 @@ URL:https://global.scoutingevent.com/492-baldwin27
 END:VEVENT
 BEGIN:VEVENT
 UID:275825@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T200000Z
 DTEND:20270724T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 6
@@ -6829,7 +6937,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:273331@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T200000Z
 DTEND:20270724T163000Z
 SUMMARY:CAMP WINTON SCOUTS BSA 2027 – Scouts BSA Camp Week 3
@@ -6848,7 +6956,7 @@ URL:https://global.scoutingevent.com/047-CampWintonSBSA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264832@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T200000Z
 DTEND:20270724T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 3
@@ -6867,7 +6975,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274650@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270719T040000Z
 DTEND:20270724T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 4
@@ -6886,7 +6994,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:270868@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270719T130000Z
 DTEND:20270723T200000Z
 SUMMARY:2027 Musser Adventure Day Camp – Cub Adventure Day Camp Week 2: 
@@ -6906,7 +7014,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:279115@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270719T140000Z
 DTEND:20270723T203000Z
 SUMMARY:TechLab – Rainforest 2027: Week 4
@@ -6923,8 +7031,48 @@ DESCRIPTION:Capitol Area Council\nhttps://global.scoutingevent.com/564-123
 URL:https://global.scoutingevent.com/564-123647
 END:VEVENT
 BEGIN:VEVENT
+UID:277964@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270723T220000Z
+DTEND:20270725T163000Z
+SUMMARY:Kansas Sea Base 2027
+LOCATION:Blue Valley Yacht Club\, Manhattan\, Kansas
+DESCRIPTION:Coronado Area Council\nhttps://global.scoutingevent.com/192-Ka
+ nsasSeaBase2027\n\nKayaking\, Motorboating\, Small-Boat Sailing\, Water S
+ ports\n\nInland Water Safety & Boating Weekend\nExperience an exciting an
+ d challenging weekend focused on inland water safety and boating activiti
+ es at\nTuttle Creek Reservoir near Manhattan\n. Scouts will receive hands
+ -on instruction from experienced instructors while working on one of the 
+ following merit badges:\nSmall-Boat Sailing\nKayaking\nMotorboating\nWate
+ r Sports\nImportant:\nIf your Scout has already completed one of these me
+ rit badge classes\, please do\nnot\nregister them for the same class agai
+ n. This en
+URL:https://global.scoutingevent.com/192-KansasSeaBase2027
+END:VEVENT
+BEGIN:VEVENT
+UID:281720@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270724T120000Z
+DTEND:20270724T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 7
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:261198@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T150000Z
 DTEND:20270731T140000Z
 SUMMARY:Scout BSA Camp 2027 – Specialty Week
@@ -6943,7 +7091,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266301@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T160000Z
 DTEND:20270731T160000Z
 SUMMARY:Cole Canoe Base Scouts BSA Resident Camp 2027 – Session #6
@@ -6961,7 +7109,7 @@ URL:https://global.scoutingevent.com/272-CCBSBSA27
 END:VEVENT
 BEGIN:VEVENT
 UID:276938@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T170000Z
 DTEND:20270801T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 4
@@ -6979,7 +7127,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274638@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T170000Z
 DTEND:20270731T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 3
@@ -6997,7 +7145,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274613@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T170000Z
 DTEND:20270731T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 3
@@ -7015,7 +7163,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:246861@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T170000Z
 DTEND:20270731T160000Z
 SUMMARY:Birchbark - Adirondack Week 1 – Adirondack Week 1 Team 1
@@ -7034,7 +7182,7 @@ URL:https://global.scoutingevent.com/375-107345
 END:VEVENT
 BEGIN:VEVENT
 UID:259241@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T180000Z
 DTEND:20270731T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Five
@@ -7052,7 +7200,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:270775@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T183000Z
 DTEND:20270731T163000Z
 SUMMARY:Camp Pioneer - Summer Camp – Scouts BSA Session 3
@@ -7070,7 +7218,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:270907@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T190000Z
 DTEND:20270731T173000Z
 SUMMARY:Camp Baldwin - Summer Camp Scouts BSA – Session 3
@@ -7088,7 +7236,7 @@ URL:https://global.scoutingevent.com/492-baldwin27
 END:VEVENT
 BEGIN:VEVENT
 UID:275826@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T200000Z
 DTEND:20270731T170000Z
 SUMMARY:2027 Camp Chawanakee – Week 7
@@ -7107,7 +7255,7 @@ URL:https://global.scoutingevent.com/027-27Chawanakee
 END:VEVENT
 BEGIN:VEVENT
 UID:268572@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T200000Z
 DTEND:20270731T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 1
@@ -7125,7 +7273,7 @@ URL:https://global.scoutingevent.com/611-CampGrizzly2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264833@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270725T200000Z
 DTEND:20270731T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 4
@@ -7144,7 +7292,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274651@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270726T040000Z
 DTEND:20270731T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 5
@@ -7163,7 +7311,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:275687@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270726T123000Z
 DTEND:20270730T193000Z
 SUMMARY:2027 Musser Adventure Day Camp – STEM Adventure Day Camp: July
@@ -7182,7 +7330,7 @@ URL:https://global.scoutingevent.com/525-2027MADC
 END:VEVENT
 BEGIN:VEVENT
 UID:261400@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270729T170000Z
 DTEND:20270801T161500Z
 SUMMARY:Henson Summer Merit Badge College Camp – Weekend # 1
@@ -7200,8 +7348,29 @@ DESCRIPTION:REGISTER BY Thu Jul 22\, 2027 11:59 PM\n\nDel-Mar-Va Council\n
 URL:https://global.scoutingevent.com/081-114146
 END:VEVENT
 BEGIN:VEVENT
+UID:281721@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270731T120000Z
+DTEND:20270731T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 8
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
+END:VEVENT
+BEGIN:VEVENT
 UID:246828@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270731T170000Z
 DTEND:20270807T160000Z
 SUMMARY:Birchbark - Adirondack Week 2 – Adirondack Week 1 Team 2
@@ -7220,7 +7389,7 @@ URL:https://global.scoutingevent.com/375-107337
 END:VEVENT
 BEGIN:VEVENT
 UID:280057@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T163000Z
 DTEND:20270804T193000Z
 SUMMARY:2027 Camp Cherry Valley Cub Scout Resident Camp – Session One
@@ -7239,7 +7408,7 @@ URL:https://global.scoutingevent.com/033-CCVcubcamp
 END:VEVENT
 BEGIN:VEVENT
 UID:276939@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T170000Z
 DTEND:20270808T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Week 5
@@ -7257,7 +7426,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274639@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:BHSC Rising Sun Provo Camp – Week 4
@@ -7275,7 +7444,7 @@ URL:https://global.scoutingevent.com/386-bhscprovo
 END:VEVENT
 BEGIN:VEVENT
 UID:274614@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:BHSC Troop Summer Camp 2027 – Week 4
@@ -7293,7 +7462,7 @@ URL:https://global.scoutingevent.com/386-bhsctroop2027
 END:VEVENT
 BEGIN:VEVENT
 UID:246827@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T170000Z
 DTEND:20270807T160000Z
 SUMMARY:Birchbark - Adirondack Week 2 – Adirondack Week 2 Team 1
@@ -7312,7 +7481,7 @@ URL:https://global.scoutingevent.com/375-107337
 END:VEVENT
 BEGIN:VEVENT
 UID:267757@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T170000Z
 DTEND:20270807T140000Z
 SUMMARY:RSR Scouts BSA Resident Camp 2027 – Week 5 (STEM Week)
@@ -7332,7 +7501,7 @@ URL:https://global.scoutingevent.com/364-RSR2027
 END:VEVENT
 BEGIN:VEVENT
 UID:278737@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T171500Z
 DTEND:20270805T020000Z
 SUMMARY:2027 Tuscarora Scout Reservation Summer Camp – Tusky Trades & Te
@@ -7351,7 +7520,7 @@ URL:https://global.scoutingevent.com/397-Tusky2027
 END:VEVENT
 BEGIN:VEVENT
 UID:263987@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T180000Z
 DTEND:20270807T140000Z
 SUMMARY:2027 Scouts BSA Summer Camp – Week Six
@@ -7371,7 +7540,7 @@ URL:https://global.scoutingevent.com/429-112960
 END:VEVENT
 BEGIN:VEVENT
 UID:270776@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T183000Z
 DTEND:20270807T163000Z
 SUMMARY:Camp Pioneer - Summer Camp – Scouts BSA Session 4
@@ -7389,7 +7558,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:268573@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T200000Z
 DTEND:20270807T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 2
@@ -7407,7 +7576,7 @@ URL:https://global.scoutingevent.com/611-CampGrizzly2027
 END:VEVENT
 BEGIN:VEVENT
 UID:264834@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270801T200000Z
 DTEND:20270807T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 5
@@ -7426,7 +7595,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274652@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270802T040000Z
 DTEND:20270807T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 6
@@ -7445,7 +7614,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:270995@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270802T120000Z
 DTEND:20270806T210000Z
 SUMMARY:2027 Merit Badge Day Camp
@@ -7467,7 +7636,7 @@ URL:https://global.scoutingevent.com/525-119342
 END:VEVENT
 BEGIN:VEVENT
 UID:280058@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270805T163000Z
 DTEND:20270808T193000Z
 SUMMARY:2027 Camp Cherry Valley Cub Scout Resident Camp – Session Two
@@ -7486,7 +7655,7 @@ URL:https://global.scoutingevent.com/033-CCVcubcamp
 END:VEVENT
 BEGIN:VEVENT
 UID:p-international-printing-museum-2027-08-06-326a@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270806T160000Z
 DTEND:20270806T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -7500,27 +7669,29 @@ DESCRIPTION:International Printing Museum\nhttps://www.printmuseum.org/mer
 URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
-UID:277964@scout-event-finder
-DTSTAMP:20261214T022243Z
-DTSTART:20270806T220000Z
-DTEND:20270808T163000Z
-SUMMARY:Kansas Sea Base 2027
-LOCATION:Blue Valley Yacht Club\, Manhattan\, Kansas
-DESCRIPTION:REGISTER BY Fri Jul 30\, 2027 11:59 PM\n\nCoronado Area Counci
- l\nhttps://global.scoutingevent.com/192-KansasSeaBase2027\n\nKayaking\, M
- otorboating\, Small-Boat Sailing\, Water Sports\n\nInland Water Safety & 
- Boating Weekend\nExperience an exciting and challenging weekend focused o
- n inland water safety and boating activities at\nTuttle Creek Reservoir n
- ear Manhattan\n. Scouts will receive hands-on instruction from experience
- d instructors while working on one of the following merit badges:\nSmall-
- Boat Sailing\nKayaking\nMotorboating\nWater Sports\nImportant:\nIf your S
- cout has already completed one of these merit badge classes\, please do\n
- not\nregister them for the same class again. This en
-URL:https://global.scoutingevent.com/192-KansasSeaBase2027
+UID:281722@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270807T120000Z
+DTEND:20270807T210000Z
+SUMMARY:Allatoona Aquatics Merit Badge Days – Week 9
+LOCATION:Allatoona Aquatics Base\, Woodstock\, Georgia
+DESCRIPTION:REGISTER BY Wed Jun 16\, 2027 11:59 PM\n\nAtlanta Area Council
+ \nhttps://global.scoutingevent.com/092-aquaticsmbdays\n\nCanoeing\, Fish 
+ and Wildlife Management\, Fishing\, Fly Fishing\, Kayaking\, Lifesaving\,
+  Pets\, Rowing\, Safety\, Small-Boat Sailing\, Swimming\, Merit Badge Cou
+ nselor\n\nAquatics Merit Badge Days\nMake a Splash. Earn a Merit Badge!\n
+ Spend a Saturday at Allatoona Aquatics Base developing new skills\, build
+ ing confidence\, and working toward advancement! Aquatics Merit Badge Day
+ s provide Scouts with hands-on instruction and exciting opportunities to 
+ explore the outdoors through water-based activities.\nFrom paddling and s
+ ailing to swimming\, fishing\, and lifesaving\, Scouts can experience new
+  adventures while learning from experienced merit badge counselors.\nEven
+ t Inform
+URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:275406@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270807T230000Z
 DTEND:20270808T190000Z
 SUMMARY:2027 Whitewater Weekends – Session 2
@@ -7539,7 +7710,7 @@ URL:https://global.scoutingevent.com/635-121665
 END:VEVENT
 BEGIN:VEVENT
 UID:274666@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270808T170000Z
 DTEND:20270813T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Fishing Camp
@@ -7558,7 +7729,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:264835@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270808T200000Z
 DTEND:20270814T180000Z
 SUMMARY:Camp Parsons Summer Camp 2027 – Session 6
@@ -7576,7 +7747,7 @@ URL:https://global.scoutingevent.com/609-CampParsons2027
 END:VEVENT
 BEGIN:VEVENT
 UID:274653@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270809T040000Z
 DTEND:20270814T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 7
@@ -7595,7 +7766,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:267883@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270809T180000Z
 DTEND:20270813T163000Z
 SUMMARY:Camp Pioneer - Summer Camp – Cascade Chronicles - Forsaken Kingd
@@ -7614,7 +7785,7 @@ URL:https://global.scoutingevent.com/492-pioneer27
 END:VEVENT
 BEGIN:VEVENT
 UID:280309@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270814T130000Z
 DTEND:20270814T160000Z
 SUMMARY:2026 Merit Badge Saturdays - Railroading
@@ -7632,7 +7803,7 @@ URL:https://global.scoutingevent.com/713-124237
 END:VEVENT
 BEGIN:VEVENT
 UID:274664@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270815T170000Z
 DTEND:20270820T210000Z
 SUMMARY:BHSC Scouts BSA Specialty Camps – Aquatics Camp
@@ -7651,7 +7822,7 @@ URL:https://global.scoutingevent.com/386-bhscspecialty
 END:VEVENT
 BEGIN:VEVENT
 UID:274654@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270816T040000Z
 DTEND:20270821T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 8
@@ -7670,7 +7841,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:277986@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270821T180000Z
 DTEND:20270829T220000Z
 SUMMARY:Ranch Camp – August 21st - August 29th
@@ -7688,7 +7859,7 @@ URL:https://global.scoutingevent.com/492-122999
 END:VEVENT
 BEGIN:VEVENT
 UID:274655@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270823T040000Z
 DTEND:20270828T035900Z
 SUMMARY:BHSC Scouts BSA Day Camp – Week 9
@@ -7706,7 +7877,7 @@ URL:https://global.scoutingevent.com/386-bhscscoutday
 END:VEVENT
 BEGIN:VEVENT
 UID:279308@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270828T120000Z
 DTEND:20270828T200000Z
 SUMMARY:Personal Management Merit Badge Day
@@ -7726,7 +7897,7 @@ URL:https://global.scoutingevent.com/092-123736
 END:VEVENT
 BEGIN:VEVENT
 UID:277097@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270828T130000Z
 DTEND:20270828T210000Z
 SUMMARY:Merit Badge College at Camp Cedars
@@ -7745,7 +7916,7 @@ URL:https://global.scoutingevent.com/326-122510
 END:VEVENT
 BEGIN:VEVENT
 UID:278520@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270828T150000Z
 DTEND:20270911T000000Z
 SUMMARY:2027 Yolano District Merit Badge Trail Drive – Merit Badge Trail
@@ -7769,7 +7940,7 @@ URL:https://global.scoutingevent.com/047-123287
 END:VEVENT
 BEGIN:VEVENT
 UID:271382@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270911T110000Z
 DTEND:20270911T180000Z
 SUMMARY:Eagle's Flight Field Archery Classic Tournament – Participants
@@ -7788,7 +7959,7 @@ URL:https://global.scoutingevent.com/397-FieldArcheryTournament2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271286@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270911T130000Z
 DTEND:20270911T190000Z
 SUMMARY:Anawanna Trails Merit Badge Day – Automotive Maintence
@@ -7808,7 +7979,7 @@ URL:https://global.scoutingevent.com/527-119546
 END:VEVENT
 BEGIN:VEVENT
 UID:p-international-printing-museum-2027-09-11-326a@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270911T160000Z
 DTEND:20270911T220000Z
 SUMMARY:BSA Merit Badge Day: Graphic Arts + Pulp and Paper
@@ -7823,7 +7994,7 @@ URL:https://www.printmuseum.org/meritbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:275405@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270917T230000Z
 DTEND:20270919T190000Z
 SUMMARY:2027 Whitewater Weekends – Session 3
@@ -7842,7 +8013,7 @@ URL:https://global.scoutingevent.com/635-121665
 END:VEVENT
 BEGIN:VEVENT
 UID:272328@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270918T150000Z
 DTEND:20270918T190000Z
 SUMMARY:2027 USAA Archery Level I Practical – Fall Archery I
@@ -7862,7 +8033,7 @@ URL:https://global.scoutingevent.com/571-2027ArcheryPractical
 END:VEVENT
 BEGIN:VEVENT
 UID:279310@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270924T220000Z
 DTEND:20270926T160000Z
 SUMMARY:Scout Skills
@@ -7886,7 +8057,7 @@ URL:https://global.scoutingevent.com/092-123738
 END:VEVENT
 BEGIN:VEVENT
 UID:275266@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271001T220000Z
 DTEND:20271002T210000Z
 SUMMARY:Iowa- Illinois Challenge Training Consortium – Natural Rock Clim
@@ -7906,7 +8077,7 @@ URL:https://global.scoutingevent.com/177-Challengetraining
 END:VEVENT
 BEGIN:VEVENT
 UID:272208@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271002T000000Z
 DTEND:20271003T220000Z
 SUMMARY:2027 Climbing Tower Training Level 1 & 2 – Fall Session
@@ -7925,7 +8096,7 @@ URL:https://global.scoutingevent.com/571-2027Climbing
 END:VEVENT
 BEGIN:VEVENT
 UID:274185@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271002T040000Z
 DTEND:20271003T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 10/2 First Aid
@@ -7944,7 +8115,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:265816@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271008T230000Z
 DTEND:20271010T160000Z
 SUMMARY:Welding Merit Badge
@@ -7962,7 +8133,7 @@ URL:https://global.scoutingevent.com/373-116622
 END:VEVENT
 BEGIN:VEVENT
 UID:280312@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271009T130000Z
 DTEND:20271009T160000Z
 SUMMARY:2026 Merit Badge Saturdays - Genealogy
@@ -7981,7 +8152,7 @@ URL:https://global.scoutingevent.com/713-124240
 END:VEVENT
 BEGIN:VEVENT
 UID:277721@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271009T150000Z
 DTEND:20271009T200000Z
 SUMMARY:Monster Mountain at Camp Terrorquitz 2027 – Tahquitz - Sat. MB C
@@ -8002,7 +8173,7 @@ URL:https://global.scoutingevent.com/032-MonsterMountain2027
 END:VEVENT
 BEGIN:VEVENT
 UID:265457@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271015T230000Z
 DTEND:20271017T150000Z
 SUMMARY:Score-O 2027
@@ -8021,7 +8192,7 @@ URL:https://global.scoutingevent.com/662-ScoreO27
 END:VEVENT
 BEGIN:VEVENT
 UID:264737@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271016T000000Z
 DTEND:20271017T150000Z
 SUMMARY:2027 WIS Camporee #8
@@ -8041,7 +8212,7 @@ URL:https://global.scoutingevent.com/571-2027WisCamporee
 END:VEVENT
 BEGIN:VEVENT
 UID:271918@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271016T133000Z
 DTEND:20271016T210000Z
 SUMMARY:2027 Horse Program – Oct 16 Veterinary Medicine/Animal Science
@@ -8060,7 +8231,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-4da972598b92@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271016T160000Z
 DTEND:20271016T220000Z
 SUMMARY:First Aid/CPR/AED October 16
@@ -8080,7 +8251,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-october-16/315983
 END:VEVENT
 BEGIN:VEVENT
 UID:271679@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271022T210000Z
 DTEND:20271024T140000Z
 SUMMARY:2027 Cub-O-Ween hosted by the Chicora District
@@ -8098,7 +8269,7 @@ URL:https://global.scoutingevent.com/553-119763
 END:VEVENT
 BEGIN:VEVENT
 UID:271906@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271023T133000Z
 DTEND:20271023T210000Z
 SUMMARY:2027 Horse Program – Oct 23 Horsemanship Merit Badge
@@ -8117,7 +8288,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:bp-ce2cc2b9e5f0@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271023T144500Z
 DTEND:20271023T144500Z
 SUMMARY:Merit Badge Saturday (PX)
@@ -8139,7 +8310,7 @@ URL:https://scoutingevent.com/047-123586
 END:VEVENT
 BEGIN:VEVENT
 UID:p-southern-california-railway-museum-2027-10-23-519e@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271023T160000Z
 DTEND:20271023T200000Z
 SUMMARY:Railroading Merit Badge Program
@@ -8154,7 +8325,7 @@ URL:https://socalrailway.org/scrm-events/merit-badge-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:274186@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271106T040000Z
 DTEND:20271107T035900Z
 SUMMARY:Outdoor Skill Series 2027 – 11/6 Bushcraft
@@ -8173,7 +8344,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:262334@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271106T050000Z
 DTEND:20271107T045900Z
 SUMMARY:USA Archery LEVEL 1 – USA Archery LEVEL 1 Practical - Fall
@@ -8192,7 +8363,7 @@ URL:https://global.scoutingevent.com/662-113928
 END:VEVENT
 BEGIN:VEVENT
 UID:275747@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271106T114500Z
 DTEND:20271106T193000Z
 SUMMARY:Fall Merit Badge Day 2027 – Merit Badge Classes
@@ -8214,7 +8385,7 @@ URL:https://global.scoutingevent.com/095-121800
 END:VEVENT
 BEGIN:VEVENT
 UID:271940@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271106T133000Z
 DTEND:20271106T210000Z
 SUMMARY:2027 Horse Program – Nov 6 Veterinary Medicine/Animal Science
@@ -8233,7 +8404,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:268625@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271107T180000Z
 DTEND:20271107T233000Z
 SUMMARY:OKPIK Cold Weather Training – Classroom Session 1
@@ -8252,7 +8423,7 @@ URL:https://global.scoutingevent.com/129-OKPIK2028
 END:VEVENT
 BEGIN:VEVENT
 UID:279306@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271112T220000Z
 DTEND:20271114T170000Z
 SUMMARY:Conservation Weekend 2027
@@ -8271,7 +8442,7 @@ URL:https://global.scoutingevent.com/092-123734
 END:VEVENT
 BEGIN:VEVENT
 UID:277201@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271112T230000Z
 DTEND:20271114T180000Z
 SUMMARY:Fall Encampment 2027 – Fall Encampment
@@ -8289,7 +8460,7 @@ URL:https://global.scoutingevent.com/480-122579
 END:VEVENT
 BEGIN:VEVENT
 UID:280313@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271113T140000Z
 DTEND:20271113T170000Z
 SUMMARY:2026 Merit Badge Saturdays - Sustainability
@@ -8308,7 +8479,7 @@ URL:https://global.scoutingevent.com/713-124241
 END:VEVENT
 BEGIN:VEVENT
 UID:271533@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271113T140000Z
 DTEND:20271113T230000Z
 SUMMARY:2027 Law MBU
@@ -8326,7 +8497,7 @@ URL:https://global.scoutingevent.com/571-2027LawMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:271908@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271113T143000Z
 DTEND:20271113T220000Z
 SUMMARY:2027 Horse Program – Nov 13 Beyond the Badge
@@ -8345,7 +8516,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:264949@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271119T200000Z
 DTEND:20271122T160000Z
 SUMMARY:2027 Campsgiving
@@ -8368,7 +8539,7 @@ URL:https://global.scoutingevent.com/571-2027Campsgiving
 END:VEVENT
 BEGIN:VEVENT
 UID:271911@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271120T143000Z
 DTEND:20271120T220000Z
 SUMMARY:2027 Horse Program – Nov 20 Horsemanship Merit Badge
@@ -8387,7 +8558,7 @@ URL:https://global.scoutingevent.com/571-2027HorseProgram
 END:VEVENT
 BEGIN:VEVENT
 UID:271834@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271120T160000Z
 DTEND:20271121T000000Z
 SUMMARY:2027 EWU Fall Merit Badge University – Day 1 - Saturday November
@@ -8407,7 +8578,7 @@ URL:https://global.scoutingevent.com/611-EWUMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:268626@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271121T180000Z
 DTEND:20271121T233000Z
 SUMMARY:OKPIK Cold Weather Training – Classroom Session 2
@@ -8426,7 +8597,7 @@ URL:https://global.scoutingevent.com/129-OKPIK2028
 END:VEVENT
 BEGIN:VEVENT
 UID:265820@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271204T000000Z
 DTEND:20271205T170000Z
 SUMMARY:Metal Working Merit Badge
@@ -8444,7 +8615,7 @@ URL:https://global.scoutingevent.com/373-mwmbo27
 END:VEVENT
 BEGIN:VEVENT
 UID:274187@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271204T050000Z
 DTEND:20271205T045900Z
 SUMMARY:Outdoor Skill Series 2027 – 12/4: Fire & Steel
@@ -8463,7 +8634,7 @@ URL:https://global.scoutingevent.com/640-OSS27
 END:VEVENT
 BEGIN:VEVENT
 UID:268627@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271205T180000Z
 DTEND:20271205T233000Z
 SUMMARY:OKPIK Cold Weather Training – Classroom Session 3
@@ -8482,7 +8653,7 @@ URL:https://global.scoutingevent.com/129-OKPIK2028
 END:VEVENT
 BEGIN:VEVENT
 UID:277414@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271212T160000Z
 DTEND:20271212T200000Z
 SUMMARY:Indoor Rifle Merit Badge Day
@@ -8501,7 +8672,7 @@ URL:https://global.scoutingevent.com/129-IndoorRifleDec2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271835@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271218T160000Z
 DTEND:20271218T230000Z
 SUMMARY:2027 EWU Fall Merit Badge University – Day 2 - Saturday December
@@ -8521,7 +8692,7 @@ URL:https://global.scoutingevent.com/611-EWUMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:257857@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20271227T180000Z
 DTEND:20271231T153000Z
 SUMMARY:2027 Scouts BSA Winter Camp
@@ -8539,7 +8710,7 @@ URL:https://global.scoutingevent.com/773-WC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268628@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280108T133000Z
 DTEND:20280109T230000Z
 SUMMARY:OKPIK Cold Weather Training – Overnight Practical Session
@@ -8558,7 +8729,7 @@ URL:https://global.scoutingevent.com/129-OKPIK2028
 END:VEVENT
 BEGIN:VEVENT
 UID:277293@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280421T120000Z
 DTEND:20280423T220000Z
 SUMMARY:Wood Badge 5-653-28 – Wood Badge Weekends April 21-23 and May 6-
@@ -8578,7 +8749,7 @@ URL:https://global.scoutingevent.com/653-WoodBadge2028
 END:VEVENT
 BEGIN:VEVENT
 UID:277294@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280506T120000Z
 DTEND:20280507T220000Z
 SUMMARY:Wood Badge 5-653-28 – Wood Badge Weekend 2
@@ -8597,7 +8768,7 @@ URL:https://global.scoutingevent.com/653-WoodBadge2028
 END:VEVENT
 BEGIN:VEVENT
 UID:261854@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280512T040000Z
 DTEND:20280515T035900Z
 SUMMARY:Whitewater Basics - Canoe Handling Course
@@ -8615,7 +8786,7 @@ URL:https://global.scoutingevent.com/421-114434
 END:VEVENT
 BEGIN:VEVENT
 UID:255144@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280610T113000Z
 DTEND:20280610T160000Z
 SUMMARY:Ranger's Fishing Derby 2028 – Fishing Derby
@@ -8635,7 +8806,7 @@ URL:https://global.scoutingevent.com/368-111121
 END:VEVENT
 BEGIN:VEVENT
 UID:255157@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280702T170000Z
 DTEND:20280708T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 1
@@ -8655,7 +8826,7 @@ URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:277994@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280702T210000Z
 DTEND:20280705T160000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Eagle Camp Session 1
@@ -8675,7 +8846,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:277995@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280705T210000Z
 DTEND:20280708T160000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Eagle Camp Session 2
@@ -8695,7 +8866,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:255156@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280709T170000Z
 DTEND:20280715T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 2
@@ -8715,7 +8886,7 @@ URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:277996@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280709T183000Z
 DTEND:20280715T163000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Scouts BSA Session 1
@@ -8734,7 +8905,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:277990@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280709T190000Z
 DTEND:20280715T173000Z
 SUMMARY:Camp Baldwin Summer Camp 2028 – Session 1
@@ -8752,7 +8923,7 @@ URL:https://global.scoutingevent.com/492-123000
 END:VEVENT
 BEGIN:VEVENT
 UID:255158@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280716T170000Z
 DTEND:20280722T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 3
@@ -8772,7 +8943,7 @@ URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:277997@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280716T183000Z
 DTEND:20280722T163000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Scouts BSA Session 2
@@ -8790,7 +8961,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:277991@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280716T190000Z
 DTEND:20280722T173000Z
 SUMMARY:Camp Baldwin Summer Camp 2028 – Session 2
@@ -8808,7 +8979,7 @@ URL:https://global.scoutingevent.com/492-123000
 END:VEVENT
 BEGIN:VEVENT
 UID:255159@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280723T170000Z
 DTEND:20280729T140000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 4
@@ -8828,7 +8999,7 @@ URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:277998@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280723T183000Z
 DTEND:20280729T163000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Scouts BSA Session 3
@@ -8846,7 +9017,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:277992@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280723T190000Z
 DTEND:20280729T173000Z
 SUMMARY:Camp Baldwin Summer Camp 2028 – Session 3
@@ -8864,7 +9035,7 @@ URL:https://global.scoutingevent.com/492-123000
 END:VEVENT
 BEGIN:VEVENT
 UID:255160@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280730T050000Z
 DTEND:20280805T150000Z
 SUMMARY:2028 Tuscarora Scout Reservation Summer Camp – Week 5
@@ -8884,7 +9055,7 @@ URL:https://global.scoutingevent.com/368-111125
 END:VEVENT
 BEGIN:VEVENT
 UID:277999@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280730T183000Z
 DTEND:20280805T163000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Scouts BSA Session 4
@@ -8902,7 +9073,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:277993@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20280807T180000Z
 DTEND:20280811T163000Z
 SUMMARY:Camp Pioneer Summer Camp 2028 – Cascade Chronicles - Forsaken Ki
@@ -8923,7 +9094,7 @@ URL:https://global.scoutingevent.com/492-123001
 END:VEVENT
 BEGIN:VEVENT
 UID:281187@scout-event-finder
-DTSTAMP:20261214T022243Z
+DTSTAMP:20261215T080809Z
 DTSTART:20281118T160000Z
 DTEND:20281119T000000Z
 SUMMARY:2028 EWU Fall Merit Badge University – Day 1 - Saturday November

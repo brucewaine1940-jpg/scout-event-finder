@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:258353@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Council Eagle Court of Honor – Eagle Scout Court of Honor
@@ -24,7 +24,7 @@ URL:https://global.scoutingevent.com/438-ECOH
 END:VEVENT
 BEGIN:VEVENT
 UID:275413@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270306T133000Z
 DTEND:20270306T200000Z
 SUMMARY:Merit Badge Challenge - NKY – 1st Saturday of the event
@@ -42,7 +42,7 @@ URL:https://global.scoutingevent.com/438-mbc_nky
 END:VEVENT
 BEGIN:VEVENT
 UID:275414@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270320T123000Z
 DTEND:20270320T190000Z
 SUMMARY:Merit Badge Challenge - NKY – 2nd Saturday of the event
@@ -59,8 +59,26 @@ DESCRIPTION:REGISTER BY Tue Mar 2\, 2027 11:59 PM\n\nDan Beard Council\nht
 URL:https://global.scoutingevent.com/438-mbc_nky
 END:VEVENT
 BEGIN:VEVENT
+UID:261526@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270606T153000Z
+DTEND:20270611T220000Z
+SUMMARY:National Youth Leadership Training – Course 1
+LOCATION:Camp Michaels\, Union\, Kentucky
+DESCRIPTION:Dan Beard Council\nhttps://global.scoutingevent.com/438-NYLT\n
+ \nNYLT\n\nNational Youth Leadership Training\nNYLT\nNational Youth Leader
+ ship Training is an exciting\, action-packed program designed to provide 
+ youth with lifetime leadership skills and experiences they can use to lea
+ d themselves and others.\nNYLT is a six-day course that emphasizes hands-
+ on learning in a fun\, engaging environment. The course content is design
+ ed to build leadership concepts progressively\, using practical exercises
+  to reinforce learning. Through a blend of activities\, presentations\, c
+ halleng
+URL:https://global.scoutingevent.com/438-NYLT
+END:VEVENT
+BEGIN:VEVENT
 UID:266035@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T040000Z
 DTEND:20270620T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -79,8 +97,26 @@ DESCRIPTION:REGISTER BY Fri Jun 4\, 2027 11:59 PM\n\nLincoln Heritage Coun
 URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
+UID:261527@scout-event-finder
+DTSTAMP:20261215T080809Z
+DTSTART:20270613T040000Z
+DTEND:20270619T035900Z
+SUMMARY:National Youth Leadership Training – Course 2
+LOCATION:Camp Michaels\, Union\, Kentucky
+DESCRIPTION:Dan Beard Council\nhttps://global.scoutingevent.com/438-NYLT\n
+ \nNYLT\n\nNational Youth Leadership Training\nNYLT\nNational Youth Leader
+ ship Training is an exciting\, action-packed program designed to provide 
+ youth with lifetime leadership skills and experiences they can use to lea
+ d themselves and others.\nNYLT is a six-day course that emphasizes hands-
+ on learning in a fun\, engaging environment. The course content is design
+ ed to build leadership concepts progressively\, using practical exercises
+  to reinforce learning. Through a blend of activities\, presentations\, c
+ halleng
+URL:https://global.scoutingevent.com/438-NYLT
+END:VEVENT
+BEGIN:VEVENT
 UID:262951@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T180000Z
 DTEND:20270619T130000Z
 SUMMARY:Camp Crooked Creek Summer Camp – Week 1
@@ -98,7 +134,7 @@ URL:https://global.scoutingevent.com/205-115063
 END:VEVENT
 BEGIN:VEVENT
 UID:265899@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 1
@@ -117,7 +153,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:266036@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -137,7 +173,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:262952@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T180000Z
 DTEND:20270626T130000Z
 SUMMARY:Camp Crooked Creek Summer Camp – Week 2
@@ -155,7 +191,7 @@ URL:https://global.scoutingevent.com/205-115063
 END:VEVENT
 BEGIN:VEVENT
 UID:265900@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 2
@@ -174,7 +210,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:266037@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T040000Z
 DTEND:20270704T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -194,7 +230,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:262953@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T130000Z
 SUMMARY:Camp Crooked Creek Summer Camp – Week 3
@@ -212,7 +248,7 @@ URL:https://global.scoutingevent.com/205-115063
 END:VEVENT
 BEGIN:VEVENT
 UID:265901@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:Pfeffer Scout Reservation Summer Camp – Week 3
@@ -231,7 +267,7 @@ URL:https://global.scoutingevent.com/205-116666
 END:VEVENT
 BEGIN:VEVENT
 UID:266038@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T040000Z
 DTEND:20270711T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -251,7 +287,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:262954@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270704T180000Z
 DTEND:20270710T130000Z
 SUMMARY:Camp Crooked Creek Summer Camp – Week 4
@@ -269,7 +305,7 @@ URL:https://global.scoutingevent.com/205-115063
 END:VEVENT
 BEGIN:VEVENT
 UID:266039@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T040000Z
 DTEND:20270718T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
@@ -289,7 +325,7 @@ URL:https://global.scoutingevent.com/205-116755
 END:VEVENT
 BEGIN:VEVENT
 UID:265885@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270711T180000Z
 DTEND:20270717T130000Z
 SUMMARY:Camp Crooked Creek Summer Camp – Week 5
@@ -307,7 +343,7 @@ URL:https://global.scoutingevent.com/205-115063
 END:VEVENT
 BEGIN:VEVENT
 UID:266040@scout-event-finder
-DTSTAMP:20261214T022244Z
+DTSTAMP:20261215T080809Z
 DTSTART:20270718T040000Z
 DTEND:20270725T035900Z
 SUMMARY:Aquabase High Adventure Sailing Program – Aquabase High Adventur
