@@ -6,8 +6,29 @@ X-WR-CALNAME:Scout Events – Idaho Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:260605@scout-event-finder
+DTSTAMP:20261216T051441Z
+DTSTART:20270123T143000Z
+DTEND:20270123T220000Z
+SUMMARY:GTC Merit Badge Pow Wow – Merit Badge Pow Wow
+LOCATION:GTC Idaho Falls Event Center\, Idaho
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 12:00 PM\n\nGrand Teton Council\
+ nhttps://global.scoutingevent.com/107-GTCMBPOWWOW\n\nAmerican Heritage\, 
+ Chemistry\, Communication\, Cooking\, Electricity\, Family Life\, First A
+ id\, Nuclear Science\, Personal Fitness\, Personal Management\, Pets\n\nG
+ RAND TETON COUNCIL MERIT BADGE POW-WOW\nJanuary 23rd and February 13th\, 
+ 2027\n7:30 am - 1:00 pm\nIdaho Falls Scout Service Center\n3910 S Yellows
+ tone Hwy\, Idaho Falls\, ID 83402\nRegister December 10th – January 13t
+ h\n- Late registration allowed until Jan 13\n- Select up to 4 Merit Badg
+ e classes\n- Snacks provided\n-\n$25 Registration. $35 After Dec 30th\nEl
+ ectricity\nCommunication\nIndian Lore\nFirst Aid\nCooking (2 hrs) *\nChem
+ istry (2 hrs) *\nPersonal Management\nFamily Life\nPersonal Fitness\nCit.
+  in the Commun
+URL:https://global.scoutingevent.com/107-GTCMBPOWWOW
+END:VEVENT
+BEGIN:VEVENT
 UID:268572@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270725T200000Z
 DTEND:20270731T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 1
@@ -25,7 +46,7 @@ URL:https://global.scoutingevent.com/611-CampGrizzly2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268573@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270801T200000Z
 DTEND:20270807T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 2

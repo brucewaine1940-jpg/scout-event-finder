@@ -7,10 +7,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:274279@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270627T170000Z
 DTEND:20270703T140000Z
-SUMMARY:Seas the Week
+SUMMARY:2027 Seas the Week – Seas the Week
 LOCATION:Griswold Scout Reservation\, Gilmanton Iron Works\, New Hampshire
 DESCRIPTION:REGISTER BY Mon Jun 21\, 2027 11:59 PM\n\nScouting America New
   Hampshire\nhttps://global.scoutingevent.com/330-121113\n\nCanoeing\, Kay

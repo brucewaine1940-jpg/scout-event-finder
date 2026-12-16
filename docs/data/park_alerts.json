@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "parks": {
   "samo": "Santa Monica Mountains",
   "chis": "Channel Islands",
@@ -11,5 +11,14 @@
   "seki": "Sequoia & Kings Canyon",
   "pinn": "Pinnacles"
  },
- "alerts": []
+ "alerts": [
+  {
+   "parkCode": "samo",
+   "title": "Multiple Trail Closures Due to Storm Impacts and Ongoing Assessments",
+   "category": "Park Closure",
+   "description": "The following trail closures are in effect: Happy Hollow Loop is closed. Portions of the Backbone Trail (BBT) between Yerba Buena Road and Mishe Mokwa Trailhead are closed. A section of the Backbone Trail (BBT) between Corral Canyon and Newton Motorway is closed. Park staff continue to assess conditions. Additional trails and trail segments have not yet been accessed, and conditions remain unknown.",
+   "url": "https://www.nps.gov/samo/planyourvisit/conditions.htm",
+   "updated": "2026-12-15"
+  }
+ ]
 }

@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:277707@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270109T170000Z
 DTEND:20270110T010000Z
 SUMMARY:Fundamentals of Training
@@ -24,8 +24,29 @@ DESCRIPTION:REGISTER BY Fri Jan 8\, 2027 11:59 PM\n\nInland Northwest Coun
 URL:https://global.scoutingevent.com/611-FoT2027
 END:VEVENT
 BEGIN:VEVENT
+UID:260605@scout-event-finder
+DTSTAMP:20261216T051441Z
+DTSTART:20270123T143000Z
+DTEND:20270123T220000Z
+SUMMARY:GTC Merit Badge Pow Wow – Merit Badge Pow Wow
+LOCATION:GTC Idaho Falls Event Center\, Idaho
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 12:00 PM\n\nGrand Teton Council\
+ nhttps://global.scoutingevent.com/107-GTCMBPOWWOW\n\nAmerican Heritage\, 
+ Chemistry\, Communication\, Cooking\, Electricity\, Family Life\, First A
+ id\, Nuclear Science\, Personal Fitness\, Personal Management\, Pets\n\nG
+ RAND TETON COUNCIL MERIT BADGE POW-WOW\nJanuary 23rd and February 13th\, 
+ 2027\n7:30 am - 1:00 pm\nIdaho Falls Scout Service Center\n3910 S Yellows
+ tone Hwy\, Idaho Falls\, ID 83402\nRegister December 10th – January 13t
+ h\n- Late registration allowed until Jan 13\n- Select up to 4 Merit Badg
+ e classes\n- Snacks provided\n-\n$25 Registration. $35 After Dec 30th\nEl
+ ectricity\nCommunication\nIndian Lore\nFirst Aid\nCooking (2 hrs) *\nChem
+ istry (2 hrs) *\nPersonal Management\nFamily Life\nPersonal Fitness\nCit.
+  in the Commun
+URL:https://global.scoutingevent.com/107-GTCMBPOWWOW
+END:VEVENT
+BEGIN:VEVENT
 UID:260604@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270130T163000Z
 DTEND:20270130T230000Z
 SUMMARY:Camp Staff Interviews
@@ -43,7 +64,7 @@ URL:https://global.scoutingevent.com/107-CAMPSTAFFINTERVIEWS
 END:VEVENT
 BEGIN:VEVENT
 UID:271823@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270130T163000Z
 DTEND:20270130T233000Z
 SUMMARY:Cub Scout winterfest – Snowfest @ Camp Grizzly
@@ -61,7 +82,7 @@ URL:https://global.scoutingevent.com/611-winterfest
 END:VEVENT
 BEGIN:VEVENT
 UID:271826@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270320T140000Z
 DTEND:20270321T000000Z
 SUMMARY:Grizzly Troop Shoot – Grizzly Troop Shoot Participants
@@ -79,7 +100,7 @@ URL:https://global.scoutingevent.com/611-GrizzlyTroopShoot
 END:VEVENT
 BEGIN:VEVENT
 UID:268402@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270708T200000Z
 DTEND:20270711T180000Z
 SUMMARY:2027 Cub Scout Overnight Camp – Cubs Session 1
@@ -97,7 +118,7 @@ URL:https://global.scoutingevent.com/611-2027CubScoutCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:268403@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270715T200000Z
 DTEND:20270718T180000Z
 SUMMARY:2027 Cub Scout Overnight Camp – Cubs Session 2
@@ -115,7 +136,7 @@ URL:https://global.scoutingevent.com/611-2027CubScoutCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:268572@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270725T200000Z
 DTEND:20270731T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 1
@@ -133,7 +154,7 @@ URL:https://global.scoutingevent.com/611-CampGrizzly2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268573@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20270801T200000Z
 DTEND:20270807T170000Z
 SUMMARY:2027 Camp Grizzly Summer Camp – Camp Grizzly - Session 2
@@ -151,7 +172,7 @@ URL:https://global.scoutingevent.com/611-CampGrizzly2027
 END:VEVENT
 BEGIN:VEVENT
 UID:246309@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20271002T150000Z
 DTEND:20271003T180000Z
 SUMMARY:2027 ML BALOO Training
@@ -170,7 +191,7 @@ URL:https://global.scoutingevent.com/611-MLBaloo
 END:VEVENT
 BEGIN:VEVENT
 UID:281102@scout-event-finder
-DTSTAMP:20261215T080809Z
+DTSTAMP:20261216T051441Z
 DTSTART:20280318T140000Z
 DTEND:20280319T000000Z
 SUMMARY:2028 Grizzly Troop Shoot – Grizzly Troop Shoot Participants

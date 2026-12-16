@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -110,7 +110,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -121,46 +120,15 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "count": 1305,
+   "count": 1304,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Badwater Basin Ranger Talk",
-   "where": "Badwater Basin",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-15"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.229805,
-   "lng": -116.767413,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Sand Dunes Walk",
-   "where": "Meets at Mesquite Dunes Parking",
-   "time": "03:00 PM - 04:00 PM",
-   "nextDates": [
-    "2026-12-15"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.605999,
-   "lng": -117.115538,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
   },
   {
    "park": "Death Valley National Park",
@@ -437,114 +405,6 @@
   {
    "park": "Joshua Tree National Park",
    "parkCode": "jotr",
-   "title": "Keys Ranch Tour",
-   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
-   "time": "09:30 AM - 11:30 AM",
-   "nextDates": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "count": 12,
-   "free": false,
-   "lat": 34.029989,
-   "lng": -116.162181,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Keys Ranch Tour",
-   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
-   "time": "01:00 PM - 03:00 PM",
-   "nextDates": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "count": 12,
-   "free": false,
-   "lat": 34.03028,
-   "lng": -116.161983,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Ranger Stroll",
-   "where": "Cap Rock Parking Lot",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "count": 12,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Ranger Stroll",
-   "where": "Cap Rock Parking Lot",
-   "time": "03:00 PM - 03:45 PM",
-   "nextDates": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "count": 12,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
    "title": "Astronomy Program",
    "where": "RESERVATIONS REQUIRED\nJoin Joshua Tree National Park Astronomy Rangers at the Sky's the Limit Observatory to learn about star clusters, planets, nebulae, and experience a naturally dark night sky!\nPrograms will feature an astronomy talk, a constellation tour and telescopes.",
    "time": "06:00 PM - 08:00 PM",
@@ -568,6 +428,110 @@
    "lng": -116.036278,
    "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
    "about": "RESERVATIONS REQUIRED Join Joshua Tree National Park Astronomy Rangers to learn about star clusters, planets, nebulae, and experience a naturally dark night sky! Programs will feature an astronomy talk, a constellation tour and telescopes. Pets are not permitted on the Observatory campus and cannot be left unattended in vehicles."
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Keys Ranch Tour",
+   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
+   "time": "09:30 AM - 11:30 AM",
+   "nextDates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "count": 11,
+   "free": false,
+   "lat": 34.029989,
+   "lng": -116.162181,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Keys Ranch Tour",
+   "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
+   "time": "01:00 PM - 03:00 PM",
+   "nextDates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "count": 11,
+   "free": false,
+   "lat": 34.03028,
+   "lng": -116.161983,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join us on a ranger-led tour and learn about the cultural history of Keys Ranch. Topics include Native American history, mining, ranching, homesteading, the Keys family, and the site’s transition into a protected historical site. Joshua Tree National Park acknowledges the 15 associated tribal communities as the original stewards of the land on which Joshua Tree National Park now sits. We are grate"
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Ranger Stroll",
+   "where": "Cap Rock Parking Lot",
+   "time": "10:00 AM - 10:45 AM",
+   "nextDates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "count": 11,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Ranger Stroll",
+   "where": "Cap Rock Parking Lot",
+   "time": "03:00 PM - 03:45 PM",
+   "nextDates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "count": 11,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Join a ranger to learn about various topics like plants, animals, geology, cultural history, and more."
   },
   {
    "park": "Joshua Tree National Park",
@@ -664,7 +628,6 @@
    "where": "Meet in front of the Giant Forest Museum",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -675,9 +638,10 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "count": 76,
+   "count": 75,
    "free": true,
    "lat": 36.564688,
    "lng": -118.772683,
@@ -691,7 +655,6 @@
    "where": "Inside Kings Canyon Visitor Center",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -702,9 +665,10 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "count": 76,
+   "count": 75,
    "free": true,
    "lat": 36.740015,
    "lng": -118.96342,
