@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:271164@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270109T130000Z
 DTEND:20270109T210000Z
 SUMMARY:Merit Badge College 2027 – Merit Badge College
@@ -24,8 +24,44 @@ DESCRIPTION:Narragansett Council\nhttps://global.scoutingevent.com/546-119
 URL:https://global.scoutingevent.com/546-119459
 END:VEVENT
 BEGIN:VEVENT
+UID:273401@scout-event-finder
+DTSTAMP:20261217T170242Z
+DTSTART:20270521T040000Z
+DTEND:20270524T035900Z
+SUMMARY:Wood Badge 2027 – Woodbadge Weekend 1
+LOCATION:Camp Yawgoog\, Rockville\, Rhode Island
+DESCRIPTION:Narragansett Council\nhttps://global.scoutingevent.com/546-woo
+ dbadge\n\nIOLS\, Position-Specific Leader Training\, Wood Badge\n\nWHO 
+ – Wood Badge is designed for Cub Scout\, Scouts BSA\, Venturing\, and 
+ Sea Scout leaders at the unit level\, as well as district and council vol
+ unteers and professionals. The course content and leadership principles 
+ introduced apply to Scouters in all leadership positions. These skills pr
+ ovide common a leadership foundation that is beneficial for all program a
+ reas.\nTo attend a Wood Badge course\, you must:\nBe a registered adult m
+ ember of Scouting America. There is no minimum tenure requirement.\nHa
+URL:https://global.scoutingevent.com/546-woodbadge
+END:VEVENT
+BEGIN:VEVENT
+UID:273402@scout-event-finder
+DTSTAMP:20261217T170242Z
+DTSTART:20270612T040000Z
+DTEND:20270614T035900Z
+SUMMARY:Wood Badge 2027 – Woodbadge Weekend 2
+LOCATION:Camp Yawgoog\, Rockville\, Rhode Island
+DESCRIPTION:Narragansett Council\nhttps://global.scoutingevent.com/546-woo
+ dbadge\n\nIOLS\, Position-Specific Leader Training\, Wood Badge\n\nWHO 
+ – Wood Badge is designed for Cub Scout\, Scouts BSA\, Venturing\, and 
+ Sea Scout leaders at the unit level\, as well as district and council vol
+ unteers and professionals. The course content and leadership principles 
+ introduced apply to Scouters in all leadership positions. These skills pr
+ ovide common a leadership foundation that is beneficial for all program a
+ reas.\nTo attend a Wood Badge course\, you must:\nBe a registered adult m
+ ember of Scouting America. There is no minimum tenure requirement.\nHa
+URL:https://global.scoutingevent.com/546-woodbadge
+END:VEVENT
+BEGIN:VEVENT
 UID:228342@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Police Explorer Academy 2027 – Police Explorer Academy
@@ -41,7 +77,7 @@ URL:https://global.scoutingevent.com/546-97387
 END:VEVENT
 BEGIN:VEVENT
 UID:230250@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270816T160000Z
 DTEND:20270821T200000Z
 SUMMARY:NYLT Course at Camp Yawgoog – NYLT # at Camp Yawgoog

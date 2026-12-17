@@ -6,8 +6,27 @@ X-WR-CALNAME:Scout Events – Indiana Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:281989@scout-event-finder
+DTSTAMP:20261217T170242Z
+DTSTART:20270204T050000Z
+DTEND:20270205T045900Z
+SUMMARY:Certified Angling Instructor Online Course
+LOCATION:Hingst Service Center\, Kokomo\, Indiana
+DESCRIPTION:REGISTER BY Thu Jan 21\, 2027 11:59 PM\n\nSagamore Council\nht
+ tps://global.scoutingevent.com/162-125064\n\nFly Fishing\, Range Officer 
+ / Shooting Instructor\n\nCertified Angling Instructor Online Course\nThis
+ \nsix week course\nwill be held online on Thursday evenings\,\nstarting 2
+ /4/27 and run through 3/11/27\n.\nWe will designate two hours for each co
+ urse and start at 7PM Eastern. A zoom link is provided in the attachments
+ .\nRegistration Fee: $10.00 per participant.\nThis course is designed for
+  registered Scouters who want to improve their Unit\, District\, Council\
+ , and Camp fishing programs. This program is open to all adults and youth
+ \, ages 15 and up\, who have
+URL:https://global.scoutingevent.com/162-125064
+END:VEVENT
+BEGIN:VEVENT
 UID:255726@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270205T220000Z
 DTEND:20270206T230000Z
 SUMMARY:Lincolnway Klondike Derby 27
@@ -27,7 +46,7 @@ URL:https://global.scoutingevent.com/157-111464
 END:VEVENT
 BEGIN:VEVENT
 UID:257463@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270206T130000Z
 DTEND:20270206T203000Z
 SUMMARY:Pioneer Trails Webelos & Arrow of Light Lock-In
@@ -45,7 +64,7 @@ URL:https://global.scoutingevent.com/165-112050
 END:VEVENT
 BEGIN:VEVENT
 UID:255737@scout-event-finder
-DTSTAMP:20261216T202519Z
+DTSTAMP:20261217T170242Z
 DTSTART:20270423T210000Z
 DTEND:20270425T150000Z
 SUMMARY:Spring BALOO/IOLS 2027 – Basic Adult Leader Outdoor Orientation
