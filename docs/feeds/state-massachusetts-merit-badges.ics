@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:276409@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20261219T140000Z
 DTEND:20261219T163000Z
 SUMMARY:Radio Merit Badge with NE Sci-Tech – Radio Merit Badge Session 6
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/251-RadioMB2026
 END:VEVENT
 BEGIN:VEVENT
 UID:237628@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20261227T210000Z
 DTEND:20261230T170000Z
 SUMMARY:Winter Camp – Winter Camp 2026
@@ -47,7 +47,7 @@ URL:https://global.scoutingevent.com/251-WinterCamp2026
 END:VEVENT
 BEGIN:VEVENT
 UID:279288@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20270116T143000Z
 DTEND:20270116T170000Z
 SUMMARY:Photography Merit Badge with Ken Berman – Photography Merit Badg
@@ -66,8 +66,27 @@ DESCRIPTION:REGISTER BY Sat Jan 2\, 2027 11:59 PM\n\nMayflower Council\nht
 URL:https://global.scoutingevent.com/251-PhotographyMB01162027
 END:VEVENT
 BEGIN:VEVENT
+UID:282082@scout-event-finder
+DTSTAMP:20261218T164406Z
+DTSTART:20270119T230000Z
+DTEND:20270120T013000Z
+SUMMARY:Entrepreneurship Merit Badge – Entrepreneurship MB
+LOCATION:Milford Public Library\, Milford\, Massachusetts
+DESCRIPTION:REGISTER BY Tue Jan 12\, 2027 11:59 PM\n\nMayflower Council\nh
+ ttps://global.scoutingevent.com/251-EntrepreneurshipMBJan27\n\nEntreprene
+ urship\n\nTurn Your Big Idea Into a Real Business!\nEntrepreneurship Meri
+ t Badge Cla\nss\nGot a spark for a product\, service\, or side hustle? St
+ op wondering if it could work and find out how to make it happen.\nIn thi
+ s hands-on\, interactive Entrepreneurship Merit Badge class\, you won’t
+  just sit through lectures—you’ll think like a founder\, tackle real-
+ world challenges\, and bring your own business concept to life. From sizi
+ ng up the competition and crunching the numbers to designing a standout p
+ romo campaign\, 
+URL:https://global.scoutingevent.com/251-EntrepreneurshipMBJan27
+END:VEVENT
+BEGIN:VEVENT
 UID:260904@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20270711T150000Z
 DTEND:20270717T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 1
@@ -86,7 +105,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261197@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20270718T150000Z
 DTEND:20270724T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 2
@@ -105,7 +124,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261198@scout-event-finder
-DTSTAMP:20261217T170242Z
+DTSTAMP:20261218T164406Z
 DTSTART:20270725T150000Z
 DTEND:20270731T140000Z
 SUMMARY:Scout BSA Camp 2027 – Specialty Week
