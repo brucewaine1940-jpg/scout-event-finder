@@ -6,19 +6,8 @@ X-WR-CALNAME:Scout Events – CA 92103
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dk-36047f99d78d@scout-event-finder
-DTSTAMP:20261218T164406Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:Movie Night at Balboa
-LOCATION:1207 Upas st.\, San Diego\, CA 92103
-DESCRIPTION:San Diego-Imperial Council\nhttps://sdicbsa.doubleknot.com/eve
- nt/movie-night-at-balboa/3169679\n\n\n\n
-URL:https://sdicbsa.doubleknot.com/event/movie-night-at-balboa/3169679
-END:VEVENT
-BEGIN:VEVENT
 UID:dk-30c82e065705@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20261221T170000Z
 DTEND:20261222T000000Z
 SUMMARY:First Aid Merit Badge Day
@@ -36,7 +25,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aid-merit-badge-day/3168204
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-aead2617cc31@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270102T170000Z
 DTEND:20270102T230000Z
 SUMMARY:First Aid/CPR/AED January 2
@@ -55,7 +44,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-january-2/3167780
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-92cbc3b536e9@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270109T170000Z
 DTEND:20270111T020000Z
 SUMMARY:WARFA Wilderness and Remote First Aid January 9 & 10
@@ -74,8 +63,27 @@ URL:https://sdicbsa.doubleknot.com/event/warfa-wilderness-and-remote-first
  -aid-january-9-10/3159771
 END:VEVENT
 BEGIN:VEVENT
+UID:dk-966f07156318@scout-event-finder
+DTSTAMP:20261219T155748Z
+DTSTART:20270131T210000Z
+DTEND:20270201T000000Z
+SUMMARY:Honor Guard Training - January 2027
+LOCATION:1207 Upas Street\, Vista\, CA 92103
+DESCRIPTION:San Diego-Imperial Council\nhttps://sdicbsa.doubleknot.com/eve
+ nt/honor-guard-training-january-2027/3170607\n\n\n\nHonor Guard Training 
+ Sunday\, January 31 (1-4 pm) Camp Balboa 1207 Upas Street San Diego CA 92
+ 103 Cost: $10 Class Size is Limited and fills up quickly! Many versions o
+ f flag ceremonies exist. This class will teach Scouts (and Scout Leaders)
+  history and etiquette of the American Flag\, give them scripted ceremoni
+ es\, and teach Scouts/Scouters to properly write their own script to fit 
+ each event. This class will also help Scouts\, when asked to be an honor 
+ or color guard\, to come together from across 
+URL:https://sdicbsa.doubleknot.com/event/honor-guard-training-january-2027
+ /3170607
+END:VEVENT
+BEGIN:VEVENT
 UID:dk-a2cca32924ee@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270306T170000Z
 DTEND:20270308T020000Z
 SUMMARY:WARFA Wilderness and Remote First Aid March 6 & 7
@@ -95,7 +103,7 @@ URL:https://sdicbsa.doubleknot.com/event/warfa-wilderness-and-remote-first
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-84d25c8ecbdf@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270508T160000Z
 DTEND:20270508T220000Z
 SUMMARY:First Aid/CPR/AED May 8
@@ -113,7 +121,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-may-8/3159832
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-ad1e3a4577dc@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270515T160000Z
 DTEND:20270517T010000Z
 SUMMARY:WARFA Wilderness and Remote First Aid May 15 & 16
@@ -133,7 +141,7 @@ URL:https://sdicbsa.doubleknot.com/event/warfa-wilderness-and-remote-first
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-bddcf5ebd842@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270522T160000Z
 DTEND:20270522T220000Z
 SUMMARY:First Aid/CPR/AED May 22
@@ -151,7 +159,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-may-22/3159833
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-e824baee4c49@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270605T160000Z
 DTEND:20270607T010000Z
 SUMMARY:WARFA Wilderness and Remote First Aid June 5 & 6
@@ -171,7 +179,7 @@ URL:https://sdicbsa.doubleknot.com/event/warfa-wilderness-and-remote-first
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-48e1008e6810@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270618T070000Z
 DTEND:20270623T070000Z
 SUMMARY:Swamp Base 2027 - SDIC Contingent
@@ -190,7 +198,7 @@ URL:https://sdicbsa.doubleknot.com/event/swamp-base-2027-sdic-contingent/3
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-b32222c64280@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270710T160000Z
 DTEND:20270712T010000Z
 SUMMARY:WARFA Wilderness and Remote First Aid July 10 & 11
@@ -210,7 +218,7 @@ URL:https://sdicbsa.doubleknot.com/event/warfa-wilderness-and-remote-first
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-4da972598b92@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20271016T160000Z
 DTEND:20271016T220000Z
 SUMMARY:First Aid/CPR/AED October 16
@@ -230,7 +238,7 @@ URL:https://sdicbsa.doubleknot.com/event/first-aidcpraed-october-16/315983
 END:VEVENT
 BEGIN:VEVENT
 UID:dk-05f1e51f414e@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20271023T160000Z
 DTEND:20271025T010000Z
 SUMMARY:WARFA Wilderness and Remote First Aid October 23 & 24

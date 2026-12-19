@@ -1163,22 +1163,6 @@
    }
   ]
  },
- "sdicbsa:3169679": {
-  "sub": "sdicbsa",
-  "id": "3169679",
-  "slug": "movie-night-at-balboa",
-  "council": "San Diego-Imperial Council",
-  "found": "2026-12-10",
-  "last": [
-   {
-    "summary": "Movie Night at Balboa",
-    "start": "2026-12-19T02:30:00+00:00",
-    "end": "2026-12-19T04:30:00+00:00",
-    "location": "1207 Upas st., San Diego, CA 92103",
-    "desc": ""
-   }
-  ]
- },
  "bsa-la:3167571": {
   "sub": "bsa-la",
   "id": "3167571",
@@ -1192,6 +1176,54 @@
     "end": "2027-01-10T05:00:00+00:00",
     "location": "4832 Tujunga Ave., North Hollywood, CA 91601",
     "desc": "Come one, come all, help celebrate and support our incoming Lodge Officers and thank the retiring Officers. The banquet will be held at: First United Methodist Church of North Hollywood 4832 Tujunga Ave. North Hollywood, CA 91601 From 6:00 pm to 9:00 pm (check-in starts at 5:30pm) We will be announcing our 2027 Vigil Honor Candidates, Silver Shark, James E West and Founders Award recipients, as well as Sammy's Choice for the best Chapter in the Lodge. We look forward to seeing you there. To help lower the cost of the Banquet we are offering a patch for a $100.00 donation we will send you a special Malibu Lodge activity patch."
+   }
+  ]
+ },
+ "sdicbsa:3171049": {
+  "sub": "sdicbsa",
+  "id": "3171049",
+  "slug": "cub-scout-position-specific-training-january-2027",
+  "council": "San Diego-Imperial Council",
+  "found": "2026-12-19",
+  "last": [
+   {
+    "summary": "Cub Scout Position Specific Training January 2027",
+    "start": "2027-01-31T15:30:00+00:00",
+    "end": "2027-01-31T20:00:00+00:00",
+    "location": "1207 Upas Street, San Diego, CA 92103",
+    "desc": "Every Scout Deserves a Trained Leader San Diego–Imperial Council invites you to attend the following training opportunity Training Course Title: COMBINED CUB SCOUT LEADER SPECIFIC TRAINING Who should attend: Cubmasters, Assistant Cubmasters, ALL Den Leaders, Assistant Den Leaders, & Pack Committee (parents welcome) Date of course: Sunday January 31, 2027 Time: Check-in: 7:30 AM Course: 8:00 AM - 12:00 PM Location w/address: Camp Balboa, 1207 Upas Street, San Diego, CA 92103 Cost: $12.00 Specific details: (training pre-requisites, uniform of the day, equipment required, etc.) ​ Online registration only by: January 24, 2027 Max class size = 25 Coffee & snacks included All Participants will receive training credit for ONLY 1 of the following: C-40-Cubmaster and Assistant CM, C-42 Den Leader/ Assistant DL, or C-60 Pack Committee. Required for Cubmasters/Assistant Cubmasters, Den Leaders/Assistant Den Leaders & Committee to be fully trained. Attendees should have completed Safeguarding Youth Training (SYT) & Hazardous Weather. Bring completion Certificates for ‘Trained’ patch. Trainings are available online at my.scouting.org New to Scouting or experienced leader; this class is for you Discussion on policies & guidelines Interactive discussions on relevant Pack issues Any questions please contact - Matthew Faust matthewjfaust@gmail.com"
+   }
+  ]
+ },
+ "sdicbsa:3171041": {
+  "sub": "sdicbsa",
+  "id": "3171041",
+  "slug": "combined-cub-scout-leader-training-january-23",
+  "council": "San Diego-Imperial Council",
+  "found": "2026-12-19",
+  "last": [
+   {
+    "summary": "Combined Cub Scout Leader Training January 23",
+    "start": "2027-01-23T16:00:00+00:00",
+    "end": "2027-01-23T21:00:00+00:00",
+    "location": "649 West Mission Ave, Escondido, CA 92025",
+    "desc": "Every Scout Deserves a Trained Leader San Diego–Imperial Council invites you to attend the following training opportunity Training Course Title: COMBINED CUB SCOUT LEADER SPECIFIC TRAINING Who should attend: Cubmasters, Assistant Cubmasters, ALL Den Leaders, Assistant Den Leaders, & Pack Committee (parents welcome) Date of course: Sat, January 23, 2027 Time: Check-in: 7:30 AM Course: 8:00 AM - 1:00 PM Location w/address: County Offices 649 West Mission Ave, Escondido CA 92025 Cost: $12.00 Specific details: (training pre-requisites, uniform of the day, equipment required, etc.) Online registration only by: January 22, 2027 Max class size = 30 Coffee & snacks included All Participants will receive training credit for ONLY 1 of the following: C-40-Cubmaster and Assistant CM, C-42 Den Leader/ Assistant DL, or C-60 Pack Committee. Required for Cubmasters/Assistant Cubmasters, Den Leaders/Assistant Den Leaders & Committee to be fully trained. Attendees should have completed Safeguarding Youth Training (SYT) & Hazardous Weather. Bring completion Certificates for ‘Trained’ patch. Trainings are available online at my.scouting.org New to Scouting or experienced leader; this class is for you Discussion on policies & guidelines Interactive discussions on relevant Pack issues Contact: Bob Keeley, bobkeeley1@gmail.com Palomar District Training Chair"
+   }
+  ]
+ },
+ "sdicbsa:3170607": {
+  "sub": "sdicbsa",
+  "id": "3170607",
+  "slug": "honor-guard-training-january-2027",
+  "council": "San Diego-Imperial Council",
+  "found": "2026-12-19",
+  "last": [
+   {
+    "summary": "Honor Guard Training - January 2027",
+    "start": "2027-01-31T21:00:00+00:00",
+    "end": "2027-02-01T00:00:00+00:00",
+    "location": "1207 Upas Street, Vista, CA 92103",
+    "desc": "Honor Guard Training Sunday, January 31 (1-4 pm) Camp Balboa 1207 Upas Street San Diego CA 92103 Cost: $10 Class Size is Limited and fills up quickly! Many versions of flag ceremonies exist. This class will teach Scouts (and Scout Leaders) history and etiquette of the American Flag, give them scripted ceremonies, and teach Scouts/Scouters to properly write their own script to fit each event. This class will also help Scouts, when asked to be an honor or color guard, to come together from across our council to best perform for each event. Our Goal: To better serve our community with honor guard trained Scouts/Scouters. Each Scout and Scouter will learn at least four types of flag ceremonies and one flag retirement ceremony What to bring: $10--this covers the cost of snacks and all supplies Wear your Field Uniform (commonly referred to as the Class A Uniform) Water Bottle"
    }
   ]
  }

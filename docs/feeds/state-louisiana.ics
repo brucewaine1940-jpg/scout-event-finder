@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:280287@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270115T230000Z
 DTEND:20270117T170000Z
 SUMMARY:Klondike 2027
@@ -22,8 +22,44 @@ DESCRIPTION:REGISTER BY Wed Jan 13\, 2027 11:59 PM\n\nNorwela Council\nhtt
 URL:https://global.scoutingevent.com/215-Klondike2027
 END:VEVENT
 BEGIN:VEVENT
+UID:269047@scout-event-finder
+DTSTAMP:20261219T155748Z
+DTSTART:20270219T130000Z
+DTEND:20270221T230000Z
+SUMMARY:Wood Badge 2027 – Weekend 1
+LOCATION:Avondale Scout Reservation\, Clinton\, Louisiana
+DESCRIPTION:REGISTER BY Fri Feb 12\, 2027 11:59 PM\n\nSouth Louisiana Coun
+ cil\nhttps://global.scoutingevent.com/211-WoodBadge2027\n\nWood Badge\n\n
+ Wood Badge is a leadership training course which delivers high quality sk
+ ills and techniques for leaders in all areas of Scouting. It draws from a
+  wide range of sources within and beyond the bounds of Scouting to model 
+ the best techniques for developing leadership and teamwork among both you
+ ng people and adults.\nBecause it was begun by Baden-Powell in England in
+  1919\, it is clearly backed by the finest thought and tradition of the f
+ ounder. Wood Badge is a great force for world brotherhood and pr
+URL:https://global.scoutingevent.com/211-WoodBadge2027
+END:VEVENT
+BEGIN:VEVENT
+UID:269048@scout-event-finder
+DTSTAMP:20261219T155748Z
+DTSTART:20270320T120000Z
+DTEND:20270321T213000Z
+SUMMARY:Wood Badge 2027 – Weekend 2
+LOCATION:Avondale Scout Reservation\, Clinton\, Louisiana
+DESCRIPTION:South Louisiana Council\nhttps://global.scoutingevent.com/211-
+ WoodBadge2027\n\nWood Badge\n\nWood Badge is a leadership training course
+  which delivers high quality skills and techniques for leaders in all are
+ as of Scouting. It draws from a wide range of sources within and beyond t
+ he bounds of Scouting to model the best techniques for developing leaders
+ hip and teamwork among both young people and adults.\nBecause it was begu
+ n by Baden-Powell in England in 1919\, it is clearly backed by the finest
+  thought and tradition of the founder. Wood Badge is a great force for wo
+ rld brotherhood and pr
+URL:https://global.scoutingevent.com/211-WoodBadge2027
+END:VEVENT
+BEGIN:VEVENT
 UID:275272@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270410T130000Z
 DTEND:20270410T210000Z
 SUMMARY:Youth Sporting Clays Classic
@@ -42,7 +78,7 @@ URL:https://global.scoutingevent.com/211-YSC_27
 END:VEVENT
 BEGIN:VEVENT
 UID:281574@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270613T190000Z
 DTEND:20270619T140000Z
 SUMMARY:2027 Summer Camp – Summer Camp Week 1
@@ -60,7 +96,7 @@ URL:https://global.scoutingevent.com/215-2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:281575@scout-event-finder
-DTSTAMP:20261218T164406Z
+DTSTAMP:20261219T155748Z
 DTSTART:20270620T190000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Summer Camp – Summer Camp Week 2

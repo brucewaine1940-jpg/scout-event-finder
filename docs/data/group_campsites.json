@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "home": "91401",
  "radiusMiles": 200,
  "campgrounds": [
@@ -56,24 +56,6 @@
    "phone": "805-370-2301",
    "url": "https://www.recreation.gov/camping/campgrounds/233381",
    "about": "Overview Circle X Ranch Group Campground is closed until further notice. There is no estimated re-opening date. Are you searching for a weekend getaway with mountain overlooks and sunny, sandy beaches? Your vacation destination may be a short drive from Los Angeles, California! Santa Monica Mountains National Recreation Area offers many opportunities to shake off the stresses of city life and imme"
-  },
-  {
-   "id": "231968",
-   "name": "Deer Group Camp",
-   "area": "John Wayne National Forest",
-   "agency": "USDA Forest Service",
-   "lat": 34.332676,
-   "lng": -117.839269,
-   "miles": 36,
-   "groupSites": 1,
-   "maxPeople": 40,
-   "minPeople": 40,
-   "fit": "Troop / large den group",
-   "reservable": true,
-   "fees": "",
-   "phone": "909-866-8550",
-   "url": "https://www.recreation.gov/camping/campgrounds/231968",
-   "about": "Overview Deer Group Campground is a great place to bring an extended family or large group. Its convenient location provides access to all of the area's greatest recreation opportunities and lets campers relax and enjoy nature in the pine-covered mountains of Southern California. Recreation A variety of hiking and mountain biking trails can be accessed from the campground, including the Seven Oaks"
   },
   {
    "id": "233283",
@@ -326,6 +308,24 @@
    "phone": "909-866-8550",
    "url": "https://www.recreation.gov/camping/campgrounds/231966",
    "about": "Overview Boulder Group Campground is a great place to bring an extended family or large group for a relaxing camping excursion. Its convenient location provides access to all of the area's greatest recreation opportunities and lets campers relax and enjoy nature in the pine-covered mountains of Southern California. Recreation The campground provides access to a variety of hiking and mountain bikin"
+  },
+  {
+   "id": "231968",
+   "name": "Deer Group Camp",
+   "area": "John Wayne National Forest",
+   "agency": "USDA Forest Service",
+   "lat": 34.220976,
+   "lng": -116.918319,
+   "miles": 87,
+   "groupSites": 1,
+   "maxPeople": 40,
+   "minPeople": 40,
+   "fit": "Troop / large den group",
+   "reservable": true,
+   "fees": "",
+   "phone": "909-866-8550",
+   "url": "https://www.recreation.gov/camping/campgrounds/231968",
+   "about": "Overview Deer Group Campground is a great place to bring an extended family or large group. Its convenient location provides access to all of the area's greatest recreation opportunities and lets campers relax and enjoy nature in the pine-covered mountains of Southern California. Recreation A variety of hiking and mountain biking trails can be accessed from the campground, including the Seven Oaks"
   },
   {
    "id": "231967",
