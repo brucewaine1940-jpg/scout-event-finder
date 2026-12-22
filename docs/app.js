@@ -358,7 +358,7 @@
           g.items.length > 8 ? el("li", {}, `+ ${g.items.length - 8} more sessions`) : null)
       : null;
     const desc = (e.desc || "").replace(/\s+/g, " ").trim();
-    return el("article", { class: "card" },
+    return el("article", { class: "card" + (r && r.state === "closed" ? " is-closed" : "") },
       el("div", { class: "date" },
         el("div", { class: "m", text: a ? a.toLocaleDateString([], { month: "short" }) : "" }),
         el("div", { class: "d", text: a ? a.getDate() : "" }),
@@ -381,7 +381,9 @@
         desc ? el("p", { class: "desc", text: desc.length > 260 ? desc.slice(0, 260) + "…" : desc }) : null,
         sessions,
         el("div", { class: "actions" },
-          el("a", { href: e.url, target: "_blank", rel: "noopener", text: r && r.state === "soon" ? "Register now" : "Details & register" }),
+          el("a", { class: r && r.state === "closed" ? "btn-reg ghost" : "btn-reg", href: e.url, target: "_blank", rel: "noopener",
+            title: "Opens the organizer's own registration page",
+            text: (r && r.state === "closed" ? "Details (registration closed)" : r && r.state === "soon" ? "Register now" : "Details & register") + " ↗" }),
           calMenu(g.items),
           e.lat != null ? el("a", { href: `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lng}`, target: "_blank", rel: "noopener", text: "Map" }) : null)));
   }
@@ -451,6 +453,12 @@
   function bind() {
     const on = (id, ev, fn) => $("#" + id).addEventListener(ev, fn);
     let t;
+    const q2 = $("#q2");
+    if (q2) {
+      q2.value = S.q || "";
+      q2.addEventListener("input", (e) => { const q = $("#q"); q.value = e.target.value; q.dispatchEvent(new Event("input")); });
+      $("#q").addEventListener("input", (e) => { if (q2.value !== e.target.value) q2.value = e.target.value; });
+    }
     on("q", "input", (e) => { clearTimeout(t); t = setTimeout(() => { S.q = e.target.value.trim(); shown = PAGE; update(); }, 200); });
     on("zip", "input", async (e) => { S.zip = e.target.value.trim(); if (S.zip.length === 5 || !S.zip) { await setOrigin(); shown = PAGE; update(); } });
     for (const id of ["radius", "state", "council", "sort"]) on(id, "change", (e) => { S[id] = e.target.value; shown = PAGE; update(); });
@@ -510,13 +518,13 @@
 
   async function init() {
     fromHash(); bind(); syncInputs();
-    $("#list").replaceChildren(el("div", { class: "empty" }, "Loading events…"));
+    $("#list").replaceChildren(...Array.from({ length: 5 }, () => el("div", { class: "card skel", "aria-hidden": "true" }, el("div", { class: "date" }), el("div", {}, el("i"), el("i"), el("i")))));
     try {
       const data = await fetch(DATA_BASE + "data/events.json", { cache: "no-cache" }).then((r) => r.json());
       ALL = data.events;
       FIRST_RUN = ALL.reduce((m, e) => (!m || e.firstSeen < m ? e.firstSeen : m), "");
       const u = new Date(data.updated);
-      $("#updated").textContent = `${data.count.toLocaleString()} sessions · updated ${u.toLocaleDateString([], { month: "short", day: "numeric" })} ${fmtTime(u)}`;
+      $("#updated").textContent = `${data.count.toLocaleString()} sessions · refreshed nightly, last ${u.toLocaleDateString([], { month: "short", day: "numeric" })} ${fmtTime(u)}`;
     } catch {
       $("#updated").textContent = "";
       $("#list").replaceChildren(el("div", { class: "empty" }, "Event data isn't available yet. It appears after the first nightly update runs."));

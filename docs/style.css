@@ -1,12 +1,12 @@
 :root {
-  --bg: #f6f4ef; --panel: #ffffff; --ink: #1f2420; --muted: #5f675f; --line: #e2ded4;
+  --bg: #f6f4ef; --panel: #ffffff; --ink: #1f2420; --muted: #4c544c; --line: #e2ded4;
   --accent: #b4532a; --accent-ink: #ffffff; --green: #2f5d3a; --chip: #eef1ea; --chip-ink: #2f3d31;
   --badge: #fbeee3; --badge-ink: #8a3a17; --train: #e7eef7; --train-ink: #24466e; --new: #2f5d3a;
   --shadow: 0 1px 2px rgba(0,0,0,.05);
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #161916; --panel: #1f231f; --ink: #e9ece6; --muted: #a2aa9f; --line: #333a33;
+    --bg: #161916; --panel: #1f231f; --ink: #e9ece6; --muted: #b7beb4; --line: #333a33;
     --accent: #e0814f; --accent-ink: #1a1a1a; --green: #8cc79a; --chip: #2a312a; --chip-ink: #cfdccb;
     --badge: #3a2a20; --badge-ink: #f2b48f; --train: #1f2c3b; --train-ink: #a9c6ea; --new: #8cc79a;
     --shadow: none;
@@ -181,3 +181,42 @@ button.link { background: none; border: 0; color: var(--accent); cursor: pointer
 .cal-menu button { text-align: left; }
 .cal-menu small { color: var(--muted); font-size: 12px; }
 .feed a { font-size: 13px; font-weight: 600; white-space: nowrap; }
+
+/* ---------- Site Critic pass (Dec 2026): readability, clear register buttons, sticky search, gentle motion ---------- */
+.mini, .hint, .check .n, .active span, .foot, .ev-note, .cal-menu small, .updated { font-size: 13px; }
+.date .m { font-size: 13px; font-weight: 700; } .date .w { font-size: 13px; }
+.tag { font-size: 13px; padding: 3px 9px; font-weight: 500; }
+.meta { font-size: 14px; color: var(--ink); opacity: .82; }
+.card h3 { font-size: 18px; }
+.desc { font-size: 14px; }
+.sessions { font-size: 14px; }
+.chips button, .picked button, .quick button { font-size: 14px; min-height: 34px; }
+.actions { align-items: center; gap: 10px 16px; font-size: 14px; margin-top: 10px; }
+.btn-reg { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 16px; border-radius: 8px;
+  background: var(--accent); color: var(--accent-ink) !important; text-decoration: none; font-weight: 700; }
+.btn-reg:hover { filter: brightness(1.08); }
+.btn-reg.ghost { background: transparent; color: var(--muted) !important; border: 1px solid var(--line); font-weight: 600; }
+.card.is-closed { opacity: .78; }
+.card.is-closed .date { opacity: .7; }
+.tag.reg.closed { color: var(--muted); border: 1px solid var(--line); background: transparent; text-decoration: none; }
+.reg-line.closed { font-weight: 500; font-size: 13px; }
+.stickybar { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 10px 0 2px; margin-top: -10px; }
+.stickybar #q2 { margin-bottom: 10px; min-height: 42px; font-size: 15px; }
+.stickybar .quick { margin: 0 0 6px; }
+@media (max-width: 860px) { .stickybar .quick { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; } .quick button { white-space: nowrap; } }
+.skel { min-height: 120px; }
+.skel .date { min-height: 64px; }
+.skel i { display: block; height: 12px; border-radius: 6px; background: var(--chip); margin: 8px 0; }
+.skel i:first-child { width: 60%; height: 16px; } .skel i:nth-child(2) { width: 85%; } .skel i:nth-child(3) { width: 40%; }
+@media (prefers-reduced-motion: no-preference) {
+  #list > .card { animation: rise .3s ease both; transition: box-shadow .18s ease, transform .18s ease; }
+  #list > .card:nth-child(2) { animation-delay: .03s } #list > .card:nth-child(3) { animation-delay: .06s }
+  #list > .card:nth-child(4) { animation-delay: .09s } #list > .card:nth-child(5) { animation-delay: .12s }
+  #list > .card:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .skel .date, .skel i { animation: shimmer 1.2s ease-in-out infinite alternate; }
+  .quick button, .chips button, .btn-reg { transition: background .15s, color .15s, transform .1s; }
+  .quick button:active, .chips button:active, .btn-reg:active { transform: scale(.97); }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes shimmer { from { opacity: .45; } to { opacity: 1; } }
+.results, .stickybar { min-width: 0; }

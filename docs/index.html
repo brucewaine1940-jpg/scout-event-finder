@@ -6,14 +6,14 @@
 <title>Scout Event Finder</title>
 <meta name="description" content="Search Scouting America council events nationwide by merit badge, training, distance, date and program.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23b4532a'/%3E%3Cpath d='M16 6l3 8h-6z M16 26l-3-8h6z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-inner">
     <div>
       <h1>Scout Event Finder</h1>
-      <p class="sub">Council events nationwide: merit badges, camps, trainings and more. Updated nightly.</p>
+      <p class="sub">Council events nationwide: merit badges, camps, trainings and more. Search here, then register on each organizer's own site.</p>
     </div>
     <div class="updated"><a class="toplink" href="weekend.html">This weekend near the Valley →</a> · <a class="toplink" href="https://docs.google.com/forms/d/e/1FAIpQLSdktVxbtSB6HdrgOwtVdEUB7reJ4B63ZYVJmLdXQ4ExE-x5kQ/viewform" target="_blank" rel="noopener">＋ Submit an event</a><br><span id="updated">Loading…</span></div>
   </div>
@@ -107,6 +107,8 @@
       <button type="button" role="tab" id="tabEvents" class="on" aria-selected="true">Events</button>
       <button type="button" role="tab" id="tabProviders" aria-selected="false">Providers &amp; programs</button>
     </div>
+    <div class="stickybar">
+    <input id="q2" type="search" placeholder="Search events: kayaking, Philmont, Webelos…" aria-label="Search events">
     <div class="quick" id="quick" aria-label="Quick picks"></div>
     <div class="toolbar">
       <button type="button" class="open-filters" id="openFilters">Filters</button>
@@ -119,6 +121,7 @@
           <option value="deadline">Registration deadline</option>
         </select>
       </label>
+    </div>
     </div>
     <div class="active" id="activeFilters"></div>
     <details class="subscribe" id="subscribe">
@@ -135,6 +138,6 @@
       ZIP data © <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0).</p>
   </section>
 </main>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
