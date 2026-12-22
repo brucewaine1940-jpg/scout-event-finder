@@ -6,50 +6,8 @@ X-WR-CALNAME:Scout Events – South Carolina
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:274353@scout-event-finder
-DTSTAMP:20261221T201902Z
-DTSTART:20261218T213000Z
-DTEND:20261221T190000Z
-SUMMARY:Camp Old Indian Winter Camp 2026 – Winter Camp
-LOCATION:Camp Old Indian\, Travelers Rest\, South Carolina
-DESCRIPTION:REGISTER BY Fri Dec 11\, 2026 10:00 PM\n\nBlue Ridge Council\n
- https://global.scoutingevent.com/551-121146\n\n\n\nWinter camp is a 4 day
-  3 Night camp based on our typical summer camp program with a few unique 
- opportunities for Scouts and Adult leaders alike.\nCheck-in will begin at
-  4:30 pm\non December 18th and the event will run through noon on Decembe
- r 21th!\nThose wishing may select to leave early\, before the Monday prog
- ram on the last day for a discounted rate. Day passes are available for $
- 50 early\, $70 regular\, and $80 late.\nScouts will have their choice of
-  several merit badge programs during the two and
-URL:https://global.scoutingevent.com/551-121146
-END:VEVENT
-BEGIN:VEVENT
-UID:273861@scout-event-finder
-DTSTAMP:20261221T201902Z
-DTSTART:20261218T220000Z
-DTEND:20261221T220000Z
-SUMMARY:Winter Camp 2026 – Winter Camp
-LOCATION:Camp Barstow\, Batesburg\, South Carolina
-DESCRIPTION:Indian Waters Council\nhttps://global.scoutingevent.com/553-wi
- ntercamp26\n\nArchery\, Art\, Aviation\, Chess\, Citizenship in the Commu
- nity\, Citizenship in the Nation\, Citizenship in the World\, Climbing\, 
- Cooking\, Crime Prevention\, Dog Care\, Fingerprinting\, Geocaching\, Gol
- f\, Health Care Professions\, Law\, Leatherwork\, Motorboating\, Nature\,
-  Personal Management\, Pets\, Pioneering\, Plumbing\, Programming\, Publi
- c Speaking\, Salesmanship\, Scouting Heritage\, Shotgun Shooting\, Traffi
- c Safety\, Weather\, Safeguarding Youth / YPT\n\n2026 Winter Camp\nDecemb
- er 18-21\, 2026\nCamp Barstow\n100 Ruby Riser Rd.\nBatesburg\, SC 29006\n
- What is Winter Camp:\nThe Winter Camp is held December 18-21 at Camp Ba
- rstow. This Winter Camp is held at the beginning of winter break just bef
- ore Christmas.  A volunteer camp staff provides program help\, guidance
- \, and supervision in the area of Scout-craft\, Nature\, Arts\, and Citiz
- enship as well as many other specialty merit badges.   These may inclu
- de merit badges that are required for the Eagle Scout rank
-URL:https://global.scoutingevent.com/553-wintercamp26
-END:VEVENT
-BEGIN:VEVENT
 UID:278211@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261222T140000Z
 DTEND:20261222T173000Z
 SUMMARY:Wildland Fire Management Merit Badge Session – Wildlands Fire Ma
@@ -69,7 +27,7 @@ URL:https://global.scoutingevent.com/553-wildlandfirembday26
 END:VEVENT
 BEGIN:VEVENT
 UID:281608@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261222T150000Z
 DTEND:20261222T170000Z
 SUMMARY:Online Merit Badge College – Cit in the Community - Dec 22nd - 1
@@ -89,7 +47,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:281611@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261229T143000Z
 DTEND:20261229T170000Z
 SUMMARY:Online Merit Badge College – Cit in the World - Dec 29th - 9:30 
@@ -109,7 +67,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:281614@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261230T150000Z
 DTEND:20261230T170000Z
 SUMMARY:Online Merit Badge College – Cit in the Community - Dec 30th - 1
@@ -129,7 +87,7 @@ URL:https://global.scoutingevent.com/549-onlinembc
 END:VEVENT
 BEGIN:VEVENT
 UID:280314@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270109T123000Z
 DTEND:20270109T220000Z
 SUMMARY:University of Scouting
@@ -148,7 +106,7 @@ URL:https://global.scoutingevent.com/551-UofScouting27
 END:VEVENT
 BEGIN:VEVENT
 UID:272717@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270116T130000Z
 DTEND:20270117T170000Z
 SUMMARY:Wilderness First Aid Training – WFA Training
@@ -167,7 +125,7 @@ URL:https://global.scoutingevent.com/549-wfatraining
 END:VEVENT
 BEGIN:VEVENT
 UID:279971@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270123T140000Z
 DTEND:20270123T180000Z
 SUMMARY:Nuclear Science Merit Badge – Jan 2027 Nuclear Science
@@ -185,7 +143,7 @@ URL:https://global.scoutingevent.com/093-nucsci
 END:VEVENT
 BEGIN:VEVENT
 UID:278206@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270130T130000Z
 DTEND:20270130T213000Z
 SUMMARY:Scouts BSA Law Merit Badge Day
@@ -203,7 +161,7 @@ URL:https://global.scoutingevent.com/553-lawday27
 END:VEVENT
 BEGIN:VEVENT
 UID:239112@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270205T230000Z
 DTEND:20270207T153000Z
 SUMMARY:Patrol Adventure Challenge 2027 Camp-O-Ree
@@ -222,7 +180,7 @@ URL:https://global.scoutingevent.com/553-patroladventurechallenge2027
 END:VEVENT
 BEGIN:VEVENT
 UID:273371@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270220T133000Z
 DTEND:20270221T170000Z
 SUMMARY:Wilderness First Aid Course – Wilderness First Aid
@@ -241,7 +199,7 @@ URL:https://global.scoutingevent.com/553-wfa27
 END:VEVENT
 BEGIN:VEVENT
 UID:272907@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270312T120000Z
 DTEND:20270314T220000Z
 SUMMARY:Wood Badge 2027 – 2027 Wood Badge 15-553-27 Weekend #1
@@ -260,7 +218,7 @@ URL:https://global.scoutingevent.com/553-woodbadge27
 END:VEVENT
 BEGIN:VEVENT
 UID:277412@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270313T130000Z
 DTEND:20270314T160000Z
 SUMMARY:Wilderness First Aid Training – WFA Training
@@ -279,7 +237,7 @@ URL:https://global.scoutingevent.com/549-wfa
 END:VEVENT
 BEGIN:VEVENT
 UID:270124@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270313T140000Z
 DTEND:20270313T200000Z
 SUMMARY:Merit Badge University & University of Scouting – Merit Badge Un
@@ -302,7 +260,7 @@ URL:https://global.scoutingevent.com/553-mbuuos27
 END:VEVENT
 BEGIN:VEVENT
 UID:267512@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270409T110000Z
 DTEND:20270411T210000Z
 SUMMARY:Wood Badge – Wood Badge 1st Wknd
@@ -320,7 +278,7 @@ URL:https://global.scoutingevent.com/551-117508
 END:VEVENT
 BEGIN:VEVENT
 UID:272908@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270417T110000Z
 DTEND:20270418T220000Z
 SUMMARY:Wood Badge 2027 – 2027 Wood Badge 15-553-27 Weekend #2
@@ -338,7 +296,7 @@ URL:https://global.scoutingevent.com/553-woodbadge27
 END:VEVENT
 BEGIN:VEVENT
 UID:267513@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270501T110000Z
 DTEND:20270502T210000Z
 SUMMARY:Wood Badge – Wood Badge 2nd Wknd
@@ -356,7 +314,7 @@ URL:https://global.scoutingevent.com/551-117508
 END:VEVENT
 BEGIN:VEVENT
 UID:266518@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270606T170000Z
 DTEND:20270612T150000Z
 SUMMARY:Camp Barstow 2027 – Week 1 - Camp Barstow 2027
@@ -374,7 +332,7 @@ URL:https://global.scoutingevent.com/553-CampBarstow2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266515@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270613T170000Z
 DTEND:20270619T150000Z
 SUMMARY:Camp Barstow 2027 – Week 2 - Camp Barstow 2027
@@ -392,7 +350,7 @@ URL:https://global.scoutingevent.com/553-CampBarstow2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266516@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270620T170000Z
 DTEND:20270626T150000Z
 SUMMARY:Camp Barstow 2027 – Week 3 - Camp Barstow 2027
@@ -410,7 +368,7 @@ URL:https://global.scoutingevent.com/553-CampBarstow2027
 END:VEVENT
 BEGIN:VEVENT
 UID:266517@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270627T170000Z
 DTEND:20270703T150000Z
 SUMMARY:Camp Barstow 2027 – Week 4 - Camp Barstow 2027
@@ -428,7 +386,7 @@ URL:https://global.scoutingevent.com/553-CampBarstow2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271679@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20271022T210000Z
 DTEND:20271024T140000Z
 SUMMARY:2027 Cub-O-Ween hosted by the Chicora District
@@ -446,7 +404,7 @@ URL:https://global.scoutingevent.com/553-119763
 END:VEVENT
 BEGIN:VEVENT
 UID:274606@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20271023T124500Z
 DTEND:20271023T204500Z
 SUMMARY:Commissioner College
@@ -465,7 +423,7 @@ URL:https://global.scoutingevent.com/553-commissionercollege2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271677@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20271105T210000Z
 DTEND:20271107T150000Z
 SUMMARY:2027 Webelos & AOL Weekend at Camp Coker – 2026 Webelos & AOL We

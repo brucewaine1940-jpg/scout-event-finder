@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:255890@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261227T154500Z
 DTEND:20261230T220000Z
 SUMMARY:2026 Winter Camp – Winter Camp
@@ -25,7 +25,7 @@ URL:https://global.scoutingevent.com/089-111522
 END:VEVENT
 BEGIN:VEVENT
 UID:271176@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20261227T190000Z
 DTEND:20261231T160000Z
 SUMMARY:2026 Scouts BSA Winter Camp
@@ -44,7 +44,7 @@ URL:https://global.scoutingevent.com/773-wintercamp26
 END:VEVENT
 BEGIN:VEVENT
 UID:260659@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270109T190000Z
 DTEND:20270110T010000Z
 SUMMARY:Astronomy Merit Badge
@@ -62,7 +62,7 @@ URL:https://global.scoutingevent.com/089-113694
 END:VEVENT
 BEGIN:VEVENT
 UID:274988@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270116T150000Z
 DTEND:20270116T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -81,7 +81,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:270381@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270116T150000Z
 DTEND:20270116T210000Z
 SUMMARY:Scouting in the Wild at Lion Country Safari
@@ -100,7 +100,7 @@ URL:https://global.scoutingevent.com/085-EGSITW
 END:VEVENT
 BEGIN:VEVENT
 UID:274989@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270117T150000Z
 DTEND:20270117T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -121,7 +121,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:260373@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270118T130000Z
 DTEND:20270118T200000Z
 SUMMARY:Merit Badge Day- CEMEX
@@ -140,7 +140,7 @@ URL:https://global.scoutingevent.com/089-113504
 END:VEVENT
 BEGIN:VEVENT
 UID:279633@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270123T000000Z
 DTEND:20270124T170000Z
 SUMMARY:Rifle Merit Badge Weekend
@@ -159,7 +159,7 @@ URL:https://global.scoutingevent.com/089-123876
 END:VEVENT
 BEGIN:VEVENT
 UID:279874@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270206T150000Z
 DTEND:20270206T190000Z
 SUMMARY:Polar Challenge
@@ -178,7 +178,7 @@ URL:https://global.scoutingevent.com/089-Polarchallenge27
 END:VEVENT
 BEGIN:VEVENT
 UID:270512@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270219T220000Z
 DTEND:20270221T160000Z
 SUMMARY:Rescueree
@@ -197,7 +197,7 @@ URL:https://global.scoutingevent.com/089-119039
 END:VEVENT
 BEGIN:VEVENT
 UID:272858@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270220T143000Z
 DTEND:20270220T183000Z
 SUMMARY:Stamp Collecting Merit Badge- Clearwater Stamp Club
@@ -216,7 +216,7 @@ URL:https://global.scoutingevent.com/089-120401
 END:VEVENT
 BEGIN:VEVENT
 UID:276578@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270403T130000Z
 DTEND:20270403T200000Z
 SUMMARY:Youth Law Day
@@ -234,43 +234,45 @@ URL:https://global.scoutingevent.com/085-YouthLawDay
 END:VEVENT
 BEGIN:VEVENT
 UID:257836@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270606T180000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 1
 LOCATION:Camp Euchee\, Defuniak Springs\, Florida
 DESCRIPTION:REGISTER BY Mon May 24\, 2027 11:59 PM\n\nGulf Coast Council\n
- https://global.scoutingevent.com/773-SC2027\n\nAviation\n\nSave The Date!
- \nContact\nWhen & Where\nSave the Date\nScouts BSA Week 1\nCamp Euchee\nS
- unday 06-06-2027 1:00 PM CT to\nSaturday 06-12-2027 9:00 AM CT\nLimit One
-  Registration Per Unit\nMore Information\nMap of Session\nCoords: 30.7318
- 897\, -86.2090237\n315 Pat Covell Rd\nDefuniak Springs\, Florida 32435\nR
- egistration Closes:\n&nbsp05-24-2027 11:59 PM\nSave the Date\nScouts BSA 
- Week 2\nCamp Euchee\nSunday 06-13-2027 1:00 PM CT to\nSaturday 06-19-2027
-  9:00 AM CT\nLimit One Registration Per Unit\nMore Information\nMap of Se
-URL:https://global.scoutingevent.com/773-SC2027
+ https://global.scoutingevent.com/773-summercamp27\n\nAviation\n\n2027 STS
+ R Scouts BSA Summer Camp Presents...\nWild West Summerfest!!\nJune 6 - 12
+ \, 2027\nJune 13 - 19\, 2027\nLeaders Guide Coming Soon!\nEarly Bird disc
+ ount ends on March 13th.\nMerit Badge registration goes live on Febuary\n
+ 15th\nAnd as always\, if there are specific merit badges that are must-h
+ aves\, please reach out!\nYou’re not just a number out here on the fron
+ tier you’re family. Settle in and enjoy great staff\, great food\, and 
+ that unbeatable STSR program. Every campsite features hotwater showers\, 
+ ou
+URL:https://global.scoutingevent.com/773-summercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:257837@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 2
 LOCATION:Camp Euchee\, Defuniak Springs\, Florida
-DESCRIPTION:REGISTER BY Sun Jun 6\, 2027 11:59 PM\n\nGulf Coast Council\nh
- ttps://global.scoutingevent.com/773-SC2027\n\nAviation\n\nSave The Date!\
- nContact\nWhen & Where\nSave the Date\nScouts BSA Week 1\nCamp Euchee\nSu
- nday 06-06-2027 1:00 PM CT to\nSaturday 06-12-2027 9:00 AM CT\nLimit One 
- Registration Per Unit\nMore Information\nMap of Session\nCoords: 30.73188
- 97\, -86.2090237\n315 Pat Covell Rd\nDefuniak Springs\, Florida 32435\nRe
- gistration Closes:\n&nbsp05-24-2027 11:59 PM\nSave the Date\nScouts BSA W
- eek 2\nCamp Euchee\nSunday 06-13-2027 1:00 PM CT to\nSaturday 06-19-2027 
- 9:00 AM CT\nLimit One Registration Per Unit\nMore Information\nMap of Se
-URL:https://global.scoutingevent.com/773-SC2027
+DESCRIPTION:REGISTER BY Mon May 31\, 2027 11:59 PM\n\nGulf Coast Council\n
+ https://global.scoutingevent.com/773-summercamp27\n\nAviation\n\n2027 STS
+ R Scouts BSA Summer Camp Presents...\nWild West Summerfest!!\nJune 6 - 12
+ \, 2027\nJune 13 - 19\, 2027\nLeaders Guide Coming Soon!\nEarly Bird disc
+ ount ends on March 13th.\nMerit Badge registration goes live on Febuary\n
+ 15th\nAnd as always\, if there are specific merit badges that are must-h
+ aves\, please reach out!\nYou’re not just a number out here on the fron
+ tier you’re family. Settle in and enjoy great staff\, great food\, and 
+ that unbeatable STSR program. Every campsite features hotwater showers\, 
+ ou
+URL:https://global.scoutingevent.com/773-summercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:257857@scout-event-finder
-DTSTAMP:20261221T201902Z
+DTSTAMP:20261222T180411Z
 DTSTART:20271227T180000Z
 DTEND:20271231T153000Z
 SUMMARY:2027 Scouts BSA Winter Camp
