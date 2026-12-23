@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:280287@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270115T230000Z
 DTEND:20270117T170000Z
 SUMMARY:Klondike 2027
@@ -23,7 +23,7 @@ URL:https://global.scoutingevent.com/215-Klondike2027
 END:VEVENT
 BEGIN:VEVENT
 UID:269047@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270219T130000Z
 DTEND:20270221T230000Z
 SUMMARY:Wood Badge 2027 – Weekend 1
@@ -40,8 +40,26 @@ DESCRIPTION:REGISTER BY Fri Feb 12\, 2027 11:59 PM\n\nSouth Louisiana Coun
 URL:https://global.scoutingevent.com/211-WoodBadge2027
 END:VEVENT
 BEGIN:VEVENT
+UID:281207@scout-event-finder
+DTSTAMP:20261223T174435Z
+DTSTART:20270227T140000Z
+DTEND:20270227T220000Z
+SUMMARY:Merit Badge Day @ LSU
+LOCATION:LSU Campus\, Baton Rouge\, Louisiana
+DESCRIPTION:REGISTER BY Fri Feb 19\, 2027 11:59 PM\n\nSouth Louisiana Coun
+ cil\nhttps://global.scoutingevent.com/211-MBD27LSU\n\nMerit Badge Counsel
+ or\n\nSave the Date (2/27/2027) Merit Badge Day at LSU | Merit Badge Lis
+ t/Choices expected in mid-January 2027\nMerit Badge Day will be held on S
+ aturday\, February 27\, 2027\, on the LSU Campus. The check-in location w
+ ill be in the Arcade (Breezeway) in the LSU Quad on the North Side of Coa
+ tes Hall. The event is open to all Scouts BSA. Come out and have a day of
+  enjoyment while working on merit badges. Some merit badges are all day w
+ hile some are only 2 or 4 hours. Please make note of these times. In some
+URL:https://global.scoutingevent.com/211-MBD27LSU
+END:VEVENT
+BEGIN:VEVENT
 UID:269048@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270320T120000Z
 DTEND:20270321T213000Z
 SUMMARY:Wood Badge 2027 – Weekend 2
@@ -59,7 +77,7 @@ URL:https://global.scoutingevent.com/211-WoodBadge2027
 END:VEVENT
 BEGIN:VEVENT
 UID:275272@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270410T130000Z
 DTEND:20270410T210000Z
 SUMMARY:Youth Sporting Clays Classic
@@ -78,7 +96,7 @@ URL:https://global.scoutingevent.com/211-YSC_27
 END:VEVENT
 BEGIN:VEVENT
 UID:281574@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270613T190000Z
 DTEND:20270619T140000Z
 SUMMARY:2027 Summer Camp – Summer Camp Week 1
@@ -96,7 +114,7 @@ URL:https://global.scoutingevent.com/215-2027SummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:281575@scout-event-finder
-DTSTAMP:20261222T180411Z
+DTSTAMP:20261223T174435Z
 DTSTART:20270620T190000Z
 DTEND:20270626T140000Z
 SUMMARY:2027 Summer Camp – Summer Camp Week 2

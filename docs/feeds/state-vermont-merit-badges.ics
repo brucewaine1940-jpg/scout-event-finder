@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scout Event Finder//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Scout Events – Vermont Merit Badges
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:280369@scout-event-finder
+DTSTAMP:20261223T174435Z
+DTSTART:20270227T130000Z
+DTEND:20270227T220000Z
+SUMMARY:Norwich University Merit Badge Day – Merit Badge College (SBSA Y
+ outh)
+LOCATION:Norwich University\, Northfield\, Vermont
+DESCRIPTION:REGISTER BY Fri Feb 19\, 2027 11:59 PM\n\nGreen Mountain Counc
+ il\nhttps://global.scoutingevent.com/592-NorwichMB2027\n\nClimbing\, Meri
+ t Badge Counselor\n\nEvent Overview\nCrew 1819 and The Norwich University
+  Scouting Association (NUSA) will host it's annual Merit Badge Day on Sat
+ urday\, 27 February 2027 on the campus of Norwich University. Only regist
+ ered Merit Badge counselors are supporting the event.\nThis fullday progr
+ am brings together Scouts\, leaders\, and families for learning\, fellows
+ hip\, and fun at historic Norwich University.\nAdditional Merit Badges ar
+ e forthcoming while we get commitment from Counselors.\nCheck-in starts n
+ o later than 8am\; O
+URL:https://global.scoutingevent.com/592-NorwichMB2027
+END:VEVENT
+END:VCALENDAR
