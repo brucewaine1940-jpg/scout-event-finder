@@ -6,8 +6,28 @@ X-WR-CALNAME:Scout Events – Rhode Island
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:281807@scout-event-finder
+DTSTAMP:20261225T174307Z
+DTSTART:20270108T000000Z
+DTEND:20270108T013000Z
+SUMMARY:2027 Camp Yawgoog Program Release – Zoom: Yawgoog 2026 Program R
+ elease
+LOCATION:ZOOM \, Rhode Island
+DESCRIPTION:REGISTER BY Thu Jan 7\, 2027 6:45 PM\n\nNarragansett Council\n
+ https://global.scoutingevent.com/546-CY27\n\nPosition-Specific Leader Tra
+ ining\n\nWHO\n- This event is for Scouts BSA adult leaders and SPLs.\nWH
+ AT\n- The Yawgoog Program Release is a great opportunity to learn about 
+ new program opportunities this summer and go over the program request pro
+ cess\, leader training opportunities and so much more and highlight the l
+ eaders' meetings for 2027 in February to go over all information for 2027
+  and provide a great opportunity for Q & A both in person\, and on zoom!\
+ nWHERE\n- On Zoom January 7th at 7PM.\nWHY\n- It's a great opportunity t
+ o learn ab
+URL:https://global.scoutingevent.com/546-CY27
+END:VEVENT
+BEGIN:VEVENT
 UID:271164@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270109T130000Z
 DTEND:20270109T210000Z
 SUMMARY:Merit Badge College 2027 – Merit Badge College
@@ -25,7 +45,7 @@ URL:https://global.scoutingevent.com/546-119459
 END:VEVENT
 BEGIN:VEVENT
 UID:273401@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270521T040000Z
 DTEND:20270524T035900Z
 SUMMARY:Wood Badge 2027 – Woodbadge Weekend 1
@@ -43,7 +63,7 @@ URL:https://global.scoutingevent.com/546-woodbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:273402@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270612T040000Z
 DTEND:20270614T035900Z
 SUMMARY:Wood Badge 2027 – Woodbadge Weekend 2
@@ -61,7 +81,7 @@ URL:https://global.scoutingevent.com/546-woodbadge
 END:VEVENT
 BEGIN:VEVENT
 UID:228342@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Police Explorer Academy 2027 – Police Explorer Academy
@@ -77,7 +97,7 @@ URL:https://global.scoutingevent.com/546-97387
 END:VEVENT
 BEGIN:VEVENT
 UID:230250@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270816T160000Z
 DTEND:20270821T200000Z
 SUMMARY:NYLT Course at Camp Yawgoog – NYLT # at Camp Yawgoog

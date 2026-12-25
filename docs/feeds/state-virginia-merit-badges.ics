@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:253360@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270115T050000Z
 DTEND:20270118T180000Z
 SUMMARY:Winter Camp 2027
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/763-wintercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:276971@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270130T130000Z
 DTEND:20270130T210000Z
 SUMMARY:2027 Colonial Virginia Council Merit Badge University – Weekend 
@@ -50,7 +50,7 @@ URL:https://global.scoutingevent.com/595-cvcmbu2027
 END:VEVENT
 BEGIN:VEVENT
 UID:276972@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270227T130000Z
 DTEND:20270227T210000Z
 SUMMARY:2027 Colonial Virginia Council Merit Badge University – Weekend 
@@ -74,7 +74,7 @@ URL:https://global.scoutingevent.com/595-cvcmbu2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271737@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270613T170000Z
 DTEND:20270619T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 1
@@ -93,7 +93,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:270012@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 1: June 13 - June 19
@@ -113,7 +113,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:271738@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270620T170000Z
 DTEND:20270626T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 2
@@ -132,7 +132,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:270010@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270620T180000Z
 DTEND:20270626T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 2: June 20 - June 26
@@ -151,7 +151,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:271739@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270627T170000Z
 DTEND:20270703T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 3
@@ -170,7 +170,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:267649@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270627T180000Z
 DTEND:20270703T110000Z
 SUMMARY:2027 Camp Marriott – Week 1
@@ -189,7 +189,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:270011@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270627T180000Z
 DTEND:20270703T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 3: June 27 - July 3
@@ -208,7 +208,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:271740@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270704T170000Z
 DTEND:20270710T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 4
@@ -227,7 +227,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:267650@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270704T180000Z
 DTEND:20270710T110000Z
 SUMMARY:2027 Camp Marriott – Week 2
@@ -246,7 +246,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:270013@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270704T180000Z
 DTEND:20270710T140000Z
 SUMMARY:Summer Camp 2027 TBrady Saunders – Week 4: July 4 - July 10
@@ -265,7 +265,7 @@ URL:https://global.scoutingevent.com/602-2027TBSSummerCamp
 END:VEVENT
 BEGIN:VEVENT
 UID:271741@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270711T170000Z
 DTEND:20270717T130000Z
 SUMMARY:Blue Ridge Scout Reservation 2027 – Week 5
@@ -284,7 +284,7 @@ URL:https://global.scoutingevent.com/599-brmc27
 END:VEVENT
 BEGIN:VEVENT
 UID:267651@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270711T180000Z
 DTEND:20270717T110000Z
 SUMMARY:2027 Camp Marriott – Week 3
@@ -303,7 +303,7 @@ URL:https://global.scoutingevent.com/082-117550
 END:VEVENT
 BEGIN:VEVENT
 UID:267652@scout-event-finder
-DTSTAMP:20261224T174508Z
+DTSTAMP:20261225T174307Z
 DTSTART:20270718T180000Z
 DTEND:20270724T110000Z
 SUMMARY:2027 Camp Marriott – Week 4
@@ -319,5 +319,75 @@ DESCRIPTION:REGISTER BY Sat Jul 17\, 2027 11:59 PM\n\nNational Capital Are
  seasoned adventures.\nCamp Marriott at Goshen Scout Reservation\nCamp Mar
  riott offers
 URL:https://global.scoutingevent.com/082-117550
+END:VEVENT
+BEGIN:VEVENT
+UID:279940@scout-event-finder
+DTSTAMP:20261225T174307Z
+DTSTART:20271120T120000Z
+DTEND:20271120T213000Z
+SUMMARY:Merit Badge University 2027 – Merit Badge University
+LOCATION:Blue Ridge Community College\, Weyers Cave\, Virginia
+DESCRIPTION:REGISTER BY Mon Nov 15\, 2027 11:59 PM\n\nVirginia Headwaters 
+ Council\nhttps://global.scoutingevent.com/763-124005\n\nAmerican Business
+ \, American Heritage\, Art\, Automotive Maintenance\, Camping\, Chess\, C
+ itizenship in the Community\, Citizenship in the Nation\, Citizenship in 
+ the World\, Communication\, Crime Prevention\, Digital Technology\, Emerg
+ ency Preparedness\, Entrepreneurship\, Fingerprinting\, Genealogy\, Graph
+ ic Arts\, Health Care Professions\, Journalism\, Personal Management\, Sa
+ lesmanship\, Scouting Heritage\, Sustainability\, Traffic Safety\, Truck 
+ Transportation\, Weather\n\nVirginia Headwaters Council 2027 Merit Badge 
+ University\nJoin us for the 2027 Virginia Headwaters Council Merit Badge 
+ University at Blue Ridge Community College! Scouts have the opportunity t
+ o learn from qualified instructors\, explore future careers\, and work to
+ ward completing up to two merit badges.\nDate:\nSaturday\, November 20\, 
+ 2027\nTime:\n8:00 AM – 4:30 PM (Check-in/registration opens at 8:00 AM\
+ ; opening assembly at 8:45 AM\; morning classes begin at 9:15 AM)\nLocati
+ on:\nBlue Ridge Community Colleg
+URL:https://global.scoutingevent.com/763-124005
+END:VEVENT
+BEGIN:VEVENT
+UID:282397@scout-event-finder
+DTSTAMP:20261225T174307Z
+DTSTART:20280114T050000Z
+DTEND:20280117T180000Z
+SUMMARY:Winter Camp 2028
+LOCATION:Camp Shenandoah\, Swoope\, Virginia
+DESCRIPTION:REGISTER BY Fri Jan 7\, 2028 11:59 PM\n\nVirginia Headwaters C
+ ouncil\nhttps://global.scoutingevent.com/763-125277\n\nCitizenship in the
+  Community\, Fingerprinting\, Leatherwork\, Personal Management\, Positio
+ n-Specific Leader Training\n\nWINTER CAMP 2027\nFour days. 32 merit badge
+ s. Real winter camping. Winter Camp is back at beautiful Camp Shenandoah\
+ , January 15–18\, 2027 — and registration is OPEN!\nThis is a weekend
+  Scouts talk about all year: a chance to finish up partial badges or earn
+  badges they just can't get during summer camp. Whatever your Scout is in
+ to\, there's a class with their name on it.\nAnd yes — it's real winter
+  camping. Classes and meals run out of the dining hall\, and the whole we
+ ekend is built for cold weather.
+URL:https://global.scoutingevent.com/763-125277
+END:VEVENT
+BEGIN:VEVENT
+UID:282422@scout-event-finder
+DTSTAMP:20261225T174307Z
+DTSTART:20281118T120000Z
+DTEND:20281118T213000Z
+SUMMARY:Merit Badge University 2028 – Merit Badge University
+LOCATION:Blue Ridge Community College\, Weyers Cave\, Virginia
+DESCRIPTION:REGISTER BY Mon Nov 13\, 2028 11:59 PM\n\nVirginia Headwaters 
+ Council\nhttps://global.scoutingevent.com/763-125290\n\nAmerican Business
+ \, American Heritage\, Art\, Automotive Maintenance\, Camping\, Chess\, C
+ itizenship in the Community\, Citizenship in the Nation\, Citizenship in 
+ the World\, Communication\, Crime Prevention\, Digital Technology\, Emerg
+ ency Preparedness\, Entrepreneurship\, Fingerprinting\, Genealogy\, Graph
+ ic Arts\, Health Care Professions\, Journalism\, Personal Management\, Sa
+ lesmanship\, Scouting Heritage\, Sustainability\, Traffic Safety\, Truck 
+ Transportation\, Weather\n\nVirginia Headwaters Council 2028 Merit Badge 
+ University\nJoin us for the 2028 Virginia Headwaters Council Merit Badge 
+ University at Blue Ridge Community College! Scouts have the opportunity t
+ o learn from qualified instructors\, explore future careers\, and work to
+ ward completing up to two merit badges.\nDate:\nSaturday\, November 18\, 
+ 2028\nTime:\n8:00 AM – 4:30 PM (Check-in/registration opens at 8:00 AM\
+ ; opening assembly at 8:45 AM\; morning classes begin at 9:15 AM)\nLocati
+ on:\nBlue Ridge Community Colleg
+URL:https://global.scoutingevent.com/763-125290
 END:VEVENT
 END:VCALENDAR
