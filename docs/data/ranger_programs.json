@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -77,7 +77,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -88,9 +87,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 1293,
+   "count": 1292,
    "free": true,
    "lat": null,
    "lng": null,
@@ -104,7 +104,7 @@
    "where": "Badwater Basin",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-27"
+    "2026-12-28"
    ],
    "count": 1,
    "free": true,
@@ -116,11 +116,43 @@
   {
    "park": "Death Valley National Park",
    "parkCode": "deva",
+   "title": "Junior Ranger Ceremony",
+   "where": "Furnace Creek Visitor Center",
+   "time": "08:30 AM - 08:45 AM",
+   "nextDates": [
+    "2026-12-28"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Sand Dunes Walk",
+   "where": "Meets at Mesquite Dunes Parking",
+   "time": "03:00 PM - 04:00 PM",
+   "nextDates": [
+    "2026-12-28"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.605999,
+   "lng": -117.115538,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
    "title": "Golden Canyon Hike",
    "where": "Meet at the Golden Canyon Trailhead Parking Lot",
    "time": "08:30 AM - 09:30 AM",
    "nextDates": [
-    "2026-12-27"
+    "2026-12-29"
    ],
    "count": 1,
    "free": true,
@@ -136,7 +168,7 @@
    "where": "Meet at Harmony Borax Works Parking Area",
    "time": "01:00 PM - 01:45 PM",
    "nextDates": [
-    "2026-12-27"
+    "2026-12-29"
    ],
    "count": 1,
    "free": true,
@@ -152,7 +184,71 @@
    "where": "Furnace Creek Visitor Center",
    "time": "08:30 AM - 08:45 AM",
    "nextDates": [
-    "2026-12-27"
+    "2026-12-29"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Badwater Basin Ranger Talk",
+   "where": "Badwater Basin",
+   "time": "10:00 AM - 10:45 AM",
+   "nextDates": [
+    "2026-12-30"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.229805,
+   "lng": -116.767413,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Golden Canyon Hike",
+   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
+   "time": "08:30 AM - 09:30 AM",
+   "nextDates": [
+    "2026-12-30"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.420758,
+   "lng": -116.846719,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Works Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2026-12-30"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Junior Ranger Ceremony",
+   "where": "Furnace Creek Visitor Center",
+   "time": "08:30 AM - 08:45 AM",
+   "nextDates": [
+    "2026-12-30"
    ],
    "count": 1,
    "free": true,
@@ -168,7 +264,7 @@
    "where": "Meets at Mesquite Dunes Parking",
    "time": "03:00 PM - 04:00 PM",
    "nextDates": [
-    "2026-12-27"
+    "2026-12-30"
    ],
    "count": 1,
    "free": true,
@@ -184,7 +280,7 @@
    "where": "Badwater Basin",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-28"
+    "2026-12-31"
    ],
    "count": 1,
    "free": true,
@@ -196,11 +292,43 @@
   {
    "park": "Death Valley National Park",
    "parkCode": "deva",
+   "title": "Golden Canyon Hike",
+   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
+   "time": "08:30 AM - 09:30 AM",
+   "nextDates": [
+    "2026-12-31"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.420758,
+   "lng": -116.846719,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Works Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2026-12-31"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
    "title": "Junior Ranger Ceremony",
    "where": "Furnace Creek Visitor Center",
    "time": "08:30 AM - 08:45 AM",
    "nextDates": [
-    "2026-12-28"
+    "2026-12-31"
    ],
    "count": 1,
    "free": true,
@@ -216,7 +344,263 @@
    "where": "Meets at Mesquite Dunes Parking",
    "time": "03:00 PM - 04:00 PM",
    "nextDates": [
-    "2026-12-28"
+    "2026-12-31"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.605999,
+   "lng": -117.115538,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Works Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2027-01-01"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Junior Ranger Ceremony",
+   "where": "Furnace Creek Visitor Center",
+   "time": "08:30 AM - 08:45 AM",
+   "nextDates": [
+    "2027-01-01"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Night Sky Ranger Talk",
+   "where": "Furnace Creek Visitor Center back parking lot - park in the main lot in front of the visitor center and follow the red lights to the viewing location",
+   "time": "07:00 PM - 07:45 PM",
+   "nextDates": [
+    "2027-01-01"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.462711,
+   "lng": -116.866851,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Death Valley National Park has some of the darkest night skies in the country. Join a ranger to explore the night sky and learn about the cosmos. You may want to bring a flashlight with a red light to protect your night vision, a chair and/or binoculars. Plan to arrive early as the program is a short walk from the parking area."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Salt Creek Ranger Walk",
+   "where": "",
+   "time": "02:30 PM - 03:15 PM",
+   "nextDates": [
+    "2027-01-01"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.590588,
+   "lng": -116.990731,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Meets at Salt Creek Boardwalk. Visit a unique oasis and learn about the life that thrives there!"
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Works Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2027-01-02"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Junior Ranger Ceremony",
+   "where": "Furnace Creek Visitor Center",
+   "time": "08:30 AM - 08:45 AM",
+   "nextDates": [
+    "2027-01-02"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Night Sky Ranger Talk",
+   "where": "Furnace Creek Visitor Center back parking lot - park in the main lot in front of the visitor center and follow the red lights to the viewing location",
+   "time": "07:00 PM - 07:45 PM",
+   "nextDates": [
+    "2027-01-02"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.462711,
+   "lng": -116.866851,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Death Valley National Park has some of the darkest night skies in the country. Join a ranger to explore the night sky and learn about the cosmos. You may want to bring a flashlight with a red light to protect your night vision, a chair and/or binoculars. Plan to arrive early as the program is a short walk from the parking area."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Salt Creek Ranger Walk",
+   "where": "",
+   "time": "02:30 PM - 03:15 PM",
+   "nextDates": [
+    "2027-01-02"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.590588,
+   "lng": -116.990731,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Meets at Salt Creek Boardwalk. Visit a unique oasis and learn about the life that thrives there!"
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Golden Canyon Hike",
+   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
+   "time": "08:30 AM - 09:30 AM",
+   "nextDates": [
+    "2027-01-03"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.420758,
+   "lng": -116.846719,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Works Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2027-01-03"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Junior Ranger Ceremony",
+   "where": "Furnace Creek Visitor Center",
+   "time": "08:30 AM - 08:45 AM",
+   "nextDates": [
+    "2027-01-03"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Salt Creek Ranger Walk",
+   "where": "",
+   "time": "02:30 PM - 03:15 PM",
+   "nextDates": [
+    "2027-01-03"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.590588,
+   "lng": -116.990731,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Meets at Salt Creek Boardwalk. Visit a unique oasis and learn about the life that thrives there!"
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Badwater Basin Ranger Talk",
+   "where": "Badwater Basin",
+   "time": "10:00 AM - 10:45 AM",
+   "nextDates": [
+    "2027-01-04"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.229805,
+   "lng": -116.767413,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Golden Canyon Hike",
+   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
+   "time": "08:30 AM - 09:30 AM",
+   "nextDates": [
+    "2027-01-04"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.420758,
+   "lng": -116.846719,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Harmony Borax Ranger Program",
+   "where": "Meet at Harmony Borax Works Parking Area",
+   "time": "01:00 PM - 01:45 PM",
+   "nextDates": [
+    "2027-01-04"
+   ],
+   "count": 1,
+   "free": true,
+   "lat": 36.480004,
+   "lng": -116.873346,
+   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
+   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
+  },
+  {
+   "park": "Death Valley National Park",
+   "parkCode": "deva",
+   "title": "Sand Dunes Walk",
+   "where": "Meets at Mesquite Dunes Parking",
+   "time": "03:00 PM - 04:00 PM",
+   "nextDates": [
+    "2027-01-04"
    ],
    "count": 1,
    "free": true,
@@ -228,65 +612,10 @@
   {
    "park": "Joshua Tree National Park",
    "parkCode": "jotr",
-   "title": "Climber Coffee",
-   "where": "The program is set up in between the intersection Rock parking area and Hidden Valley Campground.",
-   "time": "08:00 AM - 10:00 AM",
-   "nextDates": [
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31",
-    "2027-02-06"
-   ],
-   "count": 27,
-   "free": true,
-   "lat": 34.016073,
-   "lng": -116.162846,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Enjoy some from free coffee, tea, or hot coco while chatting with fellow climbers about best climbing routes, shady or sunny crags, or learn about the park's resources. Meet the Climber Stewards, play some trivia, and meet up with your friends and community. Bring your own mug!"
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
-   "title": "Evening program",
-   "where": "Cottonwood Campground amphitheater",
-   "time": "06:00 PM - 06:45 PM",
-   "nextDates": [
-    "2026-12-27",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-23"
-   ],
-   "count": 16,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "Visit the campground amphitheater to learn about the park’s many features. Topics vary."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
    "title": "Keys Ranch Tour",
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "09:30 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -297,9 +626,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 36,
+   "count": 35,
    "free": false,
    "lat": 34.029989,
    "lng": -116.162181,
@@ -313,7 +643,6 @@
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "01:00 PM - 03:00 PM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -324,9 +653,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 36,
+   "count": 35,
    "free": false,
    "lat": 34.03028,
    "lng": -116.161983,
@@ -340,7 +670,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -351,9 +680,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 36,
+   "count": 35,
    "free": true,
    "lat": null,
    "lng": null,
@@ -367,7 +697,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "03:00 PM - 03:45 PM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -378,9 +707,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 36,
+   "count": 35,
    "free": true,
    "lat": null,
    "lng": null,
@@ -415,64 +745,12 @@
    "about": "RESERVATIONS REQUIRED Join Joshua Tree National Park Astronomy Rangers to learn about star clusters, planets, nebulae, and experience a naturally dark night sky! Programs will feature an astronomy talk, a constellation tour and telescopes. Pets are not permitted on the Observatory campus and cannot be left unattended in vehicles."
   },
   {
-   "park": "Pinnacles National Park",
-   "parkCode": "pinn",
-   "title": "Prewett Point Guided Hike",
-   "where": "Join us at the West Visitor Contact Station near the Prewett Point Trailhead on the west side of the park.",
-   "time": "10:30 AM - 12:00 PM",
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Evening program",
+   "where": "Cottonwood Campground amphitheater",
+   "time": "06:00 PM - 06:45 PM",
    "nextDates": [
-    "2026-12-27"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.477513,
-   "lng": -121.225882,
-   "url": "https://www.nps.gov/pinn/planyourvisit/calendar.htm",
-   "about": "Join a ranger on a guided hike and discover some of the fascinating natural and cultural resources protected at Pinnacles National Park. Along the way, you'll learn about the park's unique geology, wildlife, plants, and history while exploring the landscape with a knowledgeable guide. Programs are subject to cancellation due to weather, trail conditions, operational needs, or staffing availability"
-  },
-  {
-   "park": "Pinnacles National Park",
-   "parkCode": "pinn",
-   "title": "Ranger's Choice",
-   "where": "Join us at the Bear Gulch Nature Center on the east side of the park.",
-   "time": "01:00 PM - 01:30 PM",
-   "nextDates": [
-    "2026-12-27"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.481363,
-   "lng": -121.180805,
-   "url": "https://www.nps.gov/pinn/planyourvisit/calendar.htm",
-   "about": "Learn about Pinnacles' amazing natural and cultural resources during an engaging ranger talk. Topics vary and may include wildlife, geology, history, conservation, and other fascinating aspects of the park. Programs are subject to cancellation due to weather, operational needs, or staffing availability."
-  },
-  {
-   "park": "Pinnacles National Park",
-   "parkCode": "pinn",
-   "title": "Evening Program",
-   "where": "Bacon Ranch is located near the East Entrance of Pinnacles National Park, adjacent to the Pinnacles Campground Day Use Area. Follow signs for the campground and day use area; the program site is a short walk from nearby parking and campground facilities. Program location is subject to change and may be relocated to the Pinnacles Campground Amphitheater. Please check the event calendar or with park staff for the most current location information.",
-   "time": "05:00 PM - 06:00 PM",
-   "nextDates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-08",
-    "2027-01-09"
-   ],
-   "count": 4,
-   "free": true,
-   "lat": 36.495695,
-   "lng": -121.142674,
-   "url": "https://www.nps.gov/pinn/planyourvisit/calendar.htm",
-   "about": "Join a ranger for an evening program at the Bacon Ranch and discover the stories, science, and wonders that make this place unique. Program topics vary and may include wildlife, night skies, geology, cultural history, conservation, and current resource management efforts. These interactive programs provide a fun and engaging opportunity to learn more about the park after the sun goes down. Visitor"
-  },
-  {
-   "park": "Sequoia & Kings Canyon National Parks",
-   "parkCode": "seki",
-   "title": "Among the Giants Walk or, if snow conditions allow, Guided Snowshoe Hike (Grant Grove Area)",
-   "where": "Among the Giants Walk: Meet at the General Grant Tree Trailhead\nGuided Snowshoe Hike: Meet at Kings Canyon Visitor Center",
-   "time": "02:00 PM - 03:30 PM",
-   "nextDates": [
-    "2026-12-27",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
@@ -483,14 +761,61 @@
     "2027-01-16",
     "2027-01-17",
     "2027-01-22",
-    "2027-01-23"
+    "2027-01-23",
+    "2027-01-24"
    ],
-   "count": 28,
+   "count": 15,
    "free": true,
-   "lat": 36.564688,
-   "lng": -118.772683,
-   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
-   "about": "IF THERE ARE SEVERAL INCHES OF SNOW, CHECK AT KINGS CANYON VISITOR CENTER TO SEE WHETHER THE SNOWSHOE HIKE IS OCCURING. Explore General Grant Grove on a guided walk through an old-growth sequoia forest. Depending on weather conditions, the program may become a snowshoe walk. (Please see note below for details) Among the Giants Walk is an easy 0.5 mile (0.8 km) walk. If there is more than eight inc"
+   "lat": null,
+   "lng": null,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Visit the campground amphitheater to learn about the park’s many features. Topics vary."
+  },
+  {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Climber Coffee",
+   "where": "The program is set up in between the intersection Rock parking area and Hidden Valley Campground.",
+   "time": "08:00 AM - 10:00 AM",
+   "nextDates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31",
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "count": 26,
+   "free": true,
+   "lat": 34.016073,
+   "lng": -116.162846,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "Enjoy some from free coffee, tea, or hot coco while chatting with fellow climbers about best climbing routes, shady or sunny crags, or learn about the park's resources. Meet the Climber Stewards, play some trivia, and meet up with your friends and community. Bring your own mug!"
+  },
+  {
+   "park": "Pinnacles National Park",
+   "parkCode": "pinn",
+   "title": "Evening Program",
+   "where": "Pinnacles Amphitheater is located near the East Entrance of Pinnacles National Park in the Pinnacles Campground. Follow signs for the campground and day use area; the program site is a short walk from nearby parking and campground facilities. Program location is subject to change and may be relocated due to weather. Please check the event calendar or with park staff for the most current location information.",
+   "time": "05:00 PM - 06:00 PM",
+   "nextDates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09"
+   ],
+   "count": 4,
+   "free": true,
+   "lat": 36.491144,
+   "lng": -121.147782,
+   "url": "https://www.nps.gov/pinn/planyourvisit/calendar.htm",
+   "about": "Join a ranger for an evening program at the Pinnacles Amphitheater and discover the stories, science, and wonders that make this place unique. Program topics vary and may include wildlife, night skies, geology, cultural history, conservation, and current resource management efforts. These interactive programs provide a fun and engaging opportunity to learn more about the park after the sun goes do"
   },
   {
    "park": "Sequoia & Kings Canyon National Parks",
@@ -499,7 +824,6 @@
    "where": "Meet in front of the Giant Forest Museum",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -510,9 +834,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 64,
+   "count": 63,
    "free": true,
    "lat": 36.564688,
    "lng": -118.772683,
@@ -526,7 +851,6 @@
    "where": "Inside Kings Canyon Visitor Center",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -537,9 +861,10 @@
     "2027-01-04",
     "2027-01-05",
     "2027-01-06",
-    "2027-01-07"
+    "2027-01-07",
+    "2027-01-08"
    ],
-   "count": 64,
+   "count": 63,
    "free": true,
    "lat": 36.740015,
    "lng": -118.96342,
@@ -549,11 +874,10 @@
   {
    "park": "Sequoia & Kings Canyon National Parks",
    "parkCode": "seki",
-   "title": "Sequoia Stroll or, if snow conditions allow, Guided Snowshoe Hike (Giant Forest Area)",
-   "where": "Meet in front of the Giant Forest Museum.",
-   "time": "01:00 PM - 03:00 PM",
+   "title": "Among the Giants Walk or, if snow conditions allow, Guided Snowshoe Hike (Grant Grove Area)",
+   "where": "Among the Giants Walk: Meet at the General Grant Tree Trailhead\nGuided Snowshoe Hike: Meet at Kings Canyon Visitor Center",
+   "time": "02:00 PM - 03:30 PM",
    "nextDates": [
-    "2026-12-27",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
@@ -564,9 +888,37 @@
     "2027-01-16",
     "2027-01-17",
     "2027-01-22",
-    "2027-01-23"
+    "2027-01-23",
+    "2027-01-24"
    ],
-   "count": 28,
+   "count": 27,
+   "free": true,
+   "lat": 36.564688,
+   "lng": -118.772683,
+   "url": "https://www.nps.gov/seki/planyourvisit/calendar.htm",
+   "about": "IF THERE ARE SEVERAL INCHES OF SNOW, CHECK AT KINGS CANYON VISITOR CENTER TO SEE WHETHER THE SNOWSHOE HIKE IS OCCURING. Explore General Grant Grove on a guided walk through an old-growth sequoia forest. Depending on weather conditions, the program may become a snowshoe walk. (Please see note below for details) Among the Giants Walk is an easy 0.5 mile (0.8 km) walk. If there is more than eight inc"
+  },
+  {
+   "park": "Sequoia & Kings Canyon National Parks",
+   "parkCode": "seki",
+   "title": "Sequoia Stroll or, if snow conditions allow, Guided Snowshoe Hike (Giant Forest Area)",
+   "where": "Meet in front of the Giant Forest Museum.",
+   "time": "01:00 PM - 03:00 PM",
+   "nextDates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "count": 27,
    "free": true,
    "lat": 36.564688,
    "lng": -118.772683,
@@ -580,7 +932,6 @@
    "where": "Sequoia Entrance Sign (0.25 miles from Three Rivers entrance station)",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-27",
     "2027-01-02",
     "2027-01-03",
     "2027-01-09",
@@ -591,9 +942,10 @@
     "2027-01-24",
     "2027-01-30",
     "2027-01-31",
-    "2027-02-06"
+    "2027-02-06",
+    "2027-02-07"
    ],
-   "count": 19,
+   "count": 18,
    "free": true,
    "lat": 36.487057,
    "lng": -118.836772,
@@ -607,7 +959,6 @@
    "where": "Hospital Rock Picnic Area",
    "time": "02:00 PM - 03:00 PM",
    "nextDates": [
-    "2026-12-27",
     "2027-01-02",
     "2027-01-03",
     "2027-01-09",
@@ -618,9 +969,10 @@
     "2027-01-24",
     "2027-01-30",
     "2027-01-31",
-    "2027-02-06"
+    "2027-02-06",
+    "2027-02-07"
    ],
-   "count": 19,
+   "count": 18,
    "free": true,
    "lat": null,
    "lng": null,
