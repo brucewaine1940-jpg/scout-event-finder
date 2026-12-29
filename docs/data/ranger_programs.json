@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -77,7 +77,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -88,62 +87,15 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 1292,
+   "count": 1291,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Badwater Basin Ranger Talk",
-   "where": "Badwater Basin",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-28"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.229805,
-   "lng": -116.767413,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Junior Ranger Ceremony",
-   "where": "Furnace Creek Visitor Center",
-   "time": "08:30 AM - 08:45 AM",
-   "nextDates": [
-    "2026-12-28"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Sand Dunes Walk",
-   "where": "Meets at Mesquite Dunes Parking",
-   "time": "03:00 PM - 04:00 PM",
-   "nextDates": [
-    "2026-12-28"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.605999,
-   "lng": -117.115538,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
   },
   {
    "park": "Death Valley National Park",
@@ -616,7 +568,6 @@
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "09:30 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -627,9 +578,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 35,
+   "count": 34,
    "free": false,
    "lat": 34.029989,
    "lng": -116.162181,
@@ -643,7 +595,6 @@
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "01:00 PM - 03:00 PM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -654,9 +605,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 35,
+   "count": 34,
    "free": false,
    "lat": 34.03028,
    "lng": -116.161983,
@@ -670,7 +622,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -681,9 +632,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 35,
+   "count": 34,
    "free": true,
    "lat": null,
    "lng": null,
@@ -697,7 +649,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "03:00 PM - 03:45 PM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -708,9 +659,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 35,
+   "count": 34,
    "free": true,
    "lat": null,
    "lng": null,
@@ -824,7 +776,6 @@
    "where": "Meet in front of the Giant Forest Museum",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -835,9 +786,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 63,
+   "count": 62,
    "free": true,
    "lat": 36.564688,
    "lng": -118.772683,
@@ -851,7 +803,6 @@
    "where": "Inside Kings Canyon Visitor Center",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -862,9 +813,10 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
    ],
-   "count": 63,
+   "count": 62,
    "free": true,
    "lat": 36.740015,
    "lng": -118.96342,
