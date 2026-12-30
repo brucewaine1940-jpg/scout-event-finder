@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "parks": {
   "samo": "Santa Monica Mountains",
   "chis": "Channel Islands",
@@ -19,6 +19,14 @@
    "description": "The following trail closures are in effect: Happy Hollow Loop is closed. Portions of the Backbone Trail (BBT) between Yerba Buena Road and Mishe Mokwa Trailhead are closed. A section of the Backbone Trail (BBT) between Corral Canyon and Newton Motorway is closed. Park staff continue to assess conditions. Additional trails and trail segments have not yet been accessed, and conditions remain unknown.",
    "url": "https://www.nps.gov/samo/planyourvisit/conditions.htm",
    "updated": "2026-12-15"
+  },
+  {
+   "parkCode": "samo",
+   "title": "Parking Lot and Visitor Center Closures Due to Severe Weather (Dec 30-Jan1)",
+   "category": "Caution",
+   "description": "Due to severe weather and hazardous conditions, all National Park Service parking lots in the Santa Monica Mountains and the King Gillette Ranch Visitor Center will be closed December 30 through January 1. Additional park sites and facilities may close without notice as conditions change. Visitors are strongly advised to avoid the mountains due to flooding, mudslide, rockfall, and hazardous road conditions.",
+   "url": "https://www.nps.gov/samo/planyourvisit/conditions.htm",
+   "updated": "2026-12-29"
   }
  ]
 }
