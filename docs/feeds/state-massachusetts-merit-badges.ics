@@ -6,29 +6,8 @@ X-WR-CALNAME:Scout Events – Massachusetts Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:237628@scout-event-finder
-DTSTAMP:20261230T222415Z
-DTSTART:20261227T210000Z
-DTEND:20261230T170000Z
-SUMMARY:Winter Camp – Winter Camp 2026
-LOCATION:Camp Squanto\, Plymouth\, Massachusetts
-DESCRIPTION:REGISTER BY Sun Dec 13\, 2026 11:59 PM\n\nMayflower Council\nh
- ttps://global.scoutingevent.com/251-WinterCamp2026\n\nAmerican Business\,
-  Citizenship in the Nation\, Citizenship in the World\, Electronics\, Eme
- rgency Preparedness\, Music\, Public Speaking\, Salesmanship\, Scouting H
- eritage\n\nScouts will have the opportunity to sleep over at camp while e
- arning up to 4 merit badges (depending on requirements and pre-work)\, al
- l during the Holiday Break!\nThis is primarily a sleepover event.\nA limi
- ted number of day-only spots are available.\nCamp docs will be required.\
- nScouts should be dropped off at camp on Sunday December 27 between 4 and
-  7 pm.\nPickup will be between 10 and 11AM on Wednesday December 30.\nPle
- ase fill out dietary preferences and allergies accurately.\nScouts will h
- ave the 
-URL:https://global.scoutingevent.com/251-WinterCamp2026
-END:VEVENT
-BEGIN:VEVENT
 UID:279288@scout-event-finder
-DTSTAMP:20261230T222415Z
+DTSTAMP:20261231T182432Z
 DTSTART:20270116T143000Z
 DTEND:20270116T170000Z
 SUMMARY:Photography Merit Badge with Ken Berman – Photography Merit Badg
@@ -48,7 +27,7 @@ URL:https://global.scoutingevent.com/251-PhotographyMB01162027
 END:VEVENT
 BEGIN:VEVENT
 UID:282082@scout-event-finder
-DTSTAMP:20261230T222415Z
+DTSTAMP:20261231T182432Z
 DTSTART:20270119T230000Z
 DTEND:20270120T013000Z
 SUMMARY:Entrepreneurship Merit Badge – Entrepreneurship MB
@@ -67,7 +46,7 @@ URL:https://global.scoutingevent.com/251-EntrepreneurshipMBJan27
 END:VEVENT
 BEGIN:VEVENT
 UID:260904@scout-event-finder
-DTSTAMP:20261230T222415Z
+DTSTAMP:20261231T182432Z
 DTSTART:20270711T150000Z
 DTEND:20270717T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 1
@@ -86,7 +65,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261197@scout-event-finder
-DTSTAMP:20261230T222415Z
+DTSTAMP:20261231T182432Z
 DTSTART:20270718T150000Z
 DTEND:20270724T140000Z
 SUMMARY:Scout BSA Camp 2027 – Week 2
@@ -105,7 +84,7 @@ URL:https://global.scoutingevent.com/234-ScoutBSACamp2027
 END:VEVENT
 BEGIN:VEVENT
 UID:261198@scout-event-finder
-DTSTAMP:20261230T222415Z
+DTSTAMP:20261231T182432Z
 DTSTART:20270725T150000Z
 DTEND:20270731T140000Z
 SUMMARY:Scout BSA Camp 2027 – Specialty Week

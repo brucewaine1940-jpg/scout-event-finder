@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scout Event Finder//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Scout Events – Louisiana Merit Badges
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:282651@scout-event-finder
+DTSTAMP:20261231T182432Z
+DTSTART:20270123T160000Z
+DTEND:20270123T190000Z
+SUMMARY:Weather Merit Badge
+LOCATION:National Weather Service Office \, Shreveport\, Louisiana
+DESCRIPTION:REGISTER BY Fri Jan 22\, 2027 12:30 PM\n\nNorwela Council\nhtt
+ ps://global.scoutingevent.com/215-WeatherMB2027\n\nWeather\n\nWhen & Wher
+ e\nRegistration Opens 12-31-2026 12:00 PM\nWeather Merit Badge\nNational 
+ Weather Service Office\nSaturday 01-23-2027\n10:00 AM CT to 1:00 PM CT\nM
+ ore Information\nMap of Event\n$\nView Pricing\n5655 Hollywood Ave\nShrev
+ eport\, Louisiana 71109\nRegistration Closes:\n&nbsp01-22-2027 12:30 PM\n
+ Contact
+URL:https://global.scoutingevent.com/215-WeatherMB2027
+END:VEVENT
+END:VCALENDAR

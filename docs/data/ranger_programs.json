@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "programs": [
   {
    "park": "Cabrillo National Monument",
@@ -77,7 +77,6 @@
    "where": "Park Islands",
    "time": "10:00 AM - 11:00 AM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -88,94 +87,15 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 1290,
+   "count": 1289,
    "free": true,
    "lat": null,
    "lng": null,
    "url": "https://www.nps.gov/chis/planyourvisit/calendar.htm",
    "about": "On days that the concessionaire boats run to the islands, guided hikes may be offered by national park rangers, volunteers, or concessionaire naturalists. If they are not available to lead hikes, self-guided interpretive trail booklets are available. Guided hike locations, distances, and departure times will be announced after your arrival on the island during the visitor orientation. Please check"
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Badwater Basin Ranger Talk",
-   "where": "Badwater Basin",
-   "time": "10:00 AM - 10:45 AM",
-   "nextDates": [
-    "2026-12-30"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.229805,
-   "lng": -116.767413,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Visit an extreme part of the park and learn about the unique forces that create the lowest, hottest and driest place in North America."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Golden Canyon Hike",
-   "where": "Meet at the Golden Canyon Trailhead Parking Lot",
-   "time": "08:30 AM - 09:30 AM",
-   "nextDates": [
-    "2026-12-30"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.420758,
-   "lng": -116.846719,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Hike with a ranger through one of Death Valley’s most popular and beautiful canyons. Easy walk with one small scramble. Approximately 1 mile. Bring water, a hat and hiking shoes."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Harmony Borax Works Ranger Program",
-   "where": "Meet at Harmony Borax Works Parking Area",
-   "time": "01:00 PM - 01:45 PM",
-   "nextDates": [
-    "2026-12-30"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.480004,
-   "lng": -116.873346,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Learn about fascinating mining history in Death Valley. 20 mule team wagons, borax, fortunes and more! Easy 1/3 mile walk on a paved path."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Junior Ranger Ceremony",
-   "where": "Furnace Creek Visitor Center",
-   "time": "08:30 AM - 08:45 AM",
-   "nextDates": [
-    "2026-12-30"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": null,
-   "lng": null,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Be sworn in as an offical Death Valley Junior Ranger! Bring a completed Junior Ranger Book to earn a badge."
-  },
-  {
-   "park": "Death Valley National Park",
-   "parkCode": "deva",
-   "title": "Sand Dunes Walk",
-   "where": "Meets at Mesquite Dunes Parking",
-   "time": "03:00 PM - 04:00 PM",
-   "nextDates": [
-    "2026-12-30"
-   ],
-   "count": 1,
-   "free": true,
-   "lat": 36.605999,
-   "lng": -117.115538,
-   "url": "https://www.nps.gov/deva/planyourvisit/calendar.htm",
-   "about": "Stroll through the Death Valley Wilderness with a Park Ranger. Explore living and non-living parts of this unique landscape."
   },
   {
    "park": "Death Valley National Park",
@@ -516,38 +436,10 @@
   {
    "park": "Joshua Tree National Park",
    "parkCode": "jotr",
-   "title": "Astronomy Program",
-   "where": "RESERVATIONS REQUIRED\nJoin Joshua Tree National Park Astronomy Rangers at the Sky's the Limit Observatory to learn about star clusters, planets, nebulae, and experience a naturally dark night sky!\nPrograms will feature an astronomy talk, a constellation tour and telescopes.",
-   "time": "06:00 PM - 08:00 PM",
-   "nextDates": [
-    "2026-12-30",
-    "2027-01-15",
-    "2027-01-20",
-    "2027-01-22",
-    "2027-01-27",
-    "2027-01-29",
-    "2027-02-03",
-    "2027-02-05",
-    "2027-02-10",
-    "2027-02-12",
-    "2027-02-17",
-    "2027-02-19"
-   ],
-   "count": 18,
-   "free": false,
-   "lat": 34.080171,
-   "lng": -116.036278,
-   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
-   "about": "RESERVATIONS REQUIRED Join Joshua Tree National Park Astronomy Rangers to learn about star clusters, planets, nebulae, and experience a naturally dark night sky! Programs will feature an astronomy talk, a constellation tour and telescopes. Pets are not permitted on the Observatory campus and cannot be left unattended in vehicles."
-  },
-  {
-   "park": "Joshua Tree National Park",
-   "parkCode": "jotr",
    "title": "Keys Ranch Tour",
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "09:30 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -558,9 +450,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 33,
+   "count": 32,
    "free": false,
    "lat": 34.029989,
    "lng": -116.162181,
@@ -574,7 +467,6 @@
    "where": "Reservations Required\n\nKeys Ranch tours begin at the Keys Ranch locked gate and parking area (not at the visitor center).",
    "time": "01:00 PM - 03:00 PM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -585,9 +477,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 33,
+   "count": 32,
    "free": false,
    "lat": 34.03028,
    "lng": -116.161983,
@@ -601,7 +494,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "10:00 AM - 10:45 AM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -612,9 +504,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 33,
+   "count": 32,
    "free": true,
    "lat": null,
    "lng": null,
@@ -628,7 +521,6 @@
    "where": "Cap Rock Parking Lot",
    "time": "03:00 PM - 03:45 PM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -639,9 +531,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 33,
+   "count": 32,
    "free": true,
    "lat": null,
    "lng": null,
@@ -703,6 +596,33 @@
    "about": "Enjoy some from free coffee, tea, or hot coco while chatting with fellow climbers about best climbing routes, shady or sunny crags, or learn about the park's resources. Meet the Climber Stewards, play some trivia, and meet up with your friends and community. Bring your own mug!"
   },
   {
+   "park": "Joshua Tree National Park",
+   "parkCode": "jotr",
+   "title": "Astronomy Program",
+   "where": "RESERVATIONS REQUIRED\nJoin Joshua Tree National Park Astronomy Rangers at the Sky's the Limit Observatory to learn about star clusters, planets, nebulae, and experience a naturally dark night sky!\nPrograms will feature an astronomy talk, a constellation tour and telescopes.",
+   "time": "06:00 PM - 08:00 PM",
+   "nextDates": [
+    "2027-01-15",
+    "2027-01-20",
+    "2027-01-22",
+    "2027-01-27",
+    "2027-01-29",
+    "2027-02-03",
+    "2027-02-05",
+    "2027-02-10",
+    "2027-02-12",
+    "2027-02-17",
+    "2027-02-19",
+    "2027-02-24"
+   ],
+   "count": 17,
+   "free": false,
+   "lat": 34.080171,
+   "lng": -116.036278,
+   "url": "https://www.nps.gov/jotr/planyourvisit/calendar.htm",
+   "about": "RESERVATIONS REQUIRED Join Joshua Tree National Park Astronomy Rangers to learn about star clusters, planets, nebulae, and experience a naturally dark night sky! Programs will feature an astronomy talk, a constellation tour and telescopes. Pets are not permitted on the Observatory campus and cannot be left unattended in vehicles."
+  },
+  {
    "park": "Pinnacles National Park",
    "parkCode": "pinn",
    "title": "Evening Program",
@@ -728,7 +648,6 @@
    "where": "Meet in front of the Giant Forest Museum",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -739,9 +658,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 61,
+   "count": 60,
    "free": true,
    "lat": 36.564688,
    "lng": -118.772683,
@@ -755,7 +675,6 @@
    "where": "Inside Kings Canyon Visitor Center",
    "time": "11:00 AM - 11:30 AM",
    "nextDates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -766,9 +685,10 @@
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-11"
    ],
-   "count": 61,
+   "count": 60,
    "free": true,
    "lat": 36.740015,
    "lng": -118.96342,
