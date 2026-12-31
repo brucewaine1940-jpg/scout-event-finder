@@ -58,7 +58,8 @@
         "start": "14:00",
         "end": "21:45"
       }
-    ]
+    ],
+    "unique": true
   },
   {
     "name": "Santa Monica Mountains Trails Council - Trail Work Days",
@@ -197,6 +198,290 @@
         "date": "2026-12-19",
         "start": "08:00",
         "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "Los Encinos State Historic Park - Heritage Days",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "16756 Moorpark St, Encino, CA 91436",
+    "zip": "91436",
+    "url": "https://www.parks.ca.gov/?page_id=619",
+    "cost": "Free",
+    "schedule": "Third Sunday of each month, 1 - 3 PM. Living-history demonstrations at the 1849 adobe.",
+    "notes": "Dates can shift; call the park at (818) 784-4849 to confirm.",
+    "unique": true,
+    "recurring": [
+      {
+        "title": "Heritage Days at Los Encinos (living history)",
+        "rrule": "FREQ=MONTHLY;BYDAY=3SU",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "name": "Marine Mammal Care Center - ArtLab",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "3601 S Gaffey St, San Pedro, CA 90731",
+    "zip": "90731",
+    "url": "https://marinemammalcare.org/events/artlab/",
+    "cost": "Free",
+    "schedule": "First Saturday of each month. Free art program at the marine mammal hospital.",
+    "notes": "Adults must come with kids 13 and under. Check the ArtLab page for the time.",
+    "unique": true,
+    "approx": true,
+    "recurring": [
+      {
+        "title": "Marine Mammal Care Center ArtLab (free)",
+        "rrule": "FREQ=MONTHLY;BYDAY=1SA",
+        "start": "10:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "EAA Chapter 40 - Young Eagles flights",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Scouts BSA",
+      "Cub Scouts"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "Whiteman Airport, 12653 Osborne St, Pacoima, CA 91331",
+    "zip": "91331",
+    "url": "https://www.eaachapter40.com",
+    "cost": "Free",
+    "schedule": "Fourth Saturday of each month, weather permitting. Free airplane rides for ages 8 - 17.",
+    "notes": "Confirm the date and sign-up on the chapter's calendar. Check Scouting's rules for flying activities first.",
+    "unique": true,
+    "approx": true,
+    "recurring": [
+      {
+        "title": "Young Eagles free airplane rides (ages 8-17)",
+        "rrule": "FREQ=MONTHLY;BYDAY=4SA",
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "name": "City of STEM festival",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "Exposition Park South Lawn, 900 Exposition Blvd, Los Angeles, CA 90037",
+    "zip": "90037",
+    "url": "https://www.cityofstem.org/festival-details",
+    "cost": "Free",
+    "schedule": "Yearly science and maker festival.",
+    "notes": "All ages.",
+    "unique": true,
+    "events": [
+      {
+        "title": "City of STEM festival (free)",
+        "date": "2027-04-24",
+        "end_date": "2027-04-25",
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "name": "Southern California Railway Museum - Behind the Scenes day",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "2201 S A St, Perris, CA 92570",
+    "zip": "92570",
+    "url": "https://socalrailway.org/scrm-events/behind-the-scenes/",
+    "cost": "$15 presale (ages 5-11 $10, 4 and under free)",
+    "schedule": "Yearly. Shop tours and rides not offered on regular days.",
+    "notes": "Add-ons such as cab rides cost extra.",
+    "unique": true,
+    "events": [
+      {
+        "title": "Railway Museum Behind the Scenes day",
+        "date": "2027-05-29",
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "Santa Monica Mountains Trail Days",
+    "kind": "Public program",
+    "topics": [
+      "Service"
+    ],
+    "programs": [
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "Santa Monica Mountains (camp location on registration)",
+    "zip": "91302",
+    "url": "https://smmtf.org/events/",
+    "cost": "See registration",
+    "schedule": "Yearly trail-work weekend. Registration opens February 1.",
+    "notes": "A good troop service project.",
+    "unique": true,
+    "events": [
+      {
+        "title": "Santa Monica Mountains Trail Days (volunteer weekend)",
+        "date": "2027-04-02",
+        "end_date": "2027-04-04",
+        "start": "08:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "name": "FIRST Robotics - Los Angeles regional",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "Da Vinci High School, 201 N Douglas St, El Segundo, CA 90245",
+    "zip": "90245",
+    "url": "https://cafirst.org/frc/los-angeles/",
+    "cost": "Free",
+    "schedule": "Yearly high-school robotics competition. Spectators can tour the pits.",
+    "notes": "The event page lists both March 19-21 and March 20-21, 2027; confirm the spectator days.",
+    "unique": true,
+    "events": [
+      {
+        "title": "FIRST Robotics competition (free to watch)",
+        "date": "2027-03-20",
+        "end_date": "2027-03-21",
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "name": "Puppetry Plus - one-day puppet making workshop",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "Los Angeles (location on the registration page)",
+    "zip": "90012",
+    "url": "https://www.puppetryplus.com/",
+    "cost": "See registration",
+    "schedule": "Occasional one-day workshops.",
+    "notes": "No age limit is listed; ask before signing up.",
+    "unique": true,
+    "approx": true,
+    "events": [
+      {
+        "title": "One-day puppet making workshop (Puppetry Plus)",
+        "date": "2027-01-10",
+        "start": "10:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "name": "Japanese American National Museum - Grand Reopening Celebration",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts",
+      "Scouts BSA"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "100 N Central Ave, Los Angeles, CA 90012",
+    "zip": "90012",
+    "url": "https://www.janm.org/events",
+    "cost": "Free",
+    "schedule": "One day only.",
+    "notes": "Members-only preview days come first; this is the public celebration.",
+    "unique": true,
+    "events": [
+      {
+        "title": "Japanese American National Museum Grand Reopening Celebration",
+        "date": "2027-01-23",
+        "start": "11:00",
+        "end": "20:00"
+      }
+    ]
+  },
+  {
+    "name": "Discovery Cube LA - Power of The Arts Festival",
+    "kind": "Public program",
+    "topics": [
+      "Fun / Family Events"
+    ],
+    "programs": [
+      "Cub Scouts"
+    ],
+    "badges": [],
+    "format": "In person",
+    "address": "11800 Foothill Blvd, Los Angeles, CA 91342",
+    "zip": "91342",
+    "url": "https://www.discoverycube.org/los-angeles/events",
+    "cost": "With admission",
+    "schedule": "Two-day festival.",
+    "notes": "",
+    "unique": true,
+    "events": [
+      {
+        "title": "Power of The Arts Festival (Discovery Cube LA)",
+        "date": "2027-01-16",
+        "end_date": "2027-01-17",
+        "start": "10:00",
+        "end": "15:00"
       }
     ]
   }

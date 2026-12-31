@@ -63,6 +63,7 @@ def slim(e, kind):
         "council": e.get("council", ""), "url": e.get("url", ""), "fees": e.get("fees", [])[:2],
         "trailbook": e.get("trailbook", ""), "delisted": e.get("delisted", ""), "status": e.get("status", ""),
         **({"regBy": e["regBy"]} if e.get("regBy") else {}),
+        **({"unique": True} if e.get("unique") else {}),
     }
 
 

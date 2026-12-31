@@ -1,0 +1,28 @@
+name: Weekly rare finds email
+
+on:
+  schedule:
+    - cron: "43 14 * * 1"   # Mondays ~6:43 AM Pacific (after the nightly update)
+  workflow_dispatch:         # lets you click "Run workflow" by hand
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Write the digest
+        run: python scraper/unique_digest.py
+      - name: Post it as an issue (GitHub emails it to you)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Rare finds for Scouts: week of $(TZ=America/Los_Angeles date +'%b %-d')" \
+            --body-file digest.md --assignee "${{ github.repository_owner }}"

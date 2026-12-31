@@ -65,6 +65,9 @@ jobs:
       - name: Public programs for the weekend pages
         run: python scraper/providers.py --public || echo "public programs skipped"
 
+      - name: Unique finds (hands-on one-offs for Scouts)
+        run: python scraper/unique.py || echo "unique finds skipped"
+
       - name: Registration deadlines
         run: python scraper/deadlines.py || echo "deadlines skipped"
 

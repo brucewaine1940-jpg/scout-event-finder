@@ -1,0 +1,19 @@
+{
+  "_note": "Hosts whose calendars are read every night for one-off, hands-on things worth a Scout's time. The reader tries a calendar feed (ics), then The Events Calendar's API (WordPress sites), then event data built into the page (JSON-LD). Hosts where none of those work are still checked: when their page changes, it shows in the weekly email. 'fit' is who it suits: Both, Troop or Pack. Add a host by copying an entry. Recurring and hand-dated unique events (Los Encinos, Young Eagles, City of STEM...) live in public_programs.json with \"unique\": true.",
+  "hosts": [
+    {"name": "JACCC (Little Tokyo)", "url": "https://jaccc.org/events/", "zip": "90012", "address": "244 S San Pedro St, Los Angeles, CA 90012", "fit": "Both", "category": "Culture"},
+    {"name": "Japan House LA", "url": "https://www.japanhousela.com/events/", "zip": "90028", "address": "6801 Hollywood Blvd, Los Angeles, CA 90028", "fit": "Troop", "category": "Culture"},
+    {"name": "Japanese American National Museum", "url": "https://www.janm.org/events", "zip": "90012", "address": "100 N Central Ave, Los Angeles, CA 90012", "fit": "Both", "category": "Culture"},
+    {"name": "Natural History Museum", "url": "https://nhm.org/calendar", "zip": "90007", "address": "900 Exposition Blvd, Los Angeles, CA 90007", "fit": "Both", "category": "Science"},
+    {"name": "Petersen Automotive Museum", "url": "https://www.petersen.org/events", "zip": "90036", "address": "6060 Wilshire Blvd, Los Angeles, CA 90036", "fit": "Both", "category": "Making"},
+    {"name": "LA Public Library (teen programs)", "url": "https://www.lapl.org/events/search?search=&audience=1557", "zip": "90071", "address": "Branches across Los Angeles", "fit": "Troop", "category": "Making"},
+    {"name": "LA Public Library (kids programs)", "url": "https://www.lapl.org/events/search?search=&audience=1556", "zip": "90071", "address": "Branches across Los Angeles", "fit": "Pack", "category": "Making"},
+    {"name": "Academy Museum (film workshops)", "url": "https://www.academymuseum.org/calendar", "zip": "90036", "address": "6067 Wilshire Blvd, Los Angeles, CA 90036", "fit": "Both", "category": "Making"},
+    {"name": "Autry Museum", "url": "https://theautry.org/events/calendar", "zip": "90027", "address": "4700 Western Heritage Way, Los Angeles, CA 90027", "fit": "Both", "category": "Culture"},
+    {"name": "Skirball Cultural Center", "url": "https://www.skirball.org/calendar", "zip": "90049", "address": "2701 N Sepulveda Blvd, Los Angeles, CA 90049", "fit": "Pack", "category": "Culture"},
+    {"name": "Los Angeles Zoo", "url": "https://lazoo.org/plan-your-visit/whats-on/", "zip": "90027", "address": "5333 Zoo Dr, Los Angeles, CA 90027", "fit": "Both", "category": "Nature"},
+    {"name": "Discovery Cube LA", "url": "https://www.discoverycube.org/los-angeles/events", "zip": "91342", "address": "11800 Foothill Blvd, Los Angeles, CA 91342", "fit": "Pack", "category": "Science"},
+    {"name": "Clockshop (Kite Festival)", "url": "https://clockshop.org/project/clockshops-kite-festival/", "zip": "90012", "address": "Los Angeles State Historic Park, 1245 N Spring St, Los Angeles, CA 90012", "fit": "Both", "category": "Outdoors", "watch_only": true},
+    {"name": "Adam's Forge (classes and Forge Festival)", "url": "https://canvas.adamsforge.org/classes", "zip": "93065", "address": "Simi Valley, CA", "fit": "Troop", "category": "Making", "watch_only": true}
+  ]
+}

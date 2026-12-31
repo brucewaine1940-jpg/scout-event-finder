@@ -297,6 +297,8 @@ def main():
             for e in events[len(events) - n_ev:]:
                 e["source"], e["provider"] = "Public program", False
                 e["trailbook"] = prov.get("trailbook", "")
+                if prov.get("unique"):
+                    e["unique"] = True
         print(f"  {prov['name']}: {len(dates)} dates on page, {n_ev} events")
     events.sort(key=lambda e: (e["startUtc"] or "", e["title"]))
     data.update(events=events, count=len(events))
