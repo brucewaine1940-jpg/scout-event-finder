@@ -303,5 +303,48 @@
   "schedule": "Troops and packs post flyers here (merit badge days, open houses, service projects).",
   "notes": "Checked nightly for new posts.",
   "kind": "Merit badges"
+ },
+ {
+  "name": "Scouting America National (Scouts BSA)",
+  "kind": "Youth leadership",
+  "topics": [],
+  "programs": [
+   "Scouts BSA"
+  ],
+  "badges": [],
+  "format": "Online",
+  "address": "Online (national)",
+  "zip": "",
+  "url": "https://www.scouting.org/programs/scouts-bsa/",
+  "cost": "Free",
+  "schedule": "National Senior Patrol Leader Summit: four live online sessions. Each troop is encouraged to send one Scout to one session.",
+  "notes": "Invitation only: Scoutmasters receive the invitation by email from Scouting America (announced on the Scouts BSA Facebook page, Dec 21, 2026). Times shown in Pacific time; the 4 PM sessions are the 7 PM Eastern ones. End time not announced.",
+  "hide_from_directory": true,
+  "events": [
+   {
+    "title": "National Scouts BSA SPL Summit (7 PM Eastern session)",
+    "date": "2027-01-07",
+    "start": "16:00",
+    "end": "17:00"
+   },
+   {
+    "title": "National Scouts BSA SPL Summit (7 PM Pacific session)",
+    "date": "2027-01-07",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "title": "National Scouts BSA SPL Summit (7 PM Eastern session)",
+    "date": "2027-01-10",
+    "start": "16:00",
+    "end": "17:00"
+   },
+   {
+    "title": "National Scouts BSA SPL Summit (7 PM Pacific session)",
+    "date": "2027-01-10",
+    "start": "19:00",
+    "end": "20:00"
+   }
+  ]
  }
 ]

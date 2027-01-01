@@ -1,0 +1,8 @@
+{
+ "note": "RSS feeds checked nightly by scraper/national_watch.py. Posts that sound like a dated national event (webinar, summit, live session...) go on docs/watch.html for review. Add the real ones through the submission form.",
+ "feeds": [
+  {"name": "Scouting magazine blog", "url": "https://blog.scoutingmagazine.org/feed/"}
+ ],
+ "keywords": "webinar|summit|town hall|virtual|online|live (?:session|event|stream)|zoom|register|registration|sign[- ]?up|deadline|apply|application|jamboree|NOAC|national (?:event|meeting|conference)|conference|forum|workshop|course|training|invit\\w*",
+ "keep_days": 90
+}

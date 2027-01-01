@@ -71,6 +71,9 @@ jobs:
       - name: Registration deadlines
         run: python scraper/deadlines.py || echo "deadlines skipped"
 
+      - name: National news watch list (Scouting magazine RSS)
+        run: python scraper/national_watch.py || echo "national watch skipped"
+
       - name: This weekend list
         run: python scraper/build_weekend.py || echo "weekend skipped"
 
