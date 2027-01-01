@@ -1,19 +1,21 @@
 {
  "https://jaccc.org/events/": {
-  "fp": "bbf052812505ca2bd69a18b121dcb346",
+  "fp": "419c153e2e67401004467e19e212524d",
   "checked": "2027-01-01",
   "method": "no readable events (watching page for changes)",
   "found": 0,
   "kept": 0,
-  "dropped": 0
+  "dropped": 0,
+  "changed": "2027-01-01"
  },
  "https://www.japanhousela.com/events/": {
-  "fp": "f18419895b8db4dba5834eea02366cd5",
+  "fp": "d41d8cd98f00b204e9800998ecf8427e",
   "checked": "2027-01-01",
   "method": "no readable events (watching page for changes)",
   "found": 0,
   "kept": 0,
-  "dropped": 0
+  "dropped": 0,
+  "changed": "2027-01-01"
  },
  "https://www.janm.org/events": {
   "fp": "b89502e50a22b9d5241d318286e8dc01",

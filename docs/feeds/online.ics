@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:279309@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270102T170000Z
 DTEND:20270102T203000Z
 SUMMARY:Personal Management and Family Life Merit Badges via ZOOM!
@@ -26,7 +26,7 @@ URL:https://global.scoutingevent.com/061-123737
 END:VEVENT
 BEGIN:VEVENT
 UID:278519@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:Education Outpost Live Webinars - October 2026 - February 2026 –
@@ -46,7 +46,7 @@ URL:https://global.scoutingevent.com/250-livewebinarsOct2026Feb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:281807@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270108T000000Z
 DTEND:20270108T013000Z
 SUMMARY:2027 Camp Yawgoog Program Release – Zoom: Yawgoog 2026 Program R
@@ -65,8 +65,25 @@ DESCRIPTION:REGISTER BY Thu Jan 7\, 2027 6:45 PM\n\nNarragansett Council\n
 URL:https://global.scoutingevent.com/546-CY27
 END:VEVENT
 BEGIN:VEVENT
+UID:p-scouting-america-national-scouts-bsa-2027-01-07-652f@scout-event-finder
+DTSTAMP:20270101T191541Z
+DTSTART:20270108T000000Z
+DTEND:20270108T010000Z
+SUMMARY:National Scouts BSA SPL Summit (7 PM Eastern session)
+LOCATION:Online
+DESCRIPTION:Scouting America National (Scouts BSA)\nhttps://www.scouting.o
+ rg/programs/scouts-bsa/\n\n\n\nNational Senior Patrol Leader Summit: four
+  live online sessions. Each troop is encouraged to send one Scout to one 
+ session. Invitation only: Scoutmasters receive the invitation by email fr
+ om Scouting America (announced on the Scouts BSA Facebook page\, Dec 21\,
+  2026). Times shown in Pacific time\; the 4 PM sessions are the 7 PM East
+ ern ones. End time not announced. (Date from the organizer's calendar - c
+ onfirm on the organizer's page before you go.)
+URL:https://www.scouting.org/programs/scouts-bsa/
+END:VEVENT
+BEGIN:VEVENT
 UID:x-67c99468533c@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270108T030000Z
 DTEND:20270108T040000Z
 SUMMARY:LEB Meeting
@@ -83,8 +100,25 @@ DESCRIPTION:Wiatava Lodge 13 (Order of the Arrow\, Orange County)\nhttps:/
 URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
+UID:p-scouting-america-national-scouts-bsa-2027-01-07-3089@scout-event-finder
+DTSTAMP:20270101T191541Z
+DTSTART:20270108T030000Z
+DTEND:20270108T040000Z
+SUMMARY:National Scouts BSA SPL Summit (7 PM Pacific session)
+LOCATION:Online
+DESCRIPTION:Scouting America National (Scouts BSA)\nhttps://www.scouting.o
+ rg/programs/scouts-bsa/\n\n\n\nNational Senior Patrol Leader Summit: four
+  live online sessions. Each troop is encouraged to send one Scout to one 
+ session. Invitation only: Scoutmasters receive the invitation by email fr
+ om Scouting America (announced on the Scouts BSA Facebook page\, Dec 21\,
+  2026). Times shown in Pacific time\; the 4 PM sessions are the 7 PM East
+ ern ones. End time not announced. (Date from the organizer's calendar - c
+ onfirm on the organizer's page before you go.)
+URL:https://www.scouting.org/programs/scouts-bsa/
+END:VEVENT
+BEGIN:VEVENT
 UID:258716@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270109T150000Z
 DTEND:20270109T210000Z
 SUMMARY:Seabadge Virtual Course – Seabadge Training First Day Instructio
@@ -104,7 +138,7 @@ URL:https://global.scoutingevent.com/651-SeabadgeVirtualCourse
 END:VEVENT
 BEGIN:VEVENT
 UID:272010@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270110T010000Z
 DTEND:20270110T023000Z
 SUMMARY:National Virtual Sea Scout Academy [delivered by Zoom] – January
@@ -123,7 +157,7 @@ URL:https://global.scoutingevent.com/564-119838
 END:VEVENT
 BEGIN:VEVENT
 UID:258717@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270110T150000Z
 DTEND:20270110T210000Z
 SUMMARY:Seabadge Virtual Course – Seabadge Training Second Day Instructi
@@ -142,8 +176,25 @@ DESCRIPTION:REGISTER BY Mon Dec 14\, 2026 11:59 PM\n\nPotawatomi Area Coun
 URL:https://global.scoutingevent.com/651-SeabadgeVirtualCourse
 END:VEVENT
 BEGIN:VEVENT
+UID:p-scouting-america-national-scouts-bsa-2027-01-10-652f@scout-event-finder
+DTSTAMP:20270101T191541Z
+DTSTART:20270111T000000Z
+DTEND:20270111T010000Z
+SUMMARY:National Scouts BSA SPL Summit (7 PM Eastern session)
+LOCATION:Online
+DESCRIPTION:Scouting America National (Scouts BSA)\nhttps://www.scouting.o
+ rg/programs/scouts-bsa/\n\n\n\nNational Senior Patrol Leader Summit: four
+  live online sessions. Each troop is encouraged to send one Scout to one 
+ session. Invitation only: Scoutmasters receive the invitation by email fr
+ om Scouting America (announced on the Scouts BSA Facebook page\, Dec 21\,
+  2026). Times shown in Pacific time\; the 4 PM sessions are the 7 PM East
+ ern ones. End time not announced. (Date from the organizer's calendar - c
+ onfirm on the organizer's page before you go.)
+URL:https://www.scouting.org/programs/scouts-bsa/
+END:VEVENT
+BEGIN:VEVENT
 UID:272011@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270111T010000Z
 DTEND:20270111T023000Z
 SUMMARY:National Virtual Sea Scout Academy [delivered by Zoom] – January
@@ -161,8 +212,25 @@ DESCRIPTION:REGISTER BY Thu Jan 7\, 2027 5:00 PM\n\nCapitol Area Council\n
 URL:https://global.scoutingevent.com/564-119838
 END:VEVENT
 BEGIN:VEVENT
+UID:p-scouting-america-national-scouts-bsa-2027-01-10-3089@scout-event-finder
+DTSTAMP:20270101T191541Z
+DTSTART:20270111T030000Z
+DTEND:20270111T040000Z
+SUMMARY:National Scouts BSA SPL Summit (7 PM Pacific session)
+LOCATION:Online
+DESCRIPTION:Scouting America National (Scouts BSA)\nhttps://www.scouting.o
+ rg/programs/scouts-bsa/\n\n\n\nNational Senior Patrol Leader Summit: four
+  live online sessions. Each troop is encouraged to send one Scout to one 
+ session. Invitation only: Scoutmasters receive the invitation by email fr
+ om Scouting America (announced on the Scouts BSA Facebook page\, Dec 21\,
+  2026). Times shown in Pacific time\; the 4 PM sessions are the 7 PM East
+ ern ones. End time not announced. (Date from the organizer's calendar - c
+ onfirm on the organizer's page before you go.)
+URL:https://www.scouting.org/programs/scouts-bsa/
+END:VEVENT
+BEGIN:VEVENT
 UID:eb-1993715229922@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270112T233000Z
 DTEND:20270113T013000Z
 SUMMARY:Burpee Museum BSA: Weather - Virtual
@@ -175,7 +243,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-weather-virtual-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:275544@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Education Outpost Live Webinars - October 2026 - February 2026 –
@@ -195,7 +263,7 @@ URL:https://global.scoutingevent.com/250-livewebinarsOct2026Feb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:x-9f8a3029933d@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:Merit Badge Counselor Training
@@ -207,7 +275,7 @@ URL:https://www.longbeachbsa.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:280032@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270114T010000Z
 DTEND:20270114T020000Z
 SUMMARY:Education Outpost Live Webinars - October 2026 - February 2026 –
@@ -227,7 +295,7 @@ URL:https://global.scoutingevent.com/250-livewebinarsOct2026Feb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279377@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270120T230000Z
 DTEND:20270121T013000Z
 SUMMARY:Citizenship in the Nation Merit Badge via Zoom
@@ -245,7 +313,7 @@ URL:https://global.scoutingevent.com/061-123754
 END:VEVENT
 BEGIN:VEVENT
 UID:281382@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270122T010000Z
 DTEND:20270122T023000Z
 SUMMARY:Education Outpost Live Webinars - October 2026 - February 2026 –
@@ -265,7 +333,7 @@ URL:https://global.scoutingevent.com/250-livewebinarsOct2026Feb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:279767@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270123T130000Z
 DTEND:20270123T210000Z
 SUMMARY:2027 Virtual University of Scouting – University of Scouting
@@ -284,7 +352,7 @@ URL:https://global.scoutingevent.com/160-2027VirtualUoS
 END:VEVENT
 BEGIN:VEVENT
 UID:258719@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270123T150000Z
 DTEND:20270123T210000Z
 SUMMARY:Seabadge Virtual Course – Seabadge Training Fourth Day Instructi
@@ -304,7 +372,7 @@ URL:https://global.scoutingevent.com/651-SeabadgeVirtualCourse
 END:VEVENT
 BEGIN:VEVENT
 UID:258718@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270124T150000Z
 DTEND:20270124T210000Z
 SUMMARY:Seabadge Virtual Course – Seabadge Training Third Day Instructio
@@ -324,7 +392,7 @@ URL:https://global.scoutingevent.com/651-SeabadgeVirtualCourse
 END:VEVENT
 BEGIN:VEVENT
 UID:276222@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270203T000000Z
 DTEND:20270203T020000Z
 SUMMARY:Angling Educator - Online Class - Must attend both nights – Part
@@ -344,7 +412,7 @@ URL:https://global.scoutingevent.com/303-Feb27AnglingEducator
 END:VEVENT
 BEGIN:VEVENT
 UID:281989@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270204T050000Z
 DTEND:20270205T045900Z
 SUMMARY:Certified Angling Instructor Online Course
@@ -363,7 +431,7 @@ URL:https://global.scoutingevent.com/162-125064
 END:VEVENT
 BEGIN:VEVENT
 UID:276235@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z
 SUMMARY:Angling Educator - Online Class - Must attend both nights – Part
@@ -383,7 +451,7 @@ URL:https://global.scoutingevent.com/303-Feb27AnglingEducator
 END:VEVENT
 BEGIN:VEVENT
 UID:x-a4d7fa916c73@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270205T030000Z
 DTEND:20270205T040000Z
 SUMMARY:LEB Meeting
@@ -401,7 +469,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:275545@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270212T010000Z
 DTEND:20270212T020000Z
 SUMMARY:Education Outpost Live Webinars - October 2026 - February 2026 –
@@ -421,7 +489,7 @@ URL:https://global.scoutingevent.com/250-livewebinarsOct2026Feb2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1992520625829@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270223T233000Z
 DTEND:20270224T013000Z
 SUMMARY:Burpee Museum BSA: Soil & Water Conservation Merit Badge - Virtual
@@ -435,7 +503,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-soil-water-conservation
 END:VEVENT
 BEGIN:VEVENT
 UID:x-5fe96b99aaa2@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270305T030000Z
 DTEND:20270305T040000Z
 SUMMARY:LEB Meeting
@@ -453,7 +521,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:275637@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270306T170000Z
 DTEND:20270307T230000Z
 SUMMARY:Seabadge Leadership Course (SB-93-CA-2027) – Sea Badge Weekend 1
@@ -471,7 +539,7 @@ URL:https://global.scoutingevent.com/055-SeaB27
 END:VEVENT
 BEGIN:VEVENT
 UID:275638@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270313T170000Z
 DTEND:20270314T220000Z
 SUMMARY:Seabadge Leadership Course (SB-93-CA-2027) – Sea Badge Weekend 2
@@ -489,7 +557,7 @@ URL:https://global.scoutingevent.com/055-SeaB27
 END:VEVENT
 BEGIN:VEVENT
 UID:eb-1993715810659@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270316T223000Z
 DTEND:20270317T003000Z
 SUMMARY:Burpee Museum BSA: Forestry - Virtual
@@ -502,7 +570,7 @@ URL:https://www.eventbrite.com/e/burpee-museum-bsa-forestry-virtual-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:x-20a041289b68@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270402T020000Z
 DTEND:20270402T030000Z
 SUMMARY:LEB Meeting
@@ -520,7 +588,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:272012@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270411T000000Z
 DTEND:20270411T013000Z
 SUMMARY:National Virtual Sea Scout Academy [delivered by Zoom] – April 1
@@ -539,7 +607,7 @@ URL:https://global.scoutingevent.com/564-119838
 END:VEVENT
 BEGIN:VEVENT
 UID:272013@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270412T000000Z
 DTEND:20270412T013000Z
 SUMMARY:National Virtual Sea Scout Academy [delivered by Zoom] – April 1
@@ -558,7 +626,7 @@ URL:https://global.scoutingevent.com/564-119838
 END:VEVENT
 BEGIN:VEVENT
 UID:x-ac7ee65fad5f@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270414T020000Z
 DTEND:20270414T030000Z
 SUMMARY:Merit Badge Counselor Training
@@ -570,7 +638,7 @@ URL:https://www.longbeachbsa.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:x-ad4c06148e03@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270507T020000Z
 DTEND:20270507T030000Z
 SUMMARY:LEB Meeting
@@ -588,7 +656,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-19f8eb278008@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270604T020000Z
 DTEND:20270604T030000Z
 SUMMARY:LEB Meeting
@@ -606,7 +674,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-68bbea47387c@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270702T020000Z
 DTEND:20270702T030000Z
 SUMMARY:LEB Meeting
@@ -624,7 +692,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-6c492747ddea@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270714T020000Z
 DTEND:20270714T030000Z
 SUMMARY:Merit Badge Counselor Training
@@ -636,7 +704,7 @@ URL:https://www.longbeachbsa.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:279562@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270718T040000Z
 DTEND:20270725T035900Z
 SUMMARY:Cyberquipe Virtual Summer Camp – Cyberquipe Week #1 (July 18\, 2
@@ -655,7 +723,7 @@ URL:https://global.scoutingevent.com/598-Cyberquipe
 END:VEVENT
 BEGIN:VEVENT
 UID:279563@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270725T040000Z
 DTEND:20270801T035900Z
 SUMMARY:Cyberquipe Virtual Summer Camp – Cyberquipe Week #2 (July 25\, 2
@@ -674,7 +742,7 @@ URL:https://global.scoutingevent.com/598-Cyberquipe
 END:VEVENT
 BEGIN:VEVENT
 UID:x-3f5acfbc8a80@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270806T020000Z
 DTEND:20270806T030000Z
 SUMMARY:LEB Meeting
@@ -692,7 +760,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-4a2c3b17c29b@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20270903T020000Z
 DTEND:20270903T030000Z
 SUMMARY:LEB Meeting
@@ -710,7 +778,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-6097ad29146d@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20271008T020000Z
 DTEND:20271008T030000Z
 SUMMARY:LEB Meeting
@@ -728,7 +796,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-d1949dabb41c@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20271013T020000Z
 DTEND:20271013T030000Z
 SUMMARY:Merit Badge Counselor Training
@@ -740,7 +808,7 @@ URL:https://www.longbeachbsa.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:x-cee4f79501eb@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20271105T020000Z
 DTEND:20271105T030000Z
 SUMMARY:LEB Meeting
@@ -758,7 +826,7 @@ URL:https://cpp.zoom.us/j/83676042424
 END:VEVENT
 BEGIN:VEVENT
 UID:x-08b51121eb2b@scout-event-finder
-DTSTAMP:20270101T184207Z
+DTSTAMP:20270101T191541Z
 DTSTART:20271203T030000Z
 DTEND:20271203T040000Z
 SUMMARY:LEB Meeting
