@@ -6,26 +6,8 @@ X-WR-CALNAME:Scout Events – Arkansas
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:264624@scout-event-finder
-DTSTAMP:20261231T182432Z
-DTSTART:20261227T180000Z
-DTEND:20261231T160000Z
-SUMMARY:2026 Winter Camp – Winter Camp - Session 1
-LOCATION:Camp Preston Hunt\, Texarkana\, Arkansas
-DESCRIPTION:REGISTER BY Sun Dec 13\, 2026 11:59 PM\n\nCaddo Area Council\n
- https://global.scoutingevent.com/584-116022\n\n\n\nWinter Camp 2026\nJoin
-  us at Winter Camp and earn merit badges on your way to Eagle!  This yea
- r we have both troop camping and day campers so you can pick what suits 
- your troop\, with a variety of merit badges available for each.\nUnits ca
- n reserve their place at the 2026 In-person Winter Camp by paying $100 d
- eposit.  This will be applied to the final total.\nEarly bird registrati
- on closes on 11/8. Scouts can continue paying after that but will need to
-  pay the full amount.  Scouts need to be fully r
-URL:https://global.scoutingevent.com/584-116022
-END:VEVENT
-BEGIN:VEVENT
 UID:265630@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270130T003000Z
 DTEND:20270130T230000Z
 SUMMARY:BALOO and IOLS Training
@@ -44,7 +26,7 @@ URL:https://global.scoutingevent.com/584-116516
 END:VEVENT
 BEGIN:VEVENT
 UID:265632@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270305T230000Z
 DTEND:20270307T160000Z
 SUMMARY:Spring Cub Camp 2027
@@ -62,7 +44,7 @@ URL:https://global.scoutingevent.com/584-116518
 END:VEVENT
 BEGIN:VEVENT
 UID:265685@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270423T233000Z
 DTEND:20270424T220000Z
 SUMMARY:BALOO and IOLS Training
@@ -81,7 +63,7 @@ URL:https://global.scoutingevent.com/584-116560
 END:VEVENT
 BEGIN:VEVENT
 UID:266404@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270529T180000Z
 DTEND:20270601T150000Z
 SUMMARY:Cub Resident Camp at Kia Kima 2027 – Cub Resident Camp Session I
@@ -99,7 +81,7 @@ URL:https://global.scoutingevent.com/558-KKSRcub27
 END:VEVENT
 BEGIN:VEVENT
 UID:266405@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270602T180000Z
 DTEND:20270605T150000Z
 SUMMARY:Cub Resident Camp at Kia Kima 2027 – Cub Resident Camp Session I
@@ -118,7 +100,7 @@ URL:https://global.scoutingevent.com/558-KKSRcub27
 END:VEVENT
 BEGIN:VEVENT
 UID:265842@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270603T220000Z
 DTEND:20270606T150000Z
 SUMMARY:Cub Scout Summer Camp 2027
@@ -136,7 +118,7 @@ URL:https://global.scoutingevent.com/584-116648
 END:VEVENT
 BEGIN:VEVENT
 UID:271868@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270606T180000Z
 DTEND:20270612T150000Z
 SUMMARY:Scouts BSA Summer Camp at Kia Kima 2027 – Osage Week 1: June 6-1
@@ -155,7 +137,7 @@ URL:https://global.scoutingevent.com/558-kiakima2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271869@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270613T180000Z
 DTEND:20270619T150000Z
 SUMMARY:Scouts BSA Summer Camp at Kia Kima 2027 – Osage Week 2: June 13-
@@ -174,7 +156,7 @@ URL:https://global.scoutingevent.com/558-kiakima2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271870@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270620T180000Z
 DTEND:20270626T150000Z
 SUMMARY:Scouts BSA Summer Camp at Kia Kima 2027 – Osage Week 3: June 20-
@@ -193,7 +175,7 @@ URL:https://global.scoutingevent.com/558-kiakima2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271871@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270627T180000Z
 DTEND:20270703T150000Z
 SUMMARY:Scouts BSA Summer Camp at Kia Kima 2027 – Osage Week 4: June 27-
@@ -212,7 +194,7 @@ URL:https://global.scoutingevent.com/558-kiakima2027
 END:VEVENT
 BEGIN:VEVENT
 UID:271872@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270704T180000Z
 DTEND:20270710T150000Z
 SUMMARY:Scouts BSA Summer Camp at Kia Kima 2027 – Osage Week 5: July 4-1
@@ -231,7 +213,7 @@ URL:https://global.scoutingevent.com/558-kiakima2027
 END:VEVENT
 BEGIN:VEVENT
 UID:268773@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270710T140000Z
 DTEND:20270710T210000Z
 SUMMARY:Cub Scout Adventure Day Camp

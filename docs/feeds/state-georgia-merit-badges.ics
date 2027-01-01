@@ -6,28 +6,8 @@ X-WR-CALNAME:Scout Events – Georgia Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:269353@scout-event-finder
-DTSTAMP:20261231T182432Z
-DTSTART:20261227T180000Z
-DTEND:20261231T140000Z
-SUMMARY:Bert Adams Winter Camp 2026 – Winter Camp 2026
-LOCATION:Bert Adams Scout Camp\, Covington\, Georgia
-DESCRIPTION:REGISTER BY Sun Dec 6\, 2026 11:59 PM\n\nAtlanta Area Council\
- nhttps://global.scoutingevent.com/092-Winter26\n\nAutomotive Maintenance\
- , Electricity\, Farm Mechanics\, Home Repairs\, Painting\, Plumbing\, Wel
- ding\, Woodwork\, Cold Weather (OKPIK)\n\nWinter Camp 2026 is held at Ber
- t Adams Scout Camp December 27 - 31\, 2026.\nExperience Four Nights of Fu
- n-Filled Scouting at Bert Adams Winter Camp!\nThe Atlanta Area Council is
-  proud to offer Winter Camp at Bert Adams Scout Camp for Scouts BSA Troo
- ps and Venturing Crews. For 5 days and 4 nights in December\, Scouts BSA 
- and Venturers will have the opportunity to camp and play at one of Americ
- a's premier camps.\nMerit Badge Registrations Begins Tuesday\, November 9
- \, 2026 at 9 AM!\nUnique Merit Badge Opp
-URL:https://global.scoutingevent.com/092-Winter26
-END:VEVENT
-BEGIN:VEVENT
 UID:274861@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270206T133000Z
 DTEND:20270206T220000Z
 SUMMARY:Shooting Sports Merit Badge Day – Rifle Merit Badge
@@ -46,7 +26,7 @@ URL:https://global.scoutingevent.com/093-121383
 END:VEVENT
 BEGIN:VEVENT
 UID:277507@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270212T150000Z
 DTEND:20270212T183000Z
 SUMMARY:Art Merit Badge – Jan 2027 Art
@@ -65,7 +45,7 @@ URL:https://global.scoutingevent.com/093-artmb
 END:VEVENT
 BEGIN:VEVENT
 UID:269914@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270213T130000Z
 DTEND:20270213T170000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -85,7 +65,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:271603@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270227T130000Z
 DTEND:20270227T190000Z
 SUMMARY:Porsche Automotive Maintenance Merit Badge Day – Porsche Automot
@@ -105,7 +85,7 @@ URL:https://global.scoutingevent.com/092-porscheautomotive
 END:VEVENT
 BEGIN:VEVENT
 UID:277731@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270417T130000Z
 DTEND:20270418T035900Z
 SUMMARY:CTC Merit Badge University
@@ -128,7 +108,7 @@ URL:https://global.scoutingevent.com/091-CTCMBU
 END:VEVENT
 BEGIN:VEVENT
 UID:275750@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270508T114500Z
 DTEND:20270508T193000Z
 SUMMARY:Spring Merit Badge Day 2027 – Merit Badge Classes
@@ -150,7 +130,7 @@ URL:https://global.scoutingevent.com/095-121802
 END:VEVENT
 BEGIN:VEVENT
 UID:281714@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270605T120000Z
 DTEND:20270605T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 1
@@ -171,7 +151,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281715@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270612T120000Z
 DTEND:20270612T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 2
@@ -192,7 +172,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:259293@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270613T040000Z
 DTEND:20270620T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 1
@@ -210,7 +190,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:281716@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270619T120000Z
 DTEND:20270619T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 3
@@ -231,7 +211,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:259294@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270620T040000Z
 DTEND:20270627T035900Z
 SUMMARY:Frank G. Lumpkin 2027 Summer Camp – Summer Camp Week 2
@@ -249,7 +229,7 @@ URL:https://global.scoutingevent.com/091-112999
 END:VEVENT
 BEGIN:VEVENT
 UID:281717@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270626T130000Z
 DTEND:20270626T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 4
@@ -270,7 +250,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281718@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270710T120000Z
 DTEND:20270710T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 5
@@ -291,7 +271,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281719@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270717T120000Z
 DTEND:20270717T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 6
@@ -312,7 +292,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281720@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270724T120000Z
 DTEND:20270724T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 7
@@ -333,7 +313,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281721@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270731T120000Z
 DTEND:20270731T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 8
@@ -354,7 +334,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:281722@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270807T120000Z
 DTEND:20270807T210000Z
 SUMMARY:Allatoona Aquatics Merit Badge Days – Week 9
@@ -375,7 +355,7 @@ URL:https://global.scoutingevent.com/092-aquaticsmbdays
 END:VEVENT
 BEGIN:VEVENT
 UID:279308@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270828T120000Z
 DTEND:20270828T200000Z
 SUMMARY:Personal Management Merit Badge Day
@@ -395,7 +375,7 @@ URL:https://global.scoutingevent.com/092-123736
 END:VEVENT
 BEGIN:VEVENT
 UID:279310@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270924T220000Z
 DTEND:20270926T160000Z
 SUMMARY:Scout Skills
@@ -419,7 +399,7 @@ URL:https://global.scoutingevent.com/092-123738
 END:VEVENT
 BEGIN:VEVENT
 UID:275747@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20271106T114500Z
 DTEND:20271106T193000Z
 SUMMARY:Fall Merit Badge Day 2027 – Merit Badge Classes
@@ -441,7 +421,7 @@ URL:https://global.scoutingevent.com/095-121800
 END:VEVENT
 BEGIN:VEVENT
 UID:279306@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20271112T220000Z
 DTEND:20271114T170000Z
 SUMMARY:Conservation Weekend 2027
@@ -460,7 +440,7 @@ URL:https://global.scoutingevent.com/092-123734
 END:VEVENT
 BEGIN:VEVENT
 UID:279034@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20271227T180000Z
 DTEND:20271231T140000Z
 SUMMARY:Bert Adams Winter Camp 2027 – Winter Camp 2026

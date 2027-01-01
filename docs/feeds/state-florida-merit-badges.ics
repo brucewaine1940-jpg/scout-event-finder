@@ -6,27 +6,8 @@ X-WR-CALNAME:Scout Events – Florida Merit Badges
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:271176@scout-event-finder
-DTSTAMP:20261231T182432Z
-DTSTART:20261227T190000Z
-DTEND:20261231T160000Z
-SUMMARY:2026 Scouts BSA Winter Camp
-LOCATION:Camp Euchee\, Defuniak Springs\, Florida
-DESCRIPTION:REGISTER BY Sat Dec 19\, 2026 11:59 PM\n\nGulf Coast Council\n
- https://global.scoutingevent.com/773-wintercamp26\n\nAviation\n\n2026 STS
- R Scouts BSA Winter Camp Presents...\nWild West Winterfest!!\nDecember 27
- –31\, 2026\nEarly Bird discount ends on Oct 15th.\nMerit Badge registra
- tion goes live on\nSeptember 30th\nAnd as always\, if there are specific
-  merit badges that are must-haves\, please reach out!\nYou’re not just 
- a number out here on the frontier you’re family. Settle in and enjoy gr
- eat staff\, great food\, and that unbeatable Florida winter weather. Ever
- y campsite features hotwater showers\, our campers consistently give STSR
-  
-URL:https://global.scoutingevent.com/773-wintercamp26
-END:VEVENT
-BEGIN:VEVENT
 UID:260659@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270109T190000Z
 DTEND:20270110T010000Z
 SUMMARY:Astronomy Merit Badge
@@ -44,7 +25,7 @@ URL:https://global.scoutingevent.com/089-113694
 END:VEVENT
 BEGIN:VEVENT
 UID:274988@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270116T150000Z
 DTEND:20270116T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -63,7 +44,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:270381@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270116T150000Z
 DTEND:20270116T210000Z
 SUMMARY:Scouting in the Wild at Lion Country Safari
@@ -82,7 +63,7 @@ URL:https://global.scoutingevent.com/085-EGSITW
 END:VEVENT
 BEGIN:VEVENT
 UID:274989@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270117T150000Z
 DTEND:20270117T173000Z
 SUMMARY:Indian River District Merit Badge of the Month - Coin Collecting 
@@ -103,7 +84,7 @@ URL:https://global.scoutingevent.com/085-IRMBOTMCC
 END:VEVENT
 BEGIN:VEVENT
 UID:260373@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270118T130000Z
 DTEND:20270118T200000Z
 SUMMARY:Merit Badge Day- CEMEX
@@ -122,7 +103,7 @@ URL:https://global.scoutingevent.com/089-113504
 END:VEVENT
 BEGIN:VEVENT
 UID:279633@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270123T000000Z
 DTEND:20270124T170000Z
 SUMMARY:Rifle Merit Badge Weekend
@@ -141,7 +122,7 @@ URL:https://global.scoutingevent.com/089-123876
 END:VEVENT
 BEGIN:VEVENT
 UID:279874@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270206T150000Z
 DTEND:20270206T190000Z
 SUMMARY:Polar Challenge
@@ -160,7 +141,7 @@ URL:https://global.scoutingevent.com/089-Polarchallenge27
 END:VEVENT
 BEGIN:VEVENT
 UID:270512@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270219T220000Z
 DTEND:20270221T160000Z
 SUMMARY:Rescueree
@@ -179,7 +160,7 @@ URL:https://global.scoutingevent.com/089-119039
 END:VEVENT
 BEGIN:VEVENT
 UID:272858@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270220T143000Z
 DTEND:20270220T183000Z
 SUMMARY:Stamp Collecting Merit Badge- Clearwater Stamp Club
@@ -198,7 +179,7 @@ URL:https://global.scoutingevent.com/089-120401
 END:VEVENT
 BEGIN:VEVENT
 UID:276578@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270403T130000Z
 DTEND:20270403T200000Z
 SUMMARY:Youth Law Day
@@ -216,7 +197,7 @@ URL:https://global.scoutingevent.com/085-YouthLawDay
 END:VEVENT
 BEGIN:VEVENT
 UID:257836@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270606T180000Z
 DTEND:20270612T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 1
@@ -235,7 +216,7 @@ URL:https://global.scoutingevent.com/773-summercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:257837@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20270613T180000Z
 DTEND:20270619T140000Z
 SUMMARY:Summer Camp 2027 – Scouts BSA Week 2
@@ -254,7 +235,7 @@ URL:https://global.scoutingevent.com/773-summercamp27
 END:VEVENT
 BEGIN:VEVENT
 UID:257857@scout-event-finder
-DTSTAMP:20261231T182432Z
+DTSTAMP:20270101T184207Z
 DTSTART:20271227T180000Z
 DTEND:20271231T153000Z
 SUMMARY:2027 Scouts BSA Winter Camp
